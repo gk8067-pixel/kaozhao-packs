@@ -49,15 +49,15 @@
    "name": "護理師國考歷屆試題",
    "group": "國家考試",
    "version": "101年第一次～115年第三次，共 35 次考試",
-   "questions": 12249,
+   "questions": 12329,
    "explained": 0,
    "people": 25000,
    "level": "",
    "prof": "nurse",
    "file": "packs/nurse.sqlite.gz",
-   "bytes": 6488064,
-   "gz_bytes": 2857584,
-   "sha256": "3e1458527fbe3beef64246f02d705c232a4647c1877be1e0350780615cf0dab3",
+   "bytes": 6529024,
+   "gz_bytes": 2871360,
+   "sha256": "c9a5710aae6ad350751153409df45590327c0aaa78003223fb9b7570c5609b71",
    "bundled": false
   },
   "bakery": {
@@ -4082,6 +4082,6 @@
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-02T16:09:30+08:00",
+ "generated": "2026-12-03T00:15:48+08:00",
  "schema": 2
 }
