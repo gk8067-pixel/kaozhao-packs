@@ -56,8 +56,8 @@
    "prof": "nurse",
    "file": "packs/nurse.sqlite.gz",
    "bytes": 6488064,
-   "gz_bytes": 2856653,
-   "sha256": "951d88630490c61c1fc6079f69b093d0f4924daf95e3fe8b39720336fa95b34a",
+   "gz_bytes": 2857584,
+   "sha256": "3e1458527fbe3beef64246f02d705c232a4647c1877be1e0350780615cf0dab3",
    "bundled": false
   },
   "bakery": {
@@ -4082,6 +4082,6 @@
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-02T16:04:49+08:00",
+ "generated": "2026-12-02T16:09:30+08:00",
  "schema": 2
 }
