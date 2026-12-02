@@ -11,8 +11,8 @@
    "prof": "moto",
    "file": "packs/moto.sqlite.gz",
    "bytes": 4198400,
-   "gz_bytes": 3285836,
-   "sha256": "15e9edeaab2cdb89dd7f72465f987bfb122377cd5688dc46d6dd766991efca2a",
+   "gz_bytes": 3286125,
+   "sha256": "c49f0f1f9659afcaa6ab5383a556f9a74caf214d93467011c4e573e2de0b22b4",
    "bundled": true
   },
   "car": {
@@ -25,9 +25,9 @@
    "level": "",
    "prof": "car",
    "file": "packs/car.sqlite.gz",
-   "bytes": 3309568,
-   "gz_bytes": 2014652,
-   "sha256": "137550f9320fc939bbf162a39ad17148307c0d69debe9be5f915d6e9077ff981",
+   "bytes": 3313664,
+   "gz_bytes": 2015197,
+   "sha256": "ca4da1b58f3c61770767d9f7a8037f1e5739ab980f57d92b7f56a6d092d5337d",
    "bundled": true
   },
   "forklift": {
@@ -40,9 +40,9 @@
    "level": "單一級",
    "prof": "15100",
    "file": "packs/forklift.sqlite.gz",
-   "bytes": 1351680,
-   "gz_bytes": 593337,
-   "sha256": "844791cd680088f431adbcf2d4569d7ff0297ebd17f1762607b268374d322fa8",
+   "bytes": 1368064,
+   "gz_bytes": 601778,
+   "sha256": "a4dc1fa4f9d2faed079d4bb5b4b1023f4b7a4909314f959714003c691680391d",
    "bundled": false
   },
   "nurse": {
@@ -70,9 +70,9 @@
    "level": "丙級",
    "prof": "07700",
    "file": "packs/bakery.sqlite.gz",
-   "bytes": 1347584,
-   "gz_bytes": 470977,
-   "sha256": "b27359f3c0c3b1a638d0a9a9469b306f3a9e4ee70b43d01cbe6b2073f72daecd",
+   "bytes": 1351680,
+   "gz_bytes": 478807,
+   "sha256": "48b39fae8f0373dd41678f9518cc56268b84bedc8e3c9751ff99b9a52643479a",
    "bundled": false
   },
   "t077002": {
@@ -85,9 +85,9 @@
    "level": "乙級",
    "prof": "07700",
    "file": "packs/t077002.sqlite.gz",
-   "bytes": 2240512,
-   "gz_bytes": 1515267,
-   "sha256": "97adfda7d665415a495a07d41937d30b4e700e71df631d87032f423e8799d5d7",
+   "bytes": 2244608,
+   "gz_bytes": 1522570,
+   "sha256": "3f7af4025dc1dd1d64b8aedf4885514ada2e499c3ec93f2f44bf8eeeb3110d1e",
    "bundled": false
   },
   "osh_mgmt": {
@@ -100,9 +100,9 @@
    "level": "乙級",
    "prof": "22200",
    "file": "packs/osh_mgmt.sqlite.gz",
-   "bytes": 1576960,
-   "gz_bytes": 509069,
-   "sha256": "21e657cb76145ce5389f9f7e0cd6b3eae2b822660bed310b6bb56dbb6d5d4dcd",
+   "bytes": 1589248,
+   "gz_bytes": 516808,
+   "sha256": "f96a518d102f879a87048af5c6040e3d660f764b77e66f0a077f17f03c43e73d",
    "bundled": false
   },
   "computer": {
@@ -115,9 +115,9 @@
    "level": "丙級",
    "prof": "11800",
    "file": "packs/computer.sqlite.gz",
-   "bytes": 1589248,
-   "gz_bytes": 636066,
-   "sha256": "e9935900c6f64282dc956d12412116fc99bd6ef1c5ec418b68d992e90d2f624e",
+   "bytes": 1613824,
+   "gz_bytes": 656770,
+   "sha256": "1a46c0f2efeeb390329d312b693b1266b577a54f4ff2f1749e7caf7e6a98ca14",
    "bundled": false
   },
   "t118002": {
@@ -130,9 +130,9 @@
    "level": "乙級",
    "prof": "11800",
    "file": "packs/t118002.sqlite.gz",
-   "bytes": 1228800,
-   "gz_bytes": 647983,
-   "sha256": "37350a7d6ec565e44f30d4aacd03cde3fafa40ae9ed83ac65abc21efab82227d",
+   "bytes": 1245184,
+   "gz_bytes": 667566,
+   "sha256": "85dc7a3535a74a77b85a3d7bb7e1467ed06fa72b65620f6b8235fa20e7ee3427",
    "bundled": false
   },
   "chinese_cook": {
@@ -145,9 +145,9 @@
    "level": "丙級",
    "prof": "07602",
    "file": "packs/chinese_cook.sqlite.gz",
-   "bytes": 1433600,
-   "gz_bytes": 493352,
-   "sha256": "bff836f1ae8a8359d6d117ed587c50964eaeb5024e31df20c2347da9f2c67262",
+   "bytes": 1437696,
+   "gz_bytes": 500984,
+   "sha256": "e5fba35c22b0decb3afb3c387958d68fa3ae34c58ce9c49ec1029f662da2991d",
    "bundled": false
   },
   "t076022": {
@@ -160,9 +160,9 @@
    "level": "乙級",
    "prof": "07602",
    "file": "packs/t076022.sqlite.gz",
-   "bytes": 1060864,
-   "gz_bytes": 378173,
-   "sha256": "2ee997988b3740b22313d493c330d97bc6af525ec3a7c6d5f014ea97c2433e71",
+   "bytes": 1064960,
+   "gz_bytes": 385358,
+   "sha256": "f732c872968470314a50b85e66b6955b256518cbda9d8e6f953704f1b209fa5b",
    "bundled": false
   },
   "accounting": {
@@ -175,9 +175,9 @@
    "level": "丙級",
    "prof": "14900",
    "file": "packs/accounting.sqlite.gz",
-   "bytes": 823296,
-   "gz_bytes": 290746,
-   "sha256": "a62afb4f224bf30de4f573a4887af779790e8d729896c63fded723fab53c0b8b",
+   "bytes": 835584,
+   "gz_bytes": 298033,
+   "sha256": "967addd50edba9c538a8a72ac1657962449e2050a5380dec36af745456db4c3e",
    "bundled": false
   },
   "t149002": {
@@ -190,9 +190,9 @@
    "level": "乙級",
    "prof": "14900",
    "file": "packs/t149002.sqlite.gz",
-   "bytes": 1482752,
-   "gz_bytes": 823972,
-   "sha256": "adb5f26686c7a7a7b06e1ca6f3a9c251bbd089e16be8536fa4596b08b84f671b",
+   "bytes": 1490944,
+   "gz_bytes": 831355,
+   "sha256": "5824f2f7f5efba1b2a555e0e8228d1d6a22c410f95e872f2f550ee98664950d7",
    "bundled": false
   },
   "beauty": {
@@ -205,9 +205,9 @@
    "level": "丙級",
    "prof": "10000",
    "file": "packs/beauty.sqlite.gz",
-   "bytes": 724992,
-   "gz_bytes": 271964,
-   "sha256": "d04ac837adbeaceaecbcab0a59b5eea4877c1dd64846ec8279fb27dcf64a400b",
+   "bytes": 733184,
+   "gz_bytes": 279265,
+   "sha256": "5b8738517b47b42aa683203cf5148bae7df092ef6c522ef8b0e0239d2cecdd0c",
    "bundled": false
   },
   "t100002": {
@@ -220,9 +220,9 @@
    "level": "乙級",
    "prof": "10000",
    "file": "packs/t100002.sqlite.gz",
-   "bytes": 839680,
-   "gz_bytes": 308260,
-   "sha256": "20a8815f0dfdb3c537b2faa439b33007695b76ab573c5d7a7aaf016c0e31f3f1",
+   "bytes": 847872,
+   "gz_bytes": 315488,
+   "sha256": "e27e7ec52bde7e025ed31797e7cdc84f44004aada7dcb48606efc6d87f4c2fd4",
    "bundled": false
   },
   "wiring": {
@@ -235,9 +235,9 @@
    "level": "丙級",
    "prof": "00700",
    "file": "packs/wiring.sqlite.gz",
-   "bytes": 1273856,
-   "gz_bytes": 742218,
-   "sha256": "3da67967951a3dd3b3b8cdc11e2bc5a3f61000542eac90487583bf8e5f3618dc",
+   "bytes": 1282048,
+   "gz_bytes": 749617,
+   "sha256": "9ede44a67d8e11f9f2e165ac297a94bbbe6615f69c15cd20cd6465e74ac97d3a",
    "bundled": false
   },
   "t007002": {
@@ -250,9 +250,9 @@
    "level": "乙級",
    "prof": "00700",
    "file": "packs/t007002.sqlite.gz",
-   "bytes": 1388544,
-   "gz_bytes": 798827,
-   "sha256": "54c9b52729ae6f4e0f85cf2717eb95b01a41f56bda12c30b44de0f1804502409",
+   "bytes": 1396736,
+   "gz_bytes": 806235,
+   "sha256": "82131412a6d45e9c04203cfda73c5a61bcd1daae3b0af6ab575b2fc5cfe05dee",
    "bundled": false
   },
   "t007001": {
@@ -265,9 +265,9 @@
    "level": "甲級",
    "prof": "00700",
    "file": "packs/t007001.sqlite.gz",
-   "bytes": 1257472,
-   "gz_bytes": 681533,
-   "sha256": "f90b48f580bd907fdec95443c2cd02ec6f3f65382efe47b8a6b8ca60c78cfca8",
+   "bytes": 1269760,
+   "gz_bytes": 688913,
+   "sha256": "8e4c31b32b6c3e210e02f0b4b5e1068c3490ceea5ba560de25d36f3e4513c6b4",
    "bundled": false
   },
   "crane_fixed": {
@@ -280,9 +280,9 @@
    "level": "單一級",
    "prof": "06100",
    "file": "packs/crane_fixed.sqlite.gz",
-   "bytes": 831488,
-   "gz_bytes": 362621,
-   "sha256": "3b7198cd9d9637d6f187bbfa21ccd7ff585a3ec676b810f7fe59559c4a2ba703",
+   "bytes": 839680,
+   "gz_bytes": 369965,
+   "sha256": "b32fa6136e4c0a4d8e59107e801a0342f6d26d3cf6498ee216b8ee693e1b0914",
    "bundled": false
   },
   "childcare": {
@@ -295,9 +295,9 @@
    "level": "單一級",
    "prof": "15400",
    "file": "packs/childcare.sqlite.gz",
-   "bytes": 905216,
-   "gz_bytes": 332140,
-   "sha256": "9ff2d8855273e11dcedeb69d126ebbd296e6801da7b8671aca561587dc5590b0",
+   "bytes": 913408,
+   "gz_bytes": 339425,
+   "sha256": "31dd3e14a4c5ef1267927d9de01aa3f78226a9c5f8b47362bf1c7c678b7a5d32",
    "bundled": false
   },
   "t028003": {
@@ -310,9 +310,9 @@
    "level": "丙級",
    "prof": "02800",
    "file": "packs/t028003.sqlite.gz",
-   "bytes": 1785856,
-   "gz_bytes": 1205226,
-   "sha256": "4d2a5d7383ca8af6cfac894043bccec4d20b52366b3e8a7e53578970a4ce8202",
+   "bytes": 1794048,
+   "gz_bytes": 1212576,
+   "sha256": "2412e4c77a07a5d272e8f4e50f64df930d514aab205a4b50072bc1887692dafa",
    "bundled": false
   },
   "caregiver": {
@@ -325,9 +325,9 @@
    "level": "單一級",
    "prof": "17800",
    "file": "packs/caregiver.sqlite.gz",
-   "bytes": 765952,
-   "gz_bytes": 291011,
-   "sha256": "f18160200c7032fb65a0e03cdba911ab0fb0f0f0cc22e8d3d9f636f738ada6b5",
+   "bytes": 778240,
+   "gz_bytes": 298427,
+   "sha256": "9bbcea8988bcd519fab0a0bae4946e03db819c92a5d4f889d972ab0b59a4d3b1",
    "bundled": false
   },
   "beverage": {
@@ -340,9 +340,9 @@
    "level": "丙級",
    "prof": "20600",
    "file": "packs/beverage.sqlite.gz",
-   "bytes": 1142784,
-   "gz_bytes": 460592,
-   "sha256": "58d361486ada6318581e7ee6749232931e0ce81266162e31bc738237ef5bdcb8",
+   "bytes": 1146880,
+   "gz_bytes": 467850,
+   "sha256": "cbc3d8f82df83ca8bca8c11ab9fea3cc2f510475b747749c3a03c7881d327dd0",
    "bundled": false
   },
   "t206002": {
@@ -355,9 +355,9 @@
    "level": "乙級",
    "prof": "20600",
    "file": "packs/t206002.sqlite.gz",
-   "bytes": 978944,
-   "gz_bytes": 351305,
-   "sha256": "2dcf9173a80e1a41c5b51643c2581e60566004b7a4c72b6ab906bc9ee704c407",
+   "bytes": 983040,
+   "gz_bytes": 358619,
+   "sha256": "5fd0d26257f888614d73c4bbaf6bdbd636221a7b5a966855dadcea150c595c68",
    "bundled": false
   },
   "t191013": {
@@ -370,9 +370,9 @@
    "level": "丙級",
    "prof": "19101",
    "file": "packs/t191013.sqlite.gz",
-   "bytes": 1228800,
-   "gz_bytes": 726794,
-   "sha256": "efe947e0bb8dd09c3233d9d125e7a31877d4c3115d932d4499c2515cd70dcd6d",
+   "bytes": 1236992,
+   "gz_bytes": 734012,
+   "sha256": "07e1c54fdf2324b4c7f0accb367c77d806e7b7de9c63879b0c627c6cefd6b1c3",
    "bundled": false
   },
   "t195002": {
@@ -385,9 +385,9 @@
    "level": "乙級",
    "prof": "19500",
    "file": "packs/t195002.sqlite.gz",
-   "bytes": 1179648,
-   "gz_bytes": 370839,
-   "sha256": "707a8f161aabb70f28e2002d26ee0f53e839f26d317c75de3f296735ee4bfc2d",
+   "bytes": 1187840,
+   "gz_bytes": 377765,
+   "sha256": "50eb439595974005d6c4274a492f61b112d8eb8a149a104f19e7368199f53415",
    "bundled": false
   },
   "t120003": {
@@ -400,9 +400,9 @@
    "level": "丙級",
    "prof": "12000",
    "file": "packs/t120003.sqlite.gz",
-   "bytes": 1236992,
-   "gz_bytes": 706945,
-   "sha256": "2ef8bce97dd79460e1bfc1e8250dd371b517faecf5f389230e2f183fbdcf887d",
+   "bytes": 1253376,
+   "gz_bytes": 726646,
+   "sha256": "a6183c7be3fb306fbce7e14cde3a58f47ccae103f5d23bdcbbfb3dc838150ca6",
    "bundled": false
   },
   "t120002": {
@@ -415,9 +415,9 @@
    "level": "乙級",
    "prof": "12000",
    "file": "packs/t120002.sqlite.gz",
-   "bytes": 1589248,
-   "gz_bytes": 991253,
-   "sha256": "37e34f18f49da31a04ae33192c9331967f295571cf59fcce18eb317467926f0c",
+   "bytes": 1605632,
+   "gz_bytes": 1010759,
+   "sha256": "415cd841d3dfada7723fe1116ef75e6d0c352692317c1a5323284b24b20eedbe",
    "bundled": false
   },
   "t126002": {
@@ -430,9 +430,9 @@
    "level": "乙級",
    "prof": "12600",
    "file": "packs/t126002.sqlite.gz",
-   "bytes": 1064960,
-   "gz_bytes": 512880,
-   "sha256": "70e5e282a886c279d7d4bc6aa6152fbb462615b495c03fd327a3cd7204abe450",
+   "bytes": 1073152,
+   "gz_bytes": 520256,
+   "sha256": "9505040278a44ca9a12992fcfdc21bb2288f80b9c9924ec194f721385cc91628",
    "bundled": false
   },
   "store": {
@@ -445,9 +445,9 @@
    "level": "丙級",
    "prof": "18100",
    "file": "packs/store.sqlite.gz",
-   "bytes": 1466368,
-   "gz_bytes": 972235,
-   "sha256": "3bffa99ade733bff670817cfbd6bd4c7ac948d8862d09527148c8ec1629a0fb8",
+   "bytes": 1478656,
+   "gz_bytes": 979668,
+   "sha256": "89913a485a8571762c032ab7f0e766567de2461c538e02e4e81c14bc30a2187d",
    "bundled": false
   },
   "t181002": {
@@ -460,9 +460,9 @@
    "level": "乙級",
    "prof": "18100",
    "file": "packs/t181002.sqlite.gz",
-   "bytes": 856064,
-   "gz_bytes": 345285,
-   "sha256": "13ae2b55642bf8bdf13955c41ec9d12e28eb07c597b22684bbbb262208699f20",
+   "bytes": 864256,
+   "gz_bytes": 352649,
+   "sha256": "bcebcfd1e026dd9eef980dfae4a05300607b82a225c3ca84a739cb642558ef85",
    "bundled": false
   },
   "crane_mobile": {
@@ -475,9 +475,9 @@
    "level": "單一級",
    "prof": "06200",
    "file": "packs/crane_mobile.sqlite.gz",
-   "bytes": 864256,
-   "gz_bytes": 379747,
-   "sha256": "18b836c707f3d75c954ab182328fc8e1aee9de3b34ca5874196df2c3674651da",
+   "bytes": 876544,
+   "gz_bytes": 387131,
+   "sha256": "9feeee3d73bc04ccead58c7d2db45db9e79241219eeb8c47e5753ca2bae583c5",
    "bundled": false
   },
   "t020003": {
@@ -490,9 +490,9 @@
    "level": "丙級",
    "prof": "02000",
    "file": "packs/t020003.sqlite.gz",
-   "bytes": 1224704,
-   "gz_bytes": 682051,
-   "sha256": "8d96fceae3b0eb2d31fe1c6172aaeefd10c98fa052fe5652e00e2d0ab5df0da4",
+   "bytes": 1232896,
+   "gz_bytes": 689375,
+   "sha256": "6fcea44c661b034e9c87c6560363bc980d46da2a1f61f7a715699cdb1bbd431f",
    "bundled": false
   },
   "t020002": {
@@ -505,9 +505,9 @@
    "level": "乙級",
    "prof": "02000",
    "file": "packs/t020002.sqlite.gz",
-   "bytes": 3907584,
-   "gz_bytes": 3285590,
-   "sha256": "f943220babd7f20d4d6a90e38b46198c808309067d447ce43738a3baf8251cbc",
+   "bytes": 3919872,
+   "gz_bytes": 3292890,
+   "sha256": "1257eddf9a78ca3bdae7a20fba1bfd3e3247d0fb39d3811a4df10f466d389914",
    "bundled": false
   },
   "t020001": {
@@ -520,9 +520,9 @@
    "level": "甲級",
    "prof": "02000",
    "file": "packs/t020001.sqlite.gz",
-   "bytes": 8024064,
-   "gz_bytes": 7312020,
-   "sha256": "31f2aafebdf4a99edb724c5395098a62fbef7df991241921cd41bb20a8c29322",
+   "bytes": 8032256,
+   "gz_bytes": 7319550,
+   "sha256": "0442a620fa70fafc190ac3c869b2e4abb7b0a1560f037f03038e27a42c6b8fc7",
    "bundled": false
   },
   "t013003": {
@@ -535,9 +535,9 @@
    "level": "丙級",
    "prof": "01300",
    "file": "packs/t013003.sqlite.gz",
-   "bytes": 1454080,
-   "gz_bytes": 905328,
-   "sha256": "214a0400cec151c90f39559a6198fd31f52ab202213c51850fe33c6978d275be",
+   "bytes": 1466368,
+   "gz_bytes": 912772,
+   "sha256": "bc966e537e5a79e36ea8d116c538c5487e4f1e1df9eb6a3095cb92bdef405c38",
    "bundled": false
   },
   "t013002": {
@@ -550,9 +550,9 @@
    "level": "乙級",
    "prof": "01300",
    "file": "packs/t013002.sqlite.gz",
-   "bytes": 2572288,
-   "gz_bytes": 1922959,
-   "sha256": "efdcef96737a2201b42541161ecddaf36eff4b1566a6d5cbfb5488367e507603",
+   "bytes": 2580480,
+   "gz_bytes": 1930389,
+   "sha256": "fb27b6bc71ca4a79128eb83407cb5752d7cac9c4f700fd559677e1e49d0443b8",
    "bundled": false
   },
   "t013001": {
@@ -565,9 +565,9 @@
    "level": "甲級",
    "prof": "01300",
    "file": "packs/t013001.sqlite.gz",
-   "bytes": 1728512,
-   "gz_bytes": 1140925,
-   "sha256": "c13b6afbb3096262f73024a032adb0e9bf7817fc993cfe79b58525dc13d3b6e8",
+   "bytes": 1736704,
+   "gz_bytes": 1148148,
+   "sha256": "9a5afe8cce93500d3404b731ff4a4590b9d7c8dcb0fdb5be0f6cf7743b341d04",
    "bundled": false
   },
   "t185003": {
@@ -580,9 +580,9 @@
    "level": "丙級",
    "prof": "18500",
    "file": "packs/t185003.sqlite.gz",
-   "bytes": 1142784,
-   "gz_bytes": 539628,
-   "sha256": "f839a962cf6841275d3edefc8973d92c254e07cc0aabdc7a2098cab508dde135",
+   "bytes": 1155072,
+   "gz_bytes": 546998,
+   "sha256": "3cd10e487cc934f718e6d07808b890cd754f340297c29d284ff1658e34a3b956",
    "bundled": false
   },
   "t185002": {
@@ -595,9 +595,9 @@
    "level": "乙級",
    "prof": "18500",
    "file": "packs/t185002.sqlite.gz",
-   "bytes": 1658880,
-   "gz_bytes": 998937,
-   "sha256": "fb391b02c51379015c54867218ac8e9603c3f26996266b49be116f794938cdbe",
+   "bytes": 1667072,
+   "gz_bytes": 1005970,
+   "sha256": "25806dcdecba5f6a65348792c65028a26e09194f83e9ce9e4836a107d21ea565",
    "bundled": false
   },
   "t201003": {
@@ -610,9 +610,9 @@
    "level": "丙級",
    "prof": "20100",
    "file": "packs/t201003.sqlite.gz",
-   "bytes": 1126400,
-   "gz_bytes": 668435,
-   "sha256": "52f150c546bc8f472815c87eea71440ccf8c341072d0b59156be9e1cd9468dc8",
+   "bytes": 1138688,
+   "gz_bytes": 675876,
+   "sha256": "2219677348924a122abb32de85ad9ddbb8d2a65aea616acef450df8b5b93d526",
    "bundled": false
   },
   "t145003": {
@@ -625,9 +625,9 @@
    "level": "丙級",
    "prof": "14500",
    "file": "packs/t145003.sqlite.gz",
-   "bytes": 1576960,
-   "gz_bytes": 1030647,
-   "sha256": "a75b60584016fd165e17d5d17c8ce186be8d3668134cf7779aeced6775d07ed9",
+   "bytes": 1585152,
+   "gz_bytes": 1038101,
+   "sha256": "c56ac36990e892ec7a9bd492743f09a120a9994418a5c00cbf43995bfd06ca9c",
    "bundled": false
   },
   "t145002": {
@@ -640,9 +640,9 @@
    "level": "乙級",
    "prof": "14500",
    "file": "packs/t145002.sqlite.gz",
-   "bytes": 2568192,
-   "gz_bytes": 1997617,
-   "sha256": "f805eb785e3f6858289f0986ff3a470bc276ba400f6c83296c36dc080e04788e",
+   "bytes": 2580480,
+   "gz_bytes": 2004622,
+   "sha256": "4db8ee6386bae87adab480796e39562abbd9c02de35d72da031cb255da4e9ee5",
    "bundled": false
   },
   "hair": {
@@ -655,9 +655,9 @@
    "level": "丙級",
    "prof": "06700",
    "file": "packs/hair.sqlite.gz",
-   "bytes": 778240,
-   "gz_bytes": 287789,
-   "sha256": "3dfe24d2c14975aae34b9106d4a87c6baccde827d05f659a986e183264ccd4aa",
+   "bytes": 786432,
+   "gz_bytes": 295044,
+   "sha256": "44f023b76a7cba269d0d169c2c1280eb4b9fcf52ea0bfcdb7b4f263abcb2acd7",
    "bundled": false
   },
   "t067002": {
@@ -670,9 +670,9 @@
    "level": "乙級",
    "prof": "06700",
    "file": "packs/t067002.sqlite.gz",
-   "bytes": 778240,
-   "gz_bytes": 288489,
-   "sha256": "c2996ab134b57c7d00d8ebdd3a9587e00c9aaffcb37073ba8a9113d60d9c068d",
+   "bytes": 786432,
+   "gz_bytes": 295774,
+   "sha256": "0f6ebcb8d4c7506936626d3595277a9f34b23b440a00fea9c9547c6017afabf4",
    "bundled": false
   },
   "t096003": {
@@ -685,9 +685,9 @@
    "level": "丙級",
    "prof": "09600",
    "file": "packs/t096003.sqlite.gz",
-   "bytes": 1032192,
-   "gz_bytes": 363130,
-   "sha256": "788ffe9aeaf49c669c9cf1dc37e51eedac4ec234af85d696081e9b6b250641ac",
+   "bytes": 1036288,
+   "gz_bytes": 370416,
+   "sha256": "b1e1206000daad4df7db0303baff5043ef3e6d9f9ba385630be86f00cdbe8352",
    "bundled": false
   },
   "t096002": {
@@ -700,9 +700,9 @@
    "level": "乙級",
    "prof": "09600",
    "file": "packs/t096002.sqlite.gz",
-   "bytes": 1069056,
-   "gz_bytes": 375914,
-   "sha256": "eaf6780b866661ee812f22c0f866f88a7e104362a20af01317abfcdf6e19e9d6",
+   "bytes": 1073152,
+   "gz_bytes": 383143,
+   "sha256": "c0a7a033fdb2168afaee1f09b902dffb8b1b468a020ec8d5ba647d423e9e91ab",
    "bundled": false
   },
   "t001003": {
@@ -715,9 +715,9 @@
    "level": "丙級",
    "prof": "00100",
    "file": "packs/t001003.sqlite.gz",
-   "bytes": 765952,
-   "gz_bytes": 292059,
-   "sha256": "14044aaa61e4e3161eb8403294b8e5a7d6f28b1956b1966110e9a1d5080db83d",
+   "bytes": 774144,
+   "gz_bytes": 299431,
+   "sha256": "b1da70725873d150a445e6ffb0a6a4d5b8845a89b09a7a490463bc9ed6278fde",
    "bundled": false
   },
   "t001002": {
@@ -730,9 +730,9 @@
    "level": "乙級",
    "prof": "00100",
    "file": "packs/t001002.sqlite.gz",
-   "bytes": 1101824,
-   "gz_bytes": 514649,
-   "sha256": "ec12f5bf0204014dd79e44aba4eee9ac60c1425054154e80dda87f136b764296",
+   "bytes": 1114112,
+   "gz_bytes": 522038,
+   "sha256": "98d5c4fec7593eae5848431ff9953a415fef859d268edab91330bdf9b452f4c3",
    "bundled": false
   },
   "t001001": {
@@ -745,9 +745,9 @@
    "level": "甲級",
    "prof": "00100",
    "file": "packs/t001001.sqlite.gz",
-   "bytes": 974848,
-   "gz_bytes": 443603,
-   "sha256": "e760bb3bfebcaf4f225420094eee2cbbf6708e3802ba1f3cc3116314e65b8b9a",
+   "bytes": 987136,
+   "gz_bytes": 450946,
+   "sha256": "0fef7d6128d097a6d3e077544e0f53ebccaccaf0351ba5fbe150b3929aa724be",
    "bundled": false
   },
   "excavator": {
@@ -760,9 +760,9 @@
    "level": "單一級",
    "prof": "07002",
    "file": "packs/excavator.sqlite.gz",
-   "bytes": 851968,
-   "gz_bytes": 367065,
-   "sha256": "466bd803ba98eecaf37b2e5e5d164f229515528679b9c26ba5d95bd8a961f0a6",
+   "bytes": 860160,
+   "gz_bytes": 374414,
+   "sha256": "fc038cc714ca4202a2994f8ec6535c1a6169a05186cb66fdd016c8e5097f7c05",
    "bundled": false
   },
   "t016003": {
@@ -775,9 +775,9 @@
    "level": "丙級",
    "prof": "01600",
    "file": "packs/t016003.sqlite.gz",
-   "bytes": 1204224,
-   "gz_bytes": 687718,
-   "sha256": "926146b414cc8b7a4f47b7c3557201b7538ee9ffb5910c4ecbcd4d870fdfa197",
+   "bytes": 1216512,
+   "gz_bytes": 695136,
+   "sha256": "3c9839fedcf2e17adfd96c10e57a22705911101f9dc593c5b95ae015d52ba325",
    "bundled": false
   },
   "t016002": {
@@ -790,9 +790,9 @@
    "level": "乙級",
    "prof": "01600",
    "file": "packs/t016002.sqlite.gz",
-   "bytes": 1327104,
-   "gz_bytes": 769266,
-   "sha256": "c6b7f92ed867ef04a3eba46d44586c390826aa5c47e8da3ee9054e9069262ce6",
+   "bytes": 1339392,
+   "gz_bytes": 776670,
+   "sha256": "7caaf113a965fc0bcb117e689a7c6c3b2921c71f977da02a2fe3ce36236cb7cc",
    "bundled": false
   },
   "t220001": {
@@ -805,9 +805,9 @@
    "level": "甲級",
    "prof": "22000",
    "file": "packs/t220001.sqlite.gz",
-   "bytes": 876544,
-   "gz_bytes": 375305,
-   "sha256": "4c996207401d061c3c0eded775754e2046d1c0298303107049639ebfedc31494",
+   "bytes": 888832,
+   "gz_bytes": 382626,
+   "sha256": "2fa3b4517d46448d34879a6a7a945df7cec2cf2d171777dc1a0939be840e4881",
    "bundled": false
   },
   "t030003": {
@@ -820,9 +820,9 @@
    "level": "丙級",
    "prof": "03000",
    "file": "packs/t030003.sqlite.gz",
-   "bytes": 720896,
-   "gz_bytes": 272093,
-   "sha256": "695514d9828629268bcd87b65da4060a332480a40b84621b87563b678f19247f",
+   "bytes": 733184,
+   "gz_bytes": 279554,
+   "sha256": "f66a3cdf9bcea8e03c954d831dcd333c5c777e89fd0636c4479a8e167ba1247b",
    "bundled": false
   },
   "t030002": {
@@ -835,9 +835,9 @@
    "level": "乙級",
    "prof": "03000",
    "file": "packs/t030002.sqlite.gz",
-   "bytes": 827392,
-   "gz_bytes": 338836,
-   "sha256": "56bfaf90e030652ec0bae5ef5cc3786b37ee18839c12d3c24381d331f1dd6bf9",
+   "bytes": 839680,
+   "gz_bytes": 346129,
+   "sha256": "3523e2bae10f016b7d1e87f24dd602bd4d3d3f21533f1f2ec897d123475b0f51",
    "bundled": false
   },
   "t221001": {
@@ -850,9 +850,9 @@
    "level": "甲級",
    "prof": "22100",
    "file": "packs/t221001.sqlite.gz",
-   "bytes": 921600,
-   "gz_bytes": 389988,
-   "sha256": "4cb173d4c3e560ef0a057f77212ee02de2340304ee100fcdb6c2d58499430f6e",
+   "bytes": 933888,
+   "gz_bytes": 397373,
+   "sha256": "ae8a6cafa8d393e1a3a7a24df906edbf180d37aa59cffdfdbd2c1390df016a24",
    "bundled": false
   },
   "t125002": {
@@ -865,9 +865,9 @@
    "level": "乙級",
    "prof": "12500",
    "file": "packs/t125002.sqlite.gz",
-   "bytes": 1003520,
-   "gz_bytes": 449726,
-   "sha256": "910f4bb4cd06a75a82709190c30ceb7ec9655dbd614149e87a70730881331aea",
+   "bytes": 1015808,
+   "gz_bytes": 457004,
+   "sha256": "c7163758783e46b71498f2ba734fb441fe608dd13d8c0f3671622461ad5bd3fc",
    "bundled": false
   },
   "t117002": {
@@ -880,9 +880,9 @@
    "level": "乙級",
    "prof": "11700",
    "file": "packs/t117002.sqlite.gz",
-   "bytes": 5275648,
-   "gz_bytes": 4576224,
-   "sha256": "4ba90d229733311753099656aee471e835d5e5fa23b8eef49ee1e5397d87d22f",
+   "bytes": 5283840,
+   "gz_bytes": 4583586,
+   "sha256": "6b7203c3c33c64dfe28b6c18b73656b4532c477248c56bc4ecb39a01a4587b44",
    "bundled": false
   },
   "t117001": {
@@ -895,9 +895,9 @@
    "level": "甲級",
    "prof": "11700",
    "file": "packs/t117001.sqlite.gz",
-   "bytes": 9519104,
-   "gz_bytes": 8775495,
-   "sha256": "f36ed181e222a2136134d0d08732c68da383bff7f79e1b321e3d9183a5c72077",
+   "bytes": 9531392,
+   "gz_bytes": 8782538,
+   "sha256": "63bc9ce6ce2e8f1e7da9245c557610a5c15329f4a14506dd4cdd8217a9889a84",
    "bundled": false
   },
   "t042003": {
@@ -910,9 +910,9 @@
    "level": "丙級",
    "prof": "04200",
    "file": "packs/t042003.sqlite.gz",
-   "bytes": 1130496,
-   "gz_bytes": 579544,
-   "sha256": "d4c6d9f02190960b9bf7661c78519e24ca06a50d5881ce45a16d25413a2888af",
+   "bytes": 1138688,
+   "gz_bytes": 586610,
+   "sha256": "6020d2d75ebb6111ed6462c4c9453f0c16d9d752a7bf5430dbe32da0233cf7c6",
    "bundled": false
   },
   "t140003": {
@@ -925,9 +925,9 @@
    "level": "丙級",
    "prof": "14000",
    "file": "packs/t140003.sqlite.gz",
-   "bytes": 1015808,
-   "gz_bytes": 362732,
-   "sha256": "33c73e06d11f037aecbcc9c6ea11de3d6c05f023ed8df9f3dfa9477bf2cf5b47",
+   "bytes": 1019904,
+   "gz_bytes": 370011,
+   "sha256": "8f18f05f48a2f6a9acc9c2c133bfff1546fb122933a119788dc43b2367ee8748",
    "bundled": false
   },
   "t140002": {
@@ -940,9 +940,9 @@
    "level": "乙級",
    "prof": "14000",
    "file": "packs/t140002.sqlite.gz",
-   "bytes": 1368064,
-   "gz_bytes": 658216,
-   "sha256": "f8fffd56f20376b5235fb729ec2ac847185fd8cc67ca16a1c9b3240fccee038e",
+   "bytes": 1372160,
+   "gz_bytes": 665329,
+   "sha256": "414e5fc0a65c7c752dd5249451447e22bb107f8b948be5772a42a75b60f8027c",
    "bundled": false
   },
   "t208003": {
@@ -955,9 +955,9 @@
    "level": "丙級",
    "prof": "20800",
    "file": "packs/t208003.sqlite.gz",
-   "bytes": 1884160,
-   "gz_bytes": 1304992,
-   "sha256": "d156a625ea9bc4c754489ade4d6c8c91cb35141b698e156dcc882d5f72af555f",
+   "bytes": 1892352,
+   "gz_bytes": 1312458,
+   "sha256": "df5388984c685708e4ddd2d202c67e034fc2f72ddccd1d616190d0bf11d3134a",
    "bundled": false
   },
   "t208002": {
@@ -970,9 +970,9 @@
    "level": "乙級",
    "prof": "20800",
    "file": "packs/t208002.sqlite.gz",
-   "bytes": 3522560,
-   "gz_bytes": 2746081,
-   "sha256": "7d28f5c0ace5d831cf1866334513c8dd5e35dced70fa4f46abdc3977fe177a00",
+   "bytes": 3534848,
+   "gz_bytes": 2753609,
+   "sha256": "a062d05c8468f3aeff51567e1ab13bcb34254983faa655dbec5febcaf3701e6b",
    "bundled": false
   },
   "t211013": {
@@ -985,9 +985,9 @@
    "level": "丙級",
    "prof": "21101",
    "file": "packs/t211013.sqlite.gz",
-   "bytes": 1380352,
-   "gz_bytes": 880167,
-   "sha256": "9aa5c5db72ce4da78979622ded4b6c53f13112ac39b8f746ee9f0ea6efb8dc73",
+   "bytes": 1388544,
+   "gz_bytes": 887508,
+   "sha256": "12f187aa6e0b2f5d5e47d1be4733355a22fbdac6ca57e82f69f240024b42fecd",
    "bundled": false
   },
   "t203003": {
@@ -1000,9 +1000,9 @@
    "level": "丙級",
    "prof": "20300",
    "file": "packs/t203003.sqlite.gz",
-   "bytes": 761856,
-   "gz_bytes": 279039,
-   "sha256": "3ebe0d0dc999609abc62df77be8af6963c752bfd407e7b987ade0732eafdce5e",
+   "bytes": 770048,
+   "gz_bytes": 286343,
+   "sha256": "e731e6bf05737fae20ed2d278c486f3e84a1d47b633ede352615acba57201554",
    "bundled": false
   },
   "t203002": {
@@ -1015,9 +1015,9 @@
    "level": "乙級",
    "prof": "20300",
    "file": "packs/t203002.sqlite.gz",
-   "bytes": 868352,
-   "gz_bytes": 326281,
-   "sha256": "84b58cbf19574c513fbb51a28799ce26509d9b9f9bfcdf9b19e9cbdf4a332f14",
+   "bytes": 876544,
+   "gz_bytes": 333498,
+   "sha256": "049897f79586a658278f7bcd18ccbfc3ba60a2054af9f411f9d5dc7ec7bc091d",
    "bundled": false
   },
   "t172003": {
@@ -1030,9 +1030,9 @@
    "level": "丙級",
    "prof": "17200",
    "file": "packs/t172003.sqlite.gz",
-   "bytes": 1077248,
-   "gz_bytes": 554017,
-   "sha256": "2339125d68b2d3fed4bde03c15ce6540d00a3909fa88d3f13fce39aa7973e079",
+   "bytes": 1093632,
+   "gz_bytes": 573689,
+   "sha256": "8e48adc4426d91cd7f18582c6d2d15e90b101afd16c01d1eee606211b4871abd",
    "bundled": false
   },
   "t172002": {
@@ -1045,9 +1045,9 @@
    "level": "乙級",
    "prof": "17200",
    "file": "packs/t172002.sqlite.gz",
-   "bytes": 1527808,
-   "gz_bytes": 879075,
-   "sha256": "2def5cc5e17b0047288a594d0462ccbb6e5b6c5adf902733aac6d627aa3cec0a",
+   "bytes": 1544192,
+   "gz_bytes": 898643,
+   "sha256": "3fb0fca24915b7075faf3936d219428775ebab1f1f5b0ceef3e502ca103553bf",
    "bundled": false
   },
   "t200003": {
@@ -1060,9 +1060,9 @@
    "level": "丙級",
    "prof": "20000",
    "file": "packs/t200003.sqlite.gz",
-   "bytes": 843776,
-   "gz_bytes": 297440,
-   "sha256": "b80cdda6d7cd524dda55b7d24c6474f20c3b6bb8174209827bed7ed84afbe909",
+   "bytes": 851968,
+   "gz_bytes": 304821,
+   "sha256": "f7332210b154c058b1f188ff7fd8a096c3ee42a79f1828a704e3dcec245cab05",
    "bundled": false
   },
   "t200002": {
@@ -1075,9 +1075,9 @@
    "level": "乙級",
    "prof": "20000",
    "file": "packs/t200002.sqlite.gz",
-   "bytes": 913408,
-   "gz_bytes": 331304,
-   "sha256": "e6c6e156d74f94e48bf83f4d830e27d3d7b3fd5079d088893349242aef0c958e",
+   "bytes": 921600,
+   "gz_bytes": 338672,
+   "sha256": "961c4036cf1ff5ede992c50935123d709fad3077cd85ae66d9e9014910913aa9",
    "bundled": false
   },
   "t070044": {
@@ -1090,9 +1090,9 @@
    "level": "單一級",
    "prof": "07004",
    "file": "packs/t070044.sqlite.gz",
-   "bytes": 835584,
-   "gz_bytes": 350401,
-   "sha256": "1f7b1751c751ca57a1dff5329e4a9668a24c3a23f649e0b99c2ccb0c6ecd39c7",
+   "bytes": 847872,
+   "gz_bytes": 357883,
+   "sha256": "1513d5fc8fd33e39e77adc9584f180b0a42ba2fc0336a66f746a4382b56a03b3",
    "bundled": false
   },
   "t021003": {
@@ -1105,9 +1105,9 @@
    "level": "丙級",
    "prof": "02100",
    "file": "packs/t021003.sqlite.gz",
-   "bytes": 749568,
-   "gz_bytes": 286377,
-   "sha256": "5e81d21fd98ece33ced9f0a51c26c5f49f3579daa7aa17860af54bde186db243",
+   "bytes": 757760,
+   "gz_bytes": 293727,
+   "sha256": "0ab6eeb172f9dab4d67d63e191eb5892bc559aaf07c813f6d51bbea26eb554d9",
    "bundled": false
   },
   "t021002": {
@@ -1120,9 +1120,9 @@
    "level": "乙級",
    "prof": "02100",
    "file": "packs/t021002.sqlite.gz",
-   "bytes": 815104,
-   "gz_bytes": 335247,
-   "sha256": "c1bf6b45d4aeb36ca04c60e03080c88dbf7277e95756747ced57b7fecfc1e949",
+   "bytes": 823296,
+   "gz_bytes": 342603,
+   "sha256": "0cbf6ebfabeea6897760bef6c1a226651dcc06c3329b7aedead673177bb18478",
    "bundled": false
   },
   "t099004": {
@@ -1135,9 +1135,9 @@
    "level": "單一級",
    "prof": "09900",
    "file": "packs/t099004.sqlite.gz",
-   "bytes": 757760,
-   "gz_bytes": 278663,
-   "sha256": "7fc4d11b20aa5d8808ea6a91e93b7e3302f2c281bfd1407542b14eae80a384e5",
+   "bytes": 765952,
+   "gz_bytes": 286030,
+   "sha256": "2dfcb5c87985754eab909e84b70abcbd84c7e7e2b41c4e5337e8785bc4366ceb",
    "bundled": false
   },
   "catering": {
@@ -1150,9 +1150,9 @@
    "level": "丙級",
    "prof": "21500",
    "file": "packs/catering.sqlite.gz",
-   "bytes": 1118208,
-   "gz_bytes": 452840,
-   "sha256": "88438bf9fd9aea6969825ead2f1948785ec3fdad104c8a63ad959dec5bea15f8",
+   "bytes": 1126400,
+   "gz_bytes": 460172,
+   "sha256": "46a26541c1d1beefad627e02e313a775531329dc8b9d87d393feb48c3e6d9b9d",
    "bundled": false
   },
   "t191002": {
@@ -1165,9 +1165,9 @@
    "level": "乙級",
    "prof": "19100",
    "file": "packs/t191002.sqlite.gz",
-   "bytes": 1294336,
-   "gz_bytes": 736478,
-   "sha256": "bb3d007826b368aa4e6d8b8bc9a2bb8f94074edfc50be7681148be8a4bdd3f63",
+   "bytes": 1302528,
+   "gz_bytes": 743879,
+   "sha256": "979eb649551f39e0607106e857ae439fcffdc519b29f66d8a33df87dfa0cb47b",
    "bundled": false
   },
   "t176003": {
@@ -1180,9 +1180,9 @@
    "level": "丙級",
    "prof": "17600",
    "file": "packs/t176003.sqlite.gz",
-   "bytes": 872448,
-   "gz_bytes": 370725,
-   "sha256": "d0dcd5ae2b9e76d0097b5c4cb5f4f029428f69ed1eaf24bd40eafa3e90fcbe93",
+   "bytes": 880640,
+   "gz_bytes": 378011,
+   "sha256": "b990777bb77b3b4392a2694c64bee3ed28a7df3b0fc1505db618e57ef9ba977e",
    "bundled": false
   },
   "t176002": {
@@ -1195,9 +1195,9 @@
    "level": "乙級",
    "prof": "17600",
    "file": "packs/t176002.sqlite.gz",
-   "bytes": 811008,
-   "gz_bytes": 304323,
-   "sha256": "dab6a10f82d28a2ff120a02417797376ef0ebebcdfbdc1a6ded8ef89bd8e11da",
+   "bytes": 819200,
+   "gz_bytes": 311563,
+   "sha256": "cd8873adbd89dc230c11055401d0b433f49a1399511e7933f4db8f9ff98f814f",
    "bundled": false
   },
   "t064003": {
@@ -1210,9 +1210,9 @@
    "level": "丙級",
    "prof": "06400",
    "file": "packs/t064003.sqlite.gz",
-   "bytes": 999424,
-   "gz_bytes": 498600,
-   "sha256": "13746035c402e30e47a89434f44edded2ce493d35aff124d9bfad8d441f04a57",
+   "bytes": 1011712,
+   "gz_bytes": 505966,
+   "sha256": "45a37d2302094c53f860c09e0cda242715c92d1dd6a689735245ef0f65b63bc5",
    "bundled": false
   },
   "t064002": {
@@ -1225,9 +1225,9 @@
    "level": "乙級",
    "prof": "06400",
    "file": "packs/t064002.sqlite.gz",
-   "bytes": 1245184,
-   "gz_bytes": 706768,
-   "sha256": "4018f1752e7850d80282e19b228784d1175e51132c3d8ec34a6f59b21e511a5f",
+   "bytes": 1253376,
+   "gz_bytes": 713950,
+   "sha256": "4b02fda425ebbf3db15f1f6749e703b0b7c7c553e94b0c7de87385c1e05ab1e9",
    "bundled": false
   },
   "t182012": {
@@ -1240,9 +1240,9 @@
    "level": "乙級",
    "prof": "18201",
    "file": "packs/t182012.sqlite.gz",
-   "bytes": 2592768,
-   "gz_bytes": 1778858,
-   "sha256": "b43aa94ebc24f3272b03a6e72c8590cb2736b33e97500fe9d9d23bdefb2cc4d2",
+   "bytes": 2600960,
+   "gz_bytes": 1786227,
+   "sha256": "c5097fe9963874b9811c51bc032e7b90f92ae98bc84f31bd925f25063e0cf60f",
    "bundled": false
   },
   "t133003": {
@@ -1255,9 +1255,9 @@
    "level": "丙級",
    "prof": "13300",
    "file": "packs/t133003.sqlite.gz",
-   "bytes": 741376,
-   "gz_bytes": 271205,
-   "sha256": "b6975f25c6df0c0fe9a44b9babccb70f99deed42fa485bf8c035ab24289985eb",
+   "bytes": 749568,
+   "gz_bytes": 278504,
+   "sha256": "cf4c543b09858527c3a327b61feb6b1761dac9c126c3248e55e72e60c8337ad3",
    "bundled": false
   },
   "t031003": {
@@ -1270,9 +1270,9 @@
    "level": "丙級",
    "prof": "03100",
    "file": "packs/t031003.sqlite.gz",
-   "bytes": 704512,
-   "gz_bytes": 260860,
-   "sha256": "2bac11857eeaf1741b50ad473bbce55d70036abaaf1725db40acff1ef207f0fc",
+   "bytes": 712704,
+   "gz_bytes": 268063,
+   "sha256": "3c8af5ddcb24a45c037db0de62564a38626bd3f51398c448af01da82659d4105",
    "bundled": false
   },
   "t031002": {
@@ -1285,9 +1285,9 @@
    "level": "乙級",
    "prof": "03100",
    "file": "packs/t031002.sqlite.gz",
-   "bytes": 815104,
-   "gz_bytes": 314911,
-   "sha256": "3ca5ddd6e7ab81da31afa91523294c1d501622c04241e4c2e96bb3f43d13b324",
+   "bytes": 827392,
+   "gz_bytes": 322165,
+   "sha256": "f50d3765c0dab52643ebfa14d424a5e999d81a09835c7fe0899b497b4fd7f08f",
    "bundled": false
   },
   "t031001": {
@@ -1300,9 +1300,9 @@
    "level": "甲級",
    "prof": "03100",
    "file": "packs/t031001.sqlite.gz",
-   "bytes": 851968,
-   "gz_bytes": 354163,
-   "sha256": "7946758b6a46be01068dd8c37623c05363852765ad4f5c0272d0411094ed61ba",
+   "bytes": 860160,
+   "gz_bytes": 361458,
+   "sha256": "2a2b5e8b164f6c31ac8d80d155b8065417c05cb73b04a2ca8b9cb23e73aebfdb",
    "bundled": false
   },
   "t170003": {
@@ -1315,9 +1315,9 @@
    "level": "丙級",
    "prof": "17000",
    "file": "packs/t170003.sqlite.gz",
-   "bytes": 2494464,
-   "gz_bytes": 1823144,
-   "sha256": "5774c51a0803184b0f704d331ff2124246e8df9e0882834fb7774426135b059f",
+   "bytes": 2506752,
+   "gz_bytes": 1830716,
+   "sha256": "2974d6c1b885235e0c15778931b133225c5415b5320a6eca0f8364505b95d6ae",
    "bundled": false
   },
   "t170002": {
@@ -1330,9 +1330,9 @@
    "level": "乙級",
    "prof": "17000",
    "file": "packs/t170002.sqlite.gz",
-   "bytes": 10444800,
-   "gz_bytes": 8715792,
-   "sha256": "af0323d8a87bdd64aa3d115462ac062f943b2cc989c6add2dcd160dc58c0f54e",
+   "bytes": 10452992,
+   "gz_bytes": 8722927,
+   "sha256": "a73ea416bdbd617e3b214869436547a4aa2ce9c8578e7a39a7a48638dc1f51dd",
    "bundled": false
   },
   "t080003": {
@@ -1345,9 +1345,9 @@
    "level": "丙級",
    "prof": "08000",
    "file": "packs/t080003.sqlite.gz",
-   "bytes": 2502656,
-   "gz_bytes": 1886556,
-   "sha256": "1123b018302560fd8a890b8dd1fab9d4e1d4146f5a0ebab04e9156b0c4f458c0",
+   "bytes": 2510848,
+   "gz_bytes": 1894112,
+   "sha256": "ee6b473c0062ec3b5f9fe43a24625c0fa907f36240c897f378124d9a8a1ac566",
    "bundled": false
   },
   "t080002": {
@@ -1360,9 +1360,9 @@
    "level": "乙級",
    "prof": "08000",
    "file": "packs/t080002.sqlite.gz",
-   "bytes": 3883008,
-   "gz_bytes": 3025356,
-   "sha256": "a80f16c6af3018432028b1ce42f84366c51ce8f11bbe0efc317ecfd0c567cbc1",
+   "bytes": 3895296,
+   "gz_bytes": 3032591,
+   "sha256": "415c0a72b0fe95b4ce49baecbc20a851b78439635ec3b9e7461b5bfd0a1c279a",
    "bundled": false
   },
   "t183003": {
@@ -1375,9 +1375,9 @@
    "level": "丙級",
    "prof": "18300",
    "file": "packs/t183003.sqlite.gz",
-   "bytes": 1179648,
-   "gz_bytes": 552139,
-   "sha256": "c9637e9f38ca8219d73a16bde6be2b6edf2d99d87924e7b2ad2cbced162da922",
+   "bytes": 1191936,
+   "gz_bytes": 559524,
+   "sha256": "df40265150a88cacbb952dbf78cf58bc6f9c36702c8ac4db611388da8acc0262",
    "bundled": false
   },
   "t226004": {
@@ -1390,9 +1390,9 @@
    "level": "單一級",
    "prof": "22600",
    "file": "packs/t226004.sqlite.gz",
-   "bytes": 778240,
-   "gz_bytes": 279898,
-   "sha256": "be319a4b2697671113fb12c933bec42982a799e19aa7c90914a8e489fddce089",
+   "bytes": 786432,
+   "gz_bytes": 287047,
+   "sha256": "bb36deac2db11eed1d4a0c87686e7d477ac9d172e3a4e095f4b11bd2883939eb",
    "bundled": false
   },
   "t091004": {
@@ -1405,9 +1405,9 @@
    "level": "單一級",
    "prof": "09100",
    "file": "packs/t091004.sqlite.gz",
-   "bytes": 1253376,
-   "gz_bytes": 692798,
-   "sha256": "796e98783f135ff8b251df9b733117e1be23c3ac177588c251517be1f5820239",
+   "bytes": 1261568,
+   "gz_bytes": 700200,
+   "sha256": "abdcd4c855a5301fb224d376eff84dd8b9e00ed2d30fcc3870324cf81f2c8e24",
    "bundled": false
   },
   "t040003": {
@@ -1420,9 +1420,9 @@
    "level": "丙級",
    "prof": "04000",
    "file": "packs/t040003.sqlite.gz",
-   "bytes": 1048576,
-   "gz_bytes": 569456,
-   "sha256": "e0d9ba67d6363cd0a40387f078d9209269a60ab0f07e0bdd3358c6db0287aec8",
+   "bytes": 1056768,
+   "gz_bytes": 576809,
+   "sha256": "a73a904b96b4fcafdae201ea475e37a6c2a5620e769b908ab5047b896103a88a",
    "bundled": false
   },
   "t040002": {
@@ -1435,9 +1435,9 @@
    "level": "乙級",
    "prof": "04000",
    "file": "packs/t040002.sqlite.gz",
-   "bytes": 1249280,
-   "gz_bytes": 730457,
-   "sha256": "2ecb85acdcd09247ae80176a4117acf69f5ee68b384f28183e00066cb8995264",
+   "bytes": 1261568,
+   "gz_bytes": 737859,
+   "sha256": "2142b68eaeef178669e5350abb7c5f6ef89f6c1d4ad21c1d2bc1dfbda92593d6",
    "bundled": false
   },
   "t040001": {
@@ -1450,9 +1450,9 @@
    "level": "甲級",
    "prof": "04000",
    "file": "packs/t040001.sqlite.gz",
-   "bytes": 2854912,
-   "gz_bytes": 2200741,
-   "sha256": "fa648448c8192c07d3cc0bbdfd75c4898c8380c2e2cefb54fe958518fd6d83ce",
+   "bytes": 2863104,
+   "gz_bytes": 2208109,
+   "sha256": "7e1bfa22fba56a364caf84495607c6c84869cb4006a1439a2df9c7f50a62bce2",
    "bundled": false
   },
   "t060003": {
@@ -1465,9 +1465,9 @@
    "level": "丙級",
    "prof": "06000",
    "file": "packs/t060003.sqlite.gz",
-   "bytes": 749568,
-   "gz_bytes": 276874,
-   "sha256": "78f244177b68415c22a3fc48aeaa13e3915e5895df9b6d395d44a60bc29d72d4",
+   "bytes": 757760,
+   "gz_bytes": 284221,
+   "sha256": "cabc576fdf191fdba507c7b16fbdf65709815ee62dd8bd82fae4500dd92c7efc",
    "bundled": false
   },
   "t060002": {
@@ -1480,9 +1480,9 @@
    "level": "乙級",
    "prof": "06000",
    "file": "packs/t060002.sqlite.gz",
-   "bytes": 802816,
-   "gz_bytes": 291637,
-   "sha256": "5a077384e08f841a3291cadca9e3488b3bb5003fdfd44a2233c910f3986f7593",
+   "bytes": 811008,
+   "gz_bytes": 299147,
+   "sha256": "c6203c9ef0b2f73de05d29a1a11629db20398b22cca84cdf418da59e852de3b7",
    "bundled": false
   },
   "t004004": {
@@ -1495,9 +1495,9 @@
    "level": "單一級",
    "prof": "00400",
    "file": "packs/t004004.sqlite.gz",
-   "bytes": 1306624,
-   "gz_bytes": 736176,
-   "sha256": "641044944d9a4cf6c0b5b3473005208c70b52315da5d448914189be433bbf36d",
+   "bytes": 1314816,
+   "gz_bytes": 743536,
+   "sha256": "a155c163789c97bc71829b7acf9aca7488da9b9149d49cc300ea599c678eb7bd",
    "bundled": false
   },
   "t092003": {
@@ -1510,9 +1510,9 @@
    "level": "丙級",
    "prof": "09200",
    "file": "packs/t092003.sqlite.gz",
-   "bytes": 1028096,
-   "gz_bytes": 364233,
-   "sha256": "698f6d37d0efdd43704dd0aaf340844540a7300146ec07d5c0db220914963982",
+   "bytes": 1032192,
+   "gz_bytes": 371527,
+   "sha256": "a6ab73e63cfaf7e6c3cdcce974fe311f7425ac6094cbe96437272b15ebd9f7ae",
    "bundled": false
   },
   "t092002": {
@@ -1525,9 +1525,9 @@
    "level": "乙級",
    "prof": "09200",
    "file": "packs/t092002.sqlite.gz",
-   "bytes": 1114112,
-   "gz_bytes": 389188,
-   "sha256": "7852a067f79acf52b8886a2e670cf06af540cc801bc7b4533c0dfaf5e456065d",
+   "bytes": 1122304,
+   "gz_bytes": 396548,
+   "sha256": "1aced7e1e2d3dcbbeb00262e68ee964deceb52e92301f14e424225e9de82a43c",
    "bundled": false
   },
   "t211023": {
@@ -1540,9 +1540,9 @@
    "level": "丙級",
    "prof": "21102",
    "file": "packs/t211023.sqlite.gz",
-   "bytes": 1495040,
-   "gz_bytes": 972688,
-   "sha256": "a4585dad156ce4571a29bbc133d9d941998b6e16dec99c388b018fc067946f8e",
+   "bytes": 1503232,
+   "gz_bytes": 980028,
+   "sha256": "71b87659cf9f8ee9f4191269236aef09c9d626e98e5f1766dfcdbdbac8358c1e",
    "bundled": false
   },
   "t123003": {
@@ -1555,9 +1555,9 @@
    "level": "丙級",
    "prof": "12300",
    "file": "packs/t123003.sqlite.gz",
-   "bytes": 987136,
-   "gz_bytes": 453668,
-   "sha256": "c381284e348c73be0f30ea9e0ccf049612b82fef0b1ce95d8b15848ae635c5e8",
+   "bytes": 995328,
+   "gz_bytes": 461007,
+   "sha256": "9985b59e4dcaffca06eef529538e8fe5fc2e01dafea72d37b3a72821da9bd982",
    "bundled": false
   },
   "t123002": {
@@ -1570,9 +1570,9 @@
    "level": "乙級",
    "prof": "12300",
    "file": "packs/t123002.sqlite.gz",
-   "bytes": 1056768,
-   "gz_bytes": 479947,
-   "sha256": "13f8d96c08da4334ff9d70ee9d715eb932abe9078de7ffb0eb4c40c0ff337661",
+   "bytes": 1064960,
+   "gz_bytes": 487301,
+   "sha256": "5fbb431d2d10426aa362433194030a841e996c7092023e10edb798325a770631",
    "bundled": false
   },
   "t173003": {
@@ -1585,9 +1585,9 @@
    "level": "丙級",
    "prof": "17300",
    "file": "packs/t173003.sqlite.gz",
-   "bytes": 1036288,
-   "gz_bytes": 522871,
-   "sha256": "66adf100f71ede63a24ea5c58732387962f82fb8b547ab38c0174d51a333c708",
+   "bytes": 1052672,
+   "gz_bytes": 542674,
+   "sha256": "571665d25e1d4163e4e562fc5dfb81afcb84a3fb8cb8806e6dab5ee18e2db14f",
    "bundled": false
   },
   "t173002": {
@@ -1600,9 +1600,9 @@
    "level": "乙級",
    "prof": "17300",
    "file": "packs/t173002.sqlite.gz",
-   "bytes": 1802240,
-   "gz_bytes": 1194661,
-   "sha256": "bbf6b2dce024f50040f091b3a59007dadeb7e1af94337fc3a5a2cc416a253a3b",
+   "bytes": 1818624,
+   "gz_bytes": 1214134,
+   "sha256": "e52cb834403fce2405e9e94877ce4c1d74c2c51a90cc935d724fc2f5a014bca1",
    "bundled": false
   },
   "t042022": {
@@ -1615,9 +1615,9 @@
    "level": "乙級",
    "prof": "04202",
    "file": "packs/t042022.sqlite.gz",
-   "bytes": 1638400,
-   "gz_bytes": 1001755,
-   "sha256": "93c17bb7ee46a1413b5c4ad078569905735ba3b56c2dd51e427549718b483337",
+   "bytes": 1646592,
+   "gz_bytes": 1009189,
+   "sha256": "633a465694c5c7e6b68a8cc3a497639575bf547abcfb8982838929488463de03",
    "bundled": false
   },
   "t042021": {
@@ -1630,9 +1630,9 @@
    "level": "甲級",
    "prof": "04202",
    "file": "packs/t042021.sqlite.gz",
-   "bytes": 2056192,
-   "gz_bytes": 1400676,
-   "sha256": "3a5915b587599d1d95d038eea8ef1c90174859ee723b751efb583c6b18a3683a",
+   "bytes": 2064384,
+   "gz_bytes": 1408020,
+   "sha256": "34938b7286a08f1540eade062ac41ca61329b56a3e8004813387df0cf2fcf230",
    "bundled": false
   },
   "chinese_cook_veg": {
@@ -1645,9 +1645,9 @@
    "level": "丙級",
    "prof": "07601",
    "file": "packs/chinese_cook_veg.sqlite.gz",
-   "bytes": 1015808,
-   "gz_bytes": 363523,
-   "sha256": "390b5e61104da833a840c93a78266e771ec7180aa11adbfe499e3e375149a5d5",
+   "bytes": 1019904,
+   "gz_bytes": 370770,
+   "sha256": "8c8058f8aec7cbb3b264bc66b321291b3d687278cd28be9a0c721e51eca0f127",
    "bundled": false
   },
   "t076012": {
@@ -1660,9 +1660,9 @@
    "level": "乙級",
    "prof": "07601",
    "file": "packs/t076012.sqlite.gz",
-   "bytes": 1044480,
-   "gz_bytes": 372244,
-   "sha256": "60904d03cda7294477724153bc6a2dff45f573b046586f1db517cba69294c3a9",
+   "bytes": 1048576,
+   "gz_bytes": 379469,
+   "sha256": "02725635ffa994f3c2a2607aaa1b5bfd2a241ac4eb539311035456dd0d60d901",
    "bundled": false
   },
   "t152003": {
@@ -1675,9 +1675,9 @@
    "level": "丙級",
    "prof": "15200",
    "file": "packs/t152003.sqlite.gz",
-   "bytes": 7032832,
-   "gz_bytes": 6234382,
-   "sha256": "eab0971c9c87a7ceb3c4ac63d329ee6d3791a407be3c7c0b5ab1f398021425f8",
+   "bytes": 7041024,
+   "gz_bytes": 6241614,
+   "sha256": "ced582771a256f41cf71e81ed8db634d8e2d91b40ed86341061b80010fb00941",
    "bundled": false
   },
   "t166003": {
@@ -1690,9 +1690,9 @@
    "level": "丙級",
    "prof": "16600",
    "file": "packs/t166003.sqlite.gz",
-   "bytes": 823296,
-   "gz_bytes": 317662,
-   "sha256": "77c13264de2ed3f2975c0f473151c364ea592392d9f885b9ace0935813447424",
+   "bytes": 835584,
+   "gz_bytes": 325105,
+   "sha256": "6e48912c2449b035aa6571f57873cab81c5e1545045a6f5345e518cf1b8ab651",
    "bundled": false
   },
   "t166002": {
@@ -1705,9 +1705,9 @@
    "level": "乙級",
    "prof": "16600",
    "file": "packs/t166002.sqlite.gz",
-   "bytes": 1007616,
-   "gz_bytes": 500106,
-   "sha256": "af55890bfd8700e2e88b78965362bd89939f553b0498b5a7b2ee302c5dcfb032",
+   "bytes": 1015808,
+   "gz_bytes": 507449,
+   "sha256": "64246b392c50185e0692e3260dbdadc5ca526419cbd6efdfc44a7d54a8b34b6c",
    "bundled": false
   },
   "t048003": {
@@ -1720,9 +1720,9 @@
    "level": "丙級",
    "prof": "04800",
    "file": "packs/t048003.sqlite.gz",
-   "bytes": 1236992,
-   "gz_bytes": 778299,
-   "sha256": "1208aba113f2db6aeb5fa553be1aa07ce107a6f08a08aa620c310a081d4be9da",
+   "bytes": 1245184,
+   "gz_bytes": 785576,
+   "sha256": "c7d67aebe8031e311a36a13ea60be025bf9e77cdcc5c0f179bbb5cfa0e279feb",
    "bundled": false
   },
   "t048002": {
@@ -1735,9 +1735,9 @@
    "level": "乙級",
    "prof": "04800",
    "file": "packs/t048002.sqlite.gz",
-   "bytes": 962560,
-   "gz_bytes": 509106,
-   "sha256": "818521fed5bc626c04b51e86c94e3cddcebcc63ca2e1070035347b29a4187963",
+   "bytes": 974848,
+   "gz_bytes": 516508,
+   "sha256": "67eac368c68d81eecd45c1546292d07e0b1393f03625564dc05c337c10e48281",
    "bundled": false
   },
   "t048001": {
@@ -1750,9 +1750,9 @@
    "level": "甲級",
    "prof": "04800",
    "file": "packs/t048001.sqlite.gz",
-   "bytes": 950272,
-   "gz_bytes": 476086,
-   "sha256": "8e9cbaf1be8b24b752f698fa34e9bf7f7a22c476fa3359931c5e02976a9edce6",
+   "bytes": 962560,
+   "gz_bytes": 483436,
+   "sha256": "d27ee0fea7eae924ed26d30704c587053790c5b6b20c06e714cfeae536946e6c",
    "bundled": false
   },
   "t074003": {
@@ -1765,9 +1765,9 @@
    "level": "丙級",
    "prof": "07400",
    "file": "packs/t074003.sqlite.gz",
-   "bytes": 913408,
-   "gz_bytes": 414595,
-   "sha256": "4c4ffd3c9f07e8b051e8b0b5eb17b4d0420ea923dccc30a7ba8e8e59c23507c5",
+   "bytes": 921600,
+   "gz_bytes": 421999,
+   "sha256": "f87ae3c536e58b9546ebedb2ad84be6ff8230f0db60891362732c7f3172a98fd",
    "bundled": false
   },
   "t074002": {
@@ -1780,9 +1780,9 @@
    "level": "乙級",
    "prof": "07400",
    "file": "packs/t074002.sqlite.gz",
-   "bytes": 1277952,
-   "gz_bytes": 713126,
-   "sha256": "89d4b4b4b85dab0d47ac7d4b656f4c0c4d0d80a85bb270004a4788a980886d88",
+   "bytes": 1290240,
+   "gz_bytes": 720485,
+   "sha256": "351795c1e146e2b3353d908ddbba4a440120578d07431286009bcd4c16cd1370",
    "bundled": false
   },
   "t136003": {
@@ -1795,9 +1795,9 @@
    "level": "丙級",
    "prof": "13600",
    "file": "packs/t136003.sqlite.gz",
-   "bytes": 892928,
-   "gz_bytes": 432220,
-   "sha256": "8bef6e2b90d8993ff632a5db278c370aecbf429788f424b8f3a92a40381c2077",
+   "bytes": 901120,
+   "gz_bytes": 439644,
+   "sha256": "2480e3684ab96d09f3c0a771f86964002e976b7711c52330db4970911131e30e",
    "bundled": false
   },
   "t136002": {
@@ -1810,9 +1810,9 @@
    "level": "乙級",
    "prof": "13600",
    "file": "packs/t136002.sqlite.gz",
-   "bytes": 5111808,
-   "gz_bytes": 4533483,
-   "sha256": "9ce8d09c7ccdfd1fb2c98a86871725ed7a1e27e51d9dbdc2aaa708e4ba3c6a2b",
+   "bytes": 5124096,
+   "gz_bytes": 4540918,
+   "sha256": "c0f064699b4d95d871465c925faef0d97450ef4c3042bfe26b4d098ee146103a",
    "bundled": false
   },
   "t010003": {
@@ -1825,9 +1825,9 @@
    "level": "丙級",
    "prof": "01000",
    "file": "packs/t010003.sqlite.gz",
-   "bytes": 839680,
-   "gz_bytes": 364214,
-   "sha256": "9bca1b8e5f1c9e007ae43bbaa973913082a893630570c28e3f4414224566295f",
+   "bytes": 847872,
+   "gz_bytes": 371645,
+   "sha256": "7c0054aadb1039f82956ddde02f4918de33ccbc8cf1d8218c2fa40ebae7d0e94",
    "bundled": false
   },
   "t010002": {
@@ -1840,9 +1840,9 @@
    "level": "乙級",
    "prof": "01000",
    "file": "packs/t010002.sqlite.gz",
-   "bytes": 1134592,
-   "gz_bytes": 607343,
-   "sha256": "d91240e548629e4f259296aaaffa50fd7378b31e2543354f532cce51df4c36e4",
+   "bytes": 1142784,
+   "gz_bytes": 614661,
+   "sha256": "ef5e4e5870e3d30fb820471441859ac55114570819e8d090d16b141acdc430cd",
    "bundled": false
   },
   "t210002": {
@@ -1855,9 +1855,9 @@
    "level": "乙級",
    "prof": "21000",
    "file": "packs/t210002.sqlite.gz",
-   "bytes": 1265664,
-   "gz_bytes": 641370,
-   "sha256": "0c86d7ad4293e5d172b687e5e0a024ee737d445ed6ca6602f2654a85b2ca4f26",
+   "bytes": 1273856,
+   "gz_bytes": 648437,
+   "sha256": "52d6b382bba10549deb861f5b9cd61cadc0d38b336c153358c9845d20d11c13d",
    "bundled": false
   },
   "t155003": {
@@ -1870,9 +1870,9 @@
    "level": "丙級",
    "prof": "15500",
    "file": "packs/t155003.sqlite.gz",
-   "bytes": 757760,
-   "gz_bytes": 278585,
-   "sha256": "3df86ccf79e2bc9f436f7732e2954ef12f6ab3fb70d7b1ca7179f4b3bb6696e5",
+   "bytes": 770048,
+   "gz_bytes": 286006,
+   "sha256": "7320edfbda6e4869a5bc11c936d71f92cce162065c8321948489c8b85a8a1df0",
    "bundled": false
   },
   "t156003": {
@@ -1885,9 +1885,9 @@
    "level": "丙級",
    "prof": "15600",
    "file": "packs/t156003.sqlite.gz",
-   "bytes": 1671168,
-   "gz_bytes": 1173788,
-   "sha256": "f94e91f7dda131afeaf3ef8f7302ed1479efca7263e2dc89ab9f20ad5cfbe653",
+   "bytes": 1679360,
+   "gz_bytes": 1181221,
+   "sha256": "271346f813bc6a2cf49a63159639643af485db1e622b20d05452dfc6ca0b503e",
    "bundled": false
   },
   "t156002": {
@@ -1900,9 +1900,9 @@
    "level": "乙級",
    "prof": "15600",
    "file": "packs/t156002.sqlite.gz",
-   "bytes": 1458176,
-   "gz_bytes": 938549,
-   "sha256": "a8c8bc92ec8576d065e6a0d522db37a955015b9564239d0060a9df9ffb673585",
+   "bytes": 1466368,
+   "gz_bytes": 945640,
+   "sha256": "fcd60fad9a3958913ad4349477a297649c9fccef549c82e37a3f204c0ff18d0c",
    "bundled": false
   },
   "t156001": {
@@ -1915,9 +1915,9 @@
    "level": "甲級",
    "prof": "15600",
    "file": "packs/t156001.sqlite.gz",
-   "bytes": 1978368,
-   "gz_bytes": 1340522,
-   "sha256": "aef7a5915237cc8b9fbd8174b467add7791b3a78119cf9fe386f3d177105256b",
+   "bytes": 1990656,
+   "gz_bytes": 1347925,
+   "sha256": "b96d7a63d6e59be1e25ca4af3ca71bcfc90c8213d45ed9644b756f1049b6f971",
    "bundled": false
   },
   "t122003": {
@@ -1930,9 +1930,9 @@
    "level": "丙級",
    "prof": "12200",
    "file": "packs/t122003.sqlite.gz",
-   "bytes": 925696,
-   "gz_bytes": 445136,
-   "sha256": "f7788696214afb9d93c1a78bd5f92512c446ac5bfb7778be62cb94c2a80c89c9",
+   "bytes": 933888,
+   "gz_bytes": 452494,
+   "sha256": "a7a3ef900dbc7352e2c31045871e6d3efd6846b0c49dbc9c8de8f0514533808c",
    "bundled": false
   },
   "t122002": {
@@ -1945,9 +1945,9 @@
    "level": "乙級",
    "prof": "12200",
    "file": "packs/t122002.sqlite.gz",
-   "bytes": 851968,
-   "gz_bytes": 349178,
-   "sha256": "eb787f3347d8ee87fe9d2b69a7a153d5ccdffd807526500231f0183e2605eff7",
+   "bytes": 860160,
+   "gz_bytes": 356445,
+   "sha256": "de6de458b12dde5ae158f8e78cbf68dd01e79e85b64bf5877144884c6c35d644",
    "bundled": false
   },
   "t216003": {
@@ -1960,9 +1960,9 @@
    "level": "丙級",
    "prof": "21600",
    "file": "packs/t216003.sqlite.gz",
-   "bytes": 741376,
-   "gz_bytes": 292316,
-   "sha256": "7be30ca5f03307a77bfb4aff14f12b14d8c213a5eaf5316ad4fd928019bd6995",
+   "bytes": 753664,
+   "gz_bytes": 299651,
+   "sha256": "4bffdbf36332cb6ea67551ddb6fb55a800bede8037ee7f1f93b82038ae43bf44",
    "bundled": false
   },
   "t139003": {
@@ -1975,9 +1975,9 @@
    "level": "丙級",
    "prof": "13900",
    "file": "packs/t139003.sqlite.gz",
-   "bytes": 786432,
-   "gz_bytes": 309595,
-   "sha256": "0827226cfa7338fc50976906946a799fb91d3eb91885ec8d4abd59f603504606",
+   "bytes": 794624,
+   "gz_bytes": 316963,
+   "sha256": "c1f9865b88787cb6289747064c7fc1e440ba2a671d98a10b0bcf177947a44cf1",
    "bundled": false
   },
   "t115002": {
@@ -1990,9 +1990,9 @@
    "level": "乙級",
    "prof": "11500",
    "file": "packs/t115002.sqlite.gz",
-   "bytes": 3579904,
-   "gz_bytes": 2868504,
-   "sha256": "19b486eaf2f3bd99205ab54ca5e6ec9e9aa65f518a5777a3fa90a0f0769e9782",
+   "bytes": 3588096,
+   "gz_bytes": 2875915,
+   "sha256": "c6b8d648301488e8813949156cfd5e8d0af67080c545389faf178675d0634954",
    "bundled": false
   },
   "t115001": {
@@ -2005,9 +2005,9 @@
    "level": "甲級",
    "prof": "11500",
    "file": "packs/t115001.sqlite.gz",
-   "bytes": 3383296,
-   "gz_bytes": 2752047,
-   "sha256": "8fbf355f6735227fa5b116b4db234db931a3ced3aa00baab329f950eb198663e",
+   "bytes": 3395584,
+   "gz_bytes": 2759336,
+   "sha256": "d9122b09f65b7df6c6f0d7c527537b787b793d2fbae38413d40097639417641e",
    "bundled": false
   },
   "t012003": {
@@ -2020,9 +2020,9 @@
    "level": "丙級",
    "prof": "01200",
    "file": "packs/t012003.sqlite.gz",
-   "bytes": 1048576,
-   "gz_bytes": 564663,
-   "sha256": "288e10ef0c0b03e548d900fbd1016b29de7145563ddaaeb084a5f89df3a5b6e9",
+   "bytes": 1056768,
+   "gz_bytes": 572050,
+   "sha256": "d719634fe559a7e441765c719d0c33ce92f219d0117b9f0b46647eea786c3136",
    "bundled": false
   },
   "t012002": {
@@ -2035,9 +2035,9 @@
    "level": "乙級",
    "prof": "01200",
    "file": "packs/t012002.sqlite.gz",
-   "bytes": 1003520,
-   "gz_bytes": 494733,
-   "sha256": "49029ddf6f5eddfcdc17b6efcbe85594b9903f33741431bd367c9ae4eda81a68",
+   "bytes": 1015808,
+   "gz_bytes": 501907,
+   "sha256": "843755303e4bf2f42c754a09eb600983b692c6d05470c9cd06dbda25094949b1",
    "bundled": false
   },
   "t012001": {
@@ -2050,9 +2050,9 @@
    "level": "甲級",
    "prof": "01200",
    "file": "packs/t012001.sqlite.gz",
-   "bytes": 892928,
-   "gz_bytes": 427501,
-   "sha256": "11b65f664cc9857db71c5379c626dc8db00130105aa44d25bfed0e4c6085d6da",
+   "bytes": 901120,
+   "gz_bytes": 434825,
+   "sha256": "b1013f5807bb8f6bcc3fc60d2143dc8aa2e8b38abeed2476e94809e7b8bb2413",
    "bundled": false
   },
   "t032003": {
@@ -2065,9 +2065,9 @@
    "level": "丙級",
    "prof": "03200",
    "file": "packs/t032003.sqlite.gz",
-   "bytes": 1736704,
-   "gz_bytes": 1239182,
-   "sha256": "21eecd4205f905c186c5576a31392a5b41d67cb28f3c5699b76fdca9ff144321",
+   "bytes": 1748992,
+   "gz_bytes": 1246650,
+   "sha256": "8a422c68c5fb575716be3fb4ae80343ae55c1da255ef13eaa383199c1b045289",
    "bundled": false
   },
   "t032002": {
@@ -2080,9 +2080,9 @@
    "level": "乙級",
    "prof": "03200",
    "file": "packs/t032002.sqlite.gz",
-   "bytes": 999424,
-   "gz_bytes": 504729,
-   "sha256": "22b949b8e1a126d534c4fd6407513e3af879cd3780517c8c57b021c1f3c6335e",
+   "bytes": 1007616,
+   "gz_bytes": 512100,
+   "sha256": "098ba53d0433924d1270aa8fd5365a87743ad13f7e9b52f346059c2fcc8006a4",
    "bundled": false
   },
   "t175003": {
@@ -2095,9 +2095,9 @@
    "level": "丙級",
    "prof": "17500",
    "file": "packs/t175003.sqlite.gz",
-   "bytes": 749568,
-   "gz_bytes": 281657,
-   "sha256": "0f5a67df7863fef3afe8ad0b554fe70c36172aeffe22c1b1b35bb438864304d6",
+   "bytes": 761856,
+   "gz_bytes": 289129,
+   "sha256": "5c3d5044f9da8d6dfc1aad868bb53da21a759ca479495f05b167da3b94e07ac4",
    "bundled": false
   },
   "t095003": {
@@ -2110,9 +2110,9 @@
    "level": "丙級",
    "prof": "09500",
    "file": "packs/t095003.sqlite.gz",
-   "bytes": 1040384,
-   "gz_bytes": 360215,
-   "sha256": "cf6223d123df8cfba013f034e9a5517dc034a4c6dca02cbb66474aae53bdedf9",
+   "bytes": 1044480,
+   "gz_bytes": 367504,
+   "sha256": "8d681afd8a900d303f20d3cd57f5f004356e33e70e6a28d163e11fd7698e3081",
    "bundled": false
   },
   "t171003": {
@@ -2125,9 +2125,9 @@
    "level": "丙級",
    "prof": "17100",
    "file": "packs/t171003.sqlite.gz",
-   "bytes": 1228800,
-   "gz_bytes": 748139,
-   "sha256": "1701546d5a4bf8fe11768b73e9e625468f20a39512f845ce0f1718e150aac09c",
+   "bytes": 1241088,
+   "gz_bytes": 755598,
+   "sha256": "18da32b5773be4a38fc5af036e3f4849ab6ff1c08fd2db1db6c088cad18e3650",
    "bundled": false
   },
   "t171002": {
@@ -2140,9 +2140,9 @@
    "level": "乙級",
    "prof": "17100",
    "file": "packs/t171002.sqlite.gz",
-   "bytes": 860160,
-   "gz_bytes": 386425,
-   "sha256": "ed6ac64c03352f4b08308cbbfc2e7ccd0a6324ada794d6aeb463c6af3b77fc68",
+   "bytes": 868352,
+   "gz_bytes": 393734,
+   "sha256": "f4db6ea4d7015ff2786247fe0af235a2b44127893b39e1862a83d522820a8dcf",
    "bundled": false
   },
   "t184003": {
@@ -2155,9 +2155,9 @@
    "level": "丙級",
    "prof": "18400",
    "file": "packs/t184003.sqlite.gz",
-   "bytes": 1155072,
-   "gz_bytes": 541881,
-   "sha256": "95df2f118f0278388d9664f9071318212177643892230fb8934dcc8a9f9c8fdc",
+   "bytes": 1167360,
+   "gz_bytes": 549248,
+   "sha256": "2f451831f2c3e9c471975d7c33bda29350c71c27cc6297937531e2814cdea608",
    "bundled": false
   },
   "t116002": {
@@ -2170,9 +2170,9 @@
    "level": "乙級",
    "prof": "11600",
    "file": "packs/t116002.sqlite.gz",
-   "bytes": 5091328,
-   "gz_bytes": 4364324,
-   "sha256": "1c72aad3147533f8f5fd4697c7ca1adb939f17bab63ef613b1c42b6dd1eb37ed",
+   "bytes": 5099520,
+   "gz_bytes": 4371630,
+   "sha256": "17815b238f4425c6a6507de30c44075dc073c213172100e0cc570b9fa1741236",
    "bundled": false
   },
   "t116001": {
@@ -2185,9 +2185,9 @@
    "level": "甲級",
    "prof": "11600",
    "file": "packs/t116001.sqlite.gz",
-   "bytes": 5853184,
-   "gz_bytes": 4888614,
-   "sha256": "bf5dfbae87183c62198a46e66558fdf5c35da7614e7392652ceecfb090c0411e",
+   "bytes": 5861376,
+   "gz_bytes": 4896183,
+   "sha256": "89c47089d7a2193e53baba1b5c57ceb3964b30fa27549e0cd83bb06b330be8ab",
    "bundled": false
   },
   "t183012": {
@@ -2200,9 +2200,9 @@
    "level": "乙級",
    "prof": "18301",
    "file": "packs/t183012.sqlite.gz",
-   "bytes": 1957888,
-   "gz_bytes": 1239032,
-   "sha256": "7df5c2a6d209f00d720a87f7638df56a7de34ae6382d81b9509d2148169f59c4",
+   "bytes": 1966080,
+   "gz_bytes": 1246451,
+   "sha256": "dc2a265422d683026b336392f6a56b5dcb467a7712a717fe29f5a94a335922a3",
    "bundled": false
   },
   "t070054": {
@@ -2215,9 +2215,9 @@
    "level": "單一級",
    "prof": "07005",
    "file": "packs/t070054.sqlite.gz",
-   "bytes": 851968,
-   "gz_bytes": 361895,
-   "sha256": "1985f5be284c67eda89fb9a5f3a73bdc37fe852372948bee78685ecc9be20f29",
+   "bytes": 860160,
+   "gz_bytes": 369228,
+   "sha256": "2df70ed4c95c1e1385eb3ea7d1ce8d491097d9c8c1b0c5eb42a7b21096b6c5c5",
    "bundled": false
   },
   "t097004": {
@@ -2230,9 +2230,9 @@
    "level": "單一級",
    "prof": "09700",
    "file": "packs/t097004.sqlite.gz",
-   "bytes": 1150976,
-   "gz_bytes": 610672,
-   "sha256": "ccbb7a63c2d8e694aedd43fef1f269fcb3f9367c69710a56b71f07490b552ce7",
+   "bytes": 1159168,
+   "gz_bytes": 617999,
+   "sha256": "ee6fd067ff31de3306600d4ffe579bfe49cbdc6bf79c5ae3468e7599043bb519",
    "bundled": false
   },
   "t119003": {
@@ -2245,9 +2245,9 @@
    "level": "丙級",
    "prof": "11900",
    "file": "packs/t119003.sqlite.gz",
-   "bytes": 1748992,
-   "gz_bytes": 1201086,
-   "sha256": "855095a50d622b022d6d2cb1f2256b6851cff98ac2219f81bcf0ca19040a0f8f",
+   "bytes": 1765376,
+   "gz_bytes": 1220884,
+   "sha256": "9228dc16b5b1f2b09b1bd2dbd4517f32b09724c4a8817049acb9ab61683528d7",
    "bundled": false
   },
   "t146003": {
@@ -2260,9 +2260,9 @@
    "level": "丙級",
    "prof": "14600",
    "file": "packs/t146003.sqlite.gz",
-   "bytes": 741376,
-   "gz_bytes": 286282,
-   "sha256": "b2434aab0be21455accffdb06a800ce542aab8c58addd2581787d46e622cfde1",
+   "bytes": 753664,
+   "gz_bytes": 293732,
+   "sha256": "aacd86de6ff3fdf8e9834aecc67067e18945ef5d01c6ecd19603daaa080bd343",
    "bundled": false
   },
   "t146002": {
@@ -2275,9 +2275,9 @@
    "level": "乙級",
    "prof": "14600",
    "file": "packs/t146002.sqlite.gz",
-   "bytes": 737280,
-   "gz_bytes": 281671,
-   "sha256": "ad255b803757db779a64dab7317419685caf1def438408b551ece30c3ef3be41",
+   "bytes": 749568,
+   "gz_bytes": 289036,
+   "sha256": "b11e14968867f3b685c9c1d4abdd26278a7d78d5ee337244b264abeb042c527f",
    "bundled": false
   },
   "t167003": {
@@ -2290,9 +2290,9 @@
    "level": "丙級",
    "prof": "16700",
    "file": "packs/t167003.sqlite.gz",
-   "bytes": 774144,
-   "gz_bytes": 300636,
-   "sha256": "caf387b47016980b9fe2c53657ace63c2a685c2708674b7253830d5c7db33193",
+   "bytes": 782336,
+   "gz_bytes": 307983,
+   "sha256": "47f2c3695ee853b7ed84a92775200eba2c6dcf6834688bf2685f8ce17b9ca2c6",
    "bundled": false
   },
   "t167002": {
@@ -2305,9 +2305,9 @@
    "level": "乙級",
    "prof": "16700",
    "file": "packs/t167002.sqlite.gz",
-   "bytes": 806912,
-   "gz_bytes": 318053,
-   "sha256": "f43f247d09937798b70956984b97bacc8e5caab1efe577f3661cd205c8450f04",
+   "bytes": 815104,
+   "gz_bytes": 325280,
+   "sha256": "5fdf162feabda67573a664c4aa58ea54ca3204e998f9cd88cf1df76a08ac249f",
    "bundled": false
   },
   "t011003": {
@@ -2320,9 +2320,9 @@
    "level": "丙級",
    "prof": "01100",
    "file": "packs/t011003.sqlite.gz",
-   "bytes": 712704,
-   "gz_bytes": 270913,
-   "sha256": "707a28825e294fafe78d46a2b8bacb94ed60b75d7494bd6f99d85d576c38b4db",
+   "bytes": 720896,
+   "gz_bytes": 278292,
+   "sha256": "ee972c9968b900e519e7c64530567595f2821cb9cac7ca629bd6cbad96f977f0",
    "bundled": false
   },
   "t011002": {
@@ -2335,9 +2335,9 @@
    "level": "乙級",
    "prof": "01100",
    "file": "packs/t011002.sqlite.gz",
-   "bytes": 733184,
-   "gz_bytes": 279787,
-   "sha256": "468b7e5fce44142fc8b0b907a49d280722eca296d676e5c022e07991742712eb",
+   "bytes": 741376,
+   "gz_bytes": 287254,
+   "sha256": "7739799829fab11127d5db16a53d107cc69b0bbafc37a70de6c09eace75701cb",
    "bundled": false
   },
   "t011001": {
@@ -2350,9 +2350,9 @@
    "level": "甲級",
    "prof": "01100",
    "file": "packs/t011001.sqlite.gz",
-   "bytes": 729088,
-   "gz_bytes": 289220,
-   "sha256": "791234c376f6668473ee94bcfa83cb0879b5410cb5e70a130965332d6b0a8082",
+   "bytes": 741376,
+   "gz_bytes": 296688,
+   "sha256": "7c0189354623ee03b1661496b4cbeb5f979aff4f2db55084b5fbcef107b5e369",
    "bundled": false
   },
   "t052003": {
@@ -2365,9 +2365,9 @@
    "level": "丙級",
    "prof": "05200",
    "file": "packs/t052003.sqlite.gz",
-   "bytes": 1441792,
-   "gz_bytes": 899244,
-   "sha256": "454125eb12c408e6516ffb6096fce5fc314c96fbc17229eb4a58b88dfcc32c36",
+   "bytes": 1449984,
+   "gz_bytes": 906523,
+   "sha256": "fd14ab7e210e495c45652c403a78275f4ae82c7e966e36fbed33eef5a7ee6fee",
    "bundled": false
   },
   "t052002": {
@@ -2380,9 +2380,9 @@
    "level": "乙級",
    "prof": "05200",
    "file": "packs/t052002.sqlite.gz",
-   "bytes": 1773568,
-   "gz_bytes": 1164790,
-   "sha256": "b12b4184d75cd0bc8b6d55b673c58325c90152c6cc964a77075ca9396d3f8b12",
+   "bytes": 1781760,
+   "gz_bytes": 1172151,
+   "sha256": "4c536de17d561bd77d95c5f2ddd37740f5c6653df38fdbf3ac23c033f5d356eb",
    "bundled": false
   },
   "t211002": {
@@ -2395,9 +2395,9 @@
    "level": "乙級",
    "prof": "21100",
    "file": "packs/t211002.sqlite.gz",
-   "bytes": 991232,
-   "gz_bytes": 478358,
-   "sha256": "738a28492d62eb322ad4da112038e02d794af682f517ba5c411cc9d2ac4edd01",
+   "bytes": 999424,
+   "gz_bytes": 485610,
+   "sha256": "dcd3e488972b01ad706ab9cafcf49e96431ce862d5272fda85947506b2885b29",
    "bundled": false
   },
   "t211001": {
@@ -2410,9 +2410,9 @@
    "level": "甲級",
    "prof": "21100",
    "file": "packs/t211001.sqlite.gz",
-   "bytes": 1593344,
-   "gz_bytes": 1047427,
-   "sha256": "8616b21a4cd96b86e2a6e61ac506f42a40a040a90f83c04436904b4d5ca3d0f5",
+   "bytes": 1601536,
+   "gz_bytes": 1054747,
+   "sha256": "30806a6443b47d0b3705e0f7959a5078d129aee44486867468acfd533ee1c134",
    "bundled": false
   },
   "t218004": {
@@ -2425,9 +2425,9 @@
    "level": "單一級",
    "prof": "21800",
    "file": "packs/t218004.sqlite.gz",
-   "bytes": 1159168,
-   "gz_bytes": 441742,
-   "sha256": "2eecadada1201daeae31255d7f6b62f96f999f15d2f66d0d71135f144cfd4ada",
+   "bytes": 1167360,
+   "gz_bytes": 449092,
+   "sha256": "35f4bf687576fef949c25efdd8482d5a3a4879ad37adbf54e72a25e1dc3a7a7e",
    "bundled": false
   },
   "t227004": {
@@ -2440,9 +2440,9 @@
    "level": "單一級",
    "prof": "22700",
    "file": "packs/t227004.sqlite.gz",
-   "bytes": 815104,
-   "gz_bytes": 288447,
-   "sha256": "2ee7a7371cd4363e03602cc6a069cbbb47aafc6f44427e7b69f81a15db73254c",
+   "bytes": 823296,
+   "gz_bytes": 295711,
+   "sha256": "3771c2d4dca01608ae8a835d7b728fbf887df3a5299c914feaecae2ac8a3201b",
    "bundled": false
   },
   "t094003": {
@@ -2455,9 +2455,9 @@
    "level": "丙級",
    "prof": "09400",
    "file": "packs/t094003.sqlite.gz",
-   "bytes": 1007616,
-   "gz_bytes": 355330,
-   "sha256": "a4103d4c472be63e2c8a0a083313a257c9b2ee77caa04a9a6c3ea77dce43577c",
+   "bytes": 1011712,
+   "gz_bytes": 362657,
+   "sha256": "ff2cd9f48a468d189a953ccba726115a8e1997b7069e54e5f89054ec97967e76",
    "bundled": false
   },
   "t182003": {
@@ -2470,9 +2470,9 @@
    "level": "丙級",
    "prof": "18200",
    "file": "packs/t182003.sqlite.gz",
-   "bytes": 1359872,
-   "gz_bytes": 720436,
-   "sha256": "aab6352bb1659a72a09550c1eb6ee225345a4127ac5e62634e1684aff292b835",
+   "bytes": 1372160,
+   "gz_bytes": 727753,
+   "sha256": "f71cc239ee862c0c9505f78aae2fb142292805880ef9ae9e5996a8cc7a914350",
    "bundled": false
   },
   "t161003": {
@@ -2485,9 +2485,9 @@
    "level": "丙級",
    "prof": "16100",
    "file": "packs/t161003.sqlite.gz",
-   "bytes": 1687552,
-   "gz_bytes": 1179710,
-   "sha256": "ebbef484df2f361ff5d19318ee6e272d432b5e0c2019c0b00cfed7d2377e6c86",
+   "bytes": 1699840,
+   "gz_bytes": 1187196,
+   "sha256": "3490ae300b0a5434b3e181edcc967a4d2cc0ac1da1bc01ceb560506d23a94bd2",
    "bundled": false
   },
   "t174003": {
@@ -2500,9 +2500,9 @@
    "level": "丙級",
    "prof": "17400",
    "file": "packs/t174003.sqlite.gz",
-   "bytes": 770048,
-   "gz_bytes": 285602,
-   "sha256": "b98ba9262cbfc7ffec3788e6d869f3b0796fbd12ce0696c17cd178a704ba392f",
+   "bytes": 782336,
+   "gz_bytes": 292957,
+   "sha256": "f9e1a5204ec59fb80a00dc694d73a03449a51d176d89844bfc29a0ab0b9619ae",
    "bundled": false
   },
   "t201042": {
@@ -2515,9 +2515,9 @@
    "level": "乙級",
    "prof": "20104",
    "file": "packs/t201042.sqlite.gz",
-   "bytes": 1916928,
-   "gz_bytes": 1349796,
-   "sha256": "60e9fc72d8f1ab55e7a7e2d560359c25d902050277dcf0be04a6992398878540",
+   "bytes": 1925120,
+   "gz_bytes": 1357155,
+   "sha256": "e95752a981bf30db592d5c9998ab736cc09f96eadef4bb71cf15b7bced57359f",
    "bundled": false
   },
   "t029003": {
@@ -2530,9 +2530,9 @@
    "level": "丙級",
    "prof": "02900",
    "file": "packs/t029003.sqlite.gz",
-   "bytes": 3215360,
-   "gz_bytes": 2558443,
-   "sha256": "650651717ec5580a9b33aae673d5e2091703a983a488f89ca344725831e9df15",
+   "bytes": 3223552,
+   "gz_bytes": 2565924,
+   "sha256": "63fca292fd753e568146122b11a30b274a7a71706cdff0516b6aed028742f1cd",
    "bundled": false
   },
   "t029002": {
@@ -2545,9 +2545,9 @@
    "level": "乙級",
    "prof": "02900",
    "file": "packs/t029002.sqlite.gz",
-   "bytes": 1810432,
-   "gz_bytes": 1246894,
-   "sha256": "5118f7df31029329bfde7520f6d1c8ddd4b701e5d818e6c2ac4dd17802b58241",
+   "bytes": 1818624,
+   "gz_bytes": 1254200,
+   "sha256": "c385b7fd6f9f2f7a626b36ee71ed01e76cbec3cfb1a966eb345b990f63f2c9f8",
    "bundled": false
   },
   "t029001": {
@@ -2560,9 +2560,9 @@
    "level": "甲級",
    "prof": "02900",
    "file": "packs/t029001.sqlite.gz",
-   "bytes": 2105344,
-   "gz_bytes": 1477783,
-   "sha256": "96128f24cb23c443db70ef6164738103231ff7406da1475ee5073a24b42c98e2",
+   "bytes": 2117632,
+   "gz_bytes": 1485181,
+   "sha256": "2f3333d50e9b52dcf85861e0320ffa416bb65df079b2e45c35a5c3c2cde4ee42",
    "bundled": false
   },
   "t169003": {
@@ -2575,9 +2575,9 @@
    "level": "丙級",
    "prof": "16900",
    "file": "packs/t169003.sqlite.gz",
-   "bytes": 1007616,
-   "gz_bytes": 498753,
-   "sha256": "be610891ec7dbe835d2083aa740ae3af1352481b5e56a3e4a4fdbf8cd8294178",
+   "bytes": 1015808,
+   "gz_bytes": 506078,
+   "sha256": "512af0a51b609bb4346049ed80788c3691f63ac530ca5a702d6bb30d1e504547",
    "bundled": false
   },
   "t169002": {
@@ -2590,9 +2590,9 @@
    "level": "乙級",
    "prof": "16900",
    "file": "packs/t169002.sqlite.gz",
-   "bytes": 765952,
-   "gz_bytes": 280393,
-   "sha256": "44338deef3b27a73abcccf223726c2b7dabb74ae2b443e72e564cccd07230816",
+   "bytes": 774144,
+   "gz_bytes": 287753,
+   "sha256": "bdb68709b56448fb95c125f2e52c00ae6eecbce3068ddcf4fef6e624433d97f6",
    "bundled": false
   },
   "t027023": {
@@ -2605,9 +2605,9 @@
    "level": "丙級",
    "prof": "02702",
    "file": "packs/t027023.sqlite.gz",
-   "bytes": 974848,
-   "gz_bytes": 485199,
-   "sha256": "e3000a983f6fd3dd0f0bb8c2f6e146ab33132fcd0cc7c672b4016d90dae00c9f",
+   "bytes": 987136,
+   "gz_bytes": 492618,
+   "sha256": "53e55e394ed32e46b6c24fb1bbd8504a82f9452c0d31df00299f04228bb47efe",
    "bundled": false
   },
   "t027022": {
@@ -2620,9 +2620,9 @@
    "level": "乙級",
    "prof": "02702",
    "file": "packs/t027022.sqlite.gz",
-   "bytes": 1683456,
-   "gz_bytes": 1170857,
-   "sha256": "f9e06f0b3bc8345d114065e389c59b991fd54d09b6858ce1375bafc59337e032",
+   "bytes": 1695744,
+   "gz_bytes": 1178260,
+   "sha256": "4e4a98497385cd27f246b78bc39b983ae77252526b68915b4715c7f6b0555c7b",
    "bundled": false
   },
   "t081042": {
@@ -2635,9 +2635,9 @@
    "level": "乙級",
    "prof": "08104",
    "file": "packs/t081042.sqlite.gz",
-   "bytes": 761856,
-   "gz_bytes": 288988,
-   "sha256": "26372f1eb387fcab7cd1f01a72126d4efb52b882a8e5277dce3bde260d2045df",
+   "bytes": 770048,
+   "gz_bytes": 296278,
+   "sha256": "c27c38e7327e43b35988eb4da7a3fa2108c03bb3d3051035a08e601d8eee95f1",
    "bundled": false
   },
   "t127003": {
@@ -2650,9 +2650,9 @@
    "level": "丙級",
    "prof": "12700",
    "file": "packs/t127003.sqlite.gz",
-   "bytes": 831488,
-   "gz_bytes": 367366,
-   "sha256": "6a4f6238b71c3e77d8ee9a3c85d7bd717ddbfcd28acc63929602f16b3d2d38be",
+   "bytes": 843776,
+   "gz_bytes": 374818,
+   "sha256": "bad3ccc3ee622dd9fdc0e7fd79cbd943dd01ea7fff49f7be80f066281e3bc5bc",
    "bundled": false
   },
   "t127002": {
@@ -2665,9 +2665,9 @@
    "level": "乙級",
    "prof": "12700",
    "file": "packs/t127002.sqlite.gz",
-   "bytes": 1118208,
-   "gz_bytes": 586313,
-   "sha256": "d19cda56dac4c38f15725127f7e13919f8d6bdf56042c12d64ad8954e021cb3d",
+   "bytes": 1126400,
+   "gz_bytes": 593642,
+   "sha256": "c500e934af4d027435398fab33edd47a43a592b4cd332482895d308911c53dac",
    "bundled": false
   },
   "t168003": {
@@ -2680,9 +2680,9 @@
    "level": "丙級",
    "prof": "16800",
    "file": "packs/t168003.sqlite.gz",
-   "bytes": 696320,
-   "gz_bytes": 281129,
-   "sha256": "4d46155b2bf80f44a832be0f8e1f69349d9d928d70450e9669658e0405b63dae",
+   "bytes": 708608,
+   "gz_bytes": 288502,
+   "sha256": "a62d87003c338cf429039a94f41d40249cecc19f6682a185386232574d9be1b5",
    "bundled": false
   },
   "t168002": {
@@ -2695,9 +2695,9 @@
    "level": "乙級",
    "prof": "16800",
    "file": "packs/t168002.sqlite.gz",
-   "bytes": 974848,
-   "gz_bytes": 479746,
-   "sha256": "404a1fc6c0c8e41cf9eb807f3f1f6aa29bf8079fba9ed8b1e62d634bfea27c94",
+   "bytes": 987136,
+   "gz_bytes": 487202,
+   "sha256": "1d705de4f28eebb3aa1b34527f29297fffbb532317b125500febc9584dce606d",
    "bundled": false
   },
   "t134003": {
@@ -2710,9 +2710,9 @@
    "level": "丙級",
    "prof": "13400",
    "file": "packs/t134003.sqlite.gz",
-   "bytes": 745472,
-   "gz_bytes": 278662,
-   "sha256": "6e6900ea90e9a5d543f36551f9e9a8592dd272f0458b4521facc5ffd34bc7518",
+   "bytes": 757760,
+   "gz_bytes": 286098,
+   "sha256": "376c33b8d8f0f5ce65969d9c457c2af5ea216d73b4170436aa1b17f26ba6fef1",
    "bundled": false
   },
   "t078003": {
@@ -2725,9 +2725,9 @@
    "level": "丙級",
    "prof": "07800",
    "file": "packs/t078003.sqlite.gz",
-   "bytes": 696320,
-   "gz_bytes": 286708,
-   "sha256": "39b1a941b0cd29183e7beb2a278cd33eea688978d6d4181ea616494f742c8815",
+   "bytes": 704512,
+   "gz_bytes": 294083,
+   "sha256": "a9c9f16f5435e640378680075b698b0161df0c58875439a714b081f3afcef665",
    "bundled": false
   },
   "t148003": {
@@ -2740,9 +2740,9 @@
    "level": "丙級",
    "prof": "14800",
    "file": "packs/t148003.sqlite.gz",
-   "bytes": 720896,
-   "gz_bytes": 267988,
-   "sha256": "bc76ad6df8dae83c052a9ca940542233888b814187bdcac33465798f9873e482",
+   "bytes": 729088,
+   "gz_bytes": 275373,
+   "sha256": "8a7c8ff9beaed1904f3befb9ad7035998a1faf264fc842f017bb549a95806870",
    "bundled": false
   },
   "t148002": {
@@ -2755,9 +2755,9 @@
    "level": "乙級",
    "prof": "14800",
    "file": "packs/t148002.sqlite.gz",
-   "bytes": 765952,
-   "gz_bytes": 287589,
-   "sha256": "a62b40bfd82167b765067f76b0ba814fc9f899adecacebe5487f48eb8c8f600c",
+   "bytes": 774144,
+   "gz_bytes": 294945,
+   "sha256": "b71b870e9bfc6924e5cf136f75eca44f97c4d2f6ff0cfe79e6e9db1d2513e774",
    "bundled": false
   },
   "t153003": {
@@ -2770,9 +2770,9 @@
    "level": "丙級",
    "prof": "15300",
    "file": "packs/t153003.sqlite.gz",
-   "bytes": 864256,
-   "gz_bytes": 385802,
-   "sha256": "517533364d2ec1b9d57cb2a49d3d79c3856ec64ac23e6c79db0be81adeacd04c",
+   "bytes": 876544,
+   "gz_bytes": 393241,
+   "sha256": "15b82bceadd781aa0b1441ea7ae57738df6af5596df987043a6990976cd1d20f",
    "bundled": false
   },
   "t153002": {
@@ -2785,9 +2785,9 @@
    "level": "乙級",
    "prof": "15300",
    "file": "packs/t153002.sqlite.gz",
-   "bytes": 819200,
-   "gz_bytes": 338696,
-   "sha256": "e3743689eb2902a471847462913b0513e5e37783fac3eec5102395dcfbebf10a",
+   "bytes": 831488,
+   "gz_bytes": 346151,
+   "sha256": "6272df592280b32af136ec1048f7bf0c2c147109b4d90c4367e18bd7e18b3d31",
    "bundled": false
   },
   "t081032": {
@@ -2800,9 +2800,9 @@
    "level": "乙級",
    "prof": "08103",
    "file": "packs/t081032.sqlite.gz",
-   "bytes": 843776,
-   "gz_bytes": 347318,
-   "sha256": "acaa6097774fe54179bff76f9c80f0c32e50d1b07daf55eee389139287473eac",
+   "bytes": 851968,
+   "gz_bytes": 354580,
+   "sha256": "dbe25ec6fe7c6805671a9adc2bf0f7bfb4947b66134e3579cde776a6f4707837",
    "bundled": false
   },
   "t164003": {
@@ -2815,9 +2815,9 @@
    "level": "丙級",
    "prof": "16400",
    "file": "packs/t164003.sqlite.gz",
-   "bytes": 733184,
-   "gz_bytes": 268355,
-   "sha256": "2044c654dab7721b7791b67fc5295c5a361f6a5a1511e6b5fbf08e94fb270684",
+   "bytes": 741376,
+   "gz_bytes": 275741,
+   "sha256": "0e418d416358a63fc6d81cd3e4c93281c356c74ce805eb9d1e015417470ccdfa",
    "bundled": false
   },
   "t164002": {
@@ -2830,9 +2830,9 @@
    "level": "乙級",
    "prof": "16400",
    "file": "packs/t164002.sqlite.gz",
-   "bytes": 786432,
-   "gz_bytes": 282120,
-   "sha256": "a0825affdb5c30b4e5bb9e939db618c039192ed9ad741c27a03586c5de324d1b",
+   "bytes": 794624,
+   "gz_bytes": 289468,
+   "sha256": "ed769f590aacc5aec6d5742d80d59a845128b90bbc2942eccd1b3c3fc18bf452",
    "bundled": false
   },
   "t069002": {
@@ -2845,9 +2845,9 @@
    "level": "乙級",
    "prof": "06900",
    "file": "packs/t069002.sqlite.gz",
-   "bytes": 1126400,
-   "gz_bytes": 606923,
-   "sha256": "b10322e1322b5209fddc1e0ec8bc14913bc937984ad7ca67a6179685f81a57cb",
+   "bytes": 1134592,
+   "gz_bytes": 614196,
+   "sha256": "a02448f0460dc518b87b0a3fb1713dd6e45df2be0d662e243ab7f1698a2e9138",
    "bundled": false
   },
   "t069001": {
@@ -2860,9 +2860,9 @@
    "level": "甲級",
    "prof": "06900",
    "file": "packs/t069001.sqlite.gz",
-   "bytes": 1421312,
-   "gz_bytes": 884778,
-   "sha256": "5b55869ffde150f522ca9b335c3864aa7ce32c21882507cd32f0bc9ca5bbaa4b",
+   "bytes": 1429504,
+   "gz_bytes": 891976,
+   "sha256": "e198a3a867b5dd6367fd410f7de88f70573ce89b2e1852c43f991bcd9a43004b",
    "bundled": false
   },
   "t177003": {
@@ -2875,9 +2875,9 @@
    "level": "丙級",
    "prof": "17700",
    "file": "packs/t177003.sqlite.gz",
-   "bytes": 696320,
-   "gz_bytes": 264119,
-   "sha256": "855169f088a9e320377bc83ae1bc2bdfa2eefb2f42c1aaef310494636ce4c537",
+   "bytes": 704512,
+   "gz_bytes": 271354,
+   "sha256": "4f6263fea9d553084dfe5cfdd7e150120f3075968d417a31cfcabe837b4ea714",
    "bundled": false
   },
   "t177002": {
@@ -2890,9 +2890,9 @@
    "level": "乙級",
    "prof": "17700",
    "file": "packs/t177002.sqlite.gz",
-   "bytes": 704512,
-   "gz_bytes": 270407,
-   "sha256": "063887632126a0d4c877d522495ec36dad07c9a27de6aeaeae2170fc7686c4ec",
+   "bytes": 712704,
+   "gz_bytes": 277797,
+   "sha256": "56e3457470bc2e085a7bd79d8b2df418e47cfb0c0f427974f1d78de856b1e8ea",
    "bundled": false
   },
   "t081012": {
@@ -2905,9 +2905,9 @@
    "level": "乙級",
    "prof": "08101",
    "file": "packs/t081012.sqlite.gz",
-   "bytes": 1052672,
-   "gz_bytes": 541697,
-   "sha256": "115b49babd71e40179e958d6098be634881a6fb77f60f83533c4a28370289052",
+   "bytes": 1060864,
+   "gz_bytes": 548985,
+   "sha256": "edbcb05a3d445e919342042e32a40be6437bdf074c7067adf5b72f368b8f27c0",
    "bundled": false
   },
   "t130003": {
@@ -2920,9 +2920,9 @@
    "level": "丙級",
    "prof": "13000",
    "file": "packs/t130003.sqlite.gz",
-   "bytes": 770048,
-   "gz_bytes": 282072,
-   "sha256": "2dc3ca3fdd24c677a30977ac9fabd01cdafdcdac83e1923ac3c68af91d739786",
+   "bytes": 778240,
+   "gz_bytes": 289354,
+   "sha256": "b583b17aa0a3375c6e4fb9a0aaf4018936acf424dd8615e78ee7832743051bce",
    "bundled": false
   },
   "t214003": {
@@ -2935,9 +2935,9 @@
    "level": "丙級",
    "prof": "21400",
    "file": "packs/t214003.sqlite.gz",
-   "bytes": 1523712,
-   "gz_bytes": 1003023,
-   "sha256": "812a6f14ed4350d1a9747a17fccf21668ccbebdae84cff64c70e25ac31067b29",
+   "bytes": 1531904,
+   "gz_bytes": 1010425,
+   "sha256": "991f6c10c7c27fa8ca04aef2e28822466ff5de1d32876bb9198e8454101d4abe",
    "bundled": false
   },
   "t214002": {
@@ -2950,9 +2950,9 @@
    "level": "乙級",
    "prof": "21400",
    "file": "packs/t214002.sqlite.gz",
-   "bytes": 2797568,
-   "gz_bytes": 2204163,
-   "sha256": "29c0ab0437637d8f0b418b63b107bdd4522353f89513acd0b0251decea9c2a48",
+   "bytes": 2805760,
+   "gz_bytes": 2211502,
+   "sha256": "526fbe2fbd988d8ac07f7eb4e7b45384297cabc875ad51abd6ce237e5b3c7691",
    "bundled": false
   },
   "t072003": {
@@ -2965,9 +2965,9 @@
    "level": "丙級",
    "prof": "07200",
    "file": "packs/t072003.sqlite.gz",
-   "bytes": 733184,
-   "gz_bytes": 265790,
-   "sha256": "41f49f5d72edb17b388a22cdace573e8f4dddf2aae6a15a1c083f8eae2088fec",
+   "bytes": 741376,
+   "gz_bytes": 273170,
+   "sha256": "2204fccd80e8e5f6233a816086ae608f2fe3378e4f4f3b13b7882cfb95c5df1d",
    "bundled": false
   },
   "t072002": {
@@ -2980,9 +2980,9 @@
    "level": "乙級",
    "prof": "07200",
    "file": "packs/t072002.sqlite.gz",
-   "bytes": 741376,
-   "gz_bytes": 275001,
-   "sha256": "92aa11f2c14d9d9c1107bd2e557a38b902f174be03412e0d24f9a37d863c126f",
+   "bytes": 749568,
+   "gz_bytes": 282320,
+   "sha256": "ddae8898501022f53304a794d54b22e3f311a82848c63c5b07f587dfb7fe13b9",
    "bundled": false
   },
   "t213003": {
@@ -2995,9 +2995,9 @@
    "level": "丙級",
    "prof": "21300",
    "file": "packs/t213003.sqlite.gz",
-   "bytes": 2011136,
-   "gz_bytes": 1506861,
-   "sha256": "9c2a4523f31dc1c9c469b00fe7da60c0e54cf09f6be0fdd3278095903d163897",
+   "bytes": 2019328,
+   "gz_bytes": 1514234,
+   "sha256": "0f7dd72d3f04306fd2c3b4567260a3cdaac1aeb9a5d35600ad87518f006a73e1",
    "bundled": false
   },
   "t204003": {
@@ -3010,9 +3010,9 @@
    "level": "丙級",
    "prof": "20400",
    "file": "packs/t204003.sqlite.gz",
-   "bytes": 774144,
-   "gz_bytes": 288789,
-   "sha256": "2339402b15798ab6d6881929acf692ba420b800e0b0ea418354c8dcfaf2d70c0",
+   "bytes": 782336,
+   "gz_bytes": 295997,
+   "sha256": "4d09526553e11abec70e83972c65e15f96fa2f4d7cf7197f75c05efa6f4b0b46",
    "bundled": false
   },
   "t180002": {
@@ -3025,9 +3025,9 @@
    "level": "乙級",
    "prof": "18000",
    "file": "packs/t180002.sqlite.gz",
-   "bytes": 1073152,
-   "gz_bytes": 532429,
-   "sha256": "6f0b1a4bcbd04a2b3c7e15bfc6382b34d2604d45a09a3a4c989b97e89b13bd78",
+   "bytes": 1081344,
+   "gz_bytes": 539740,
+   "sha256": "d4e6f8c356ecea0aef112986ba7843c8536bd0f5a09a8b43a088036ca91281dc",
    "bundled": false
   },
   "t180001": {
@@ -3040,9 +3040,9 @@
    "level": "甲級",
    "prof": "18000",
    "file": "packs/t180001.sqlite.gz",
-   "bytes": 1048576,
-   "gz_bytes": 482993,
-   "sha256": "b4a13b0238a917014abf921a70adff1946b94da027e868a331df7facc52238a1",
+   "bytes": 1056768,
+   "gz_bytes": 490252,
+   "sha256": "94a27dc7dd5eb4e85f8434385d4b98187e674b8a2dd5dd09741212b90bf09357",
    "bundled": false
   },
   "t042032": {
@@ -3055,9 +3055,9 @@
    "level": "乙級",
    "prof": "04203",
    "file": "packs/t042032.sqlite.gz",
-   "bytes": 1183744,
-   "gz_bytes": 570698,
-   "sha256": "3b3469e14fb26fa3e9c35ac31e58977e7779d58c77b362e6d92f11e8a06b5395",
+   "bytes": 1191936,
+   "gz_bytes": 578053,
+   "sha256": "364194af7389989cbaa2f976d2e1fa0df866705ee210001724a8d9d500cb5e0f",
    "bundled": false
   },
   "t042031": {
@@ -3070,9 +3070,9 @@
    "level": "甲級",
    "prof": "04203",
    "file": "packs/t042031.sqlite.gz",
-   "bytes": 1073152,
-   "gz_bytes": 514660,
-   "sha256": "f6511c3775bbb2d62defd04b298c4bbdee9f5575ccf74f505020e050a51c998b",
+   "bytes": 1085440,
+   "gz_bytes": 522032,
+   "sha256": "39c3e60b28dd44c468f99a617ce8bc4548d1c0a9f68c71d1ffce82edf62ac3ce",
    "bundled": false
   },
   "t019003": {
@@ -3085,9 +3085,9 @@
    "level": "丙級",
    "prof": "01900",
    "file": "packs/t019003.sqlite.gz",
-   "bytes": 1712128,
-   "gz_bytes": 1265593,
-   "sha256": "9475b72a0bf9625f5a7238098b7c538926cfc20cdf4208f46058e9af7cd6cf09",
+   "bytes": 1720320,
+   "gz_bytes": 1272884,
+   "sha256": "4bc2d4246cbf3ba838cf0b39710694a8ac802dd4791431a1bb3f05b00de9f27c",
    "bundled": false
   },
   "t019002": {
@@ -3100,9 +3100,9 @@
    "level": "乙級",
    "prof": "01900",
    "file": "packs/t019002.sqlite.gz",
-   "bytes": 823296,
-   "gz_bytes": 365885,
-   "sha256": "861d225c1c1796f662c63ebbc43b71af1d39222982873c1db8177a408930587c",
+   "bytes": 831488,
+   "gz_bytes": 373140,
+   "sha256": "247135f87909842811a01f0bb368fbfcf5e434c3f83861468bb5465dcef879c9",
    "bundled": false
   },
   "t019001": {
@@ -3115,9 +3115,9 @@
    "level": "甲級",
    "prof": "01900",
    "file": "packs/t019001.sqlite.gz",
-   "bytes": 1646592,
-   "gz_bytes": 1150667,
-   "sha256": "f57da417ad7d468bcbd3bafe825a91862650e8da4a0dbe84f87e60a73143db98",
+   "bytes": 1654784,
+   "gz_bytes": 1157930,
+   "sha256": "6bcada49393ce997003e658414bef03bbf5305dbaa1f7819eddbee9a9de1537e",
    "bundled": false
   },
   "t009013": {
@@ -3130,9 +3130,9 @@
    "level": "丙級",
    "prof": "00901",
    "file": "packs/t009013.sqlite.gz",
-   "bytes": 1224704,
-   "gz_bytes": 732467,
-   "sha256": "46e0d56479545e802cfb7e027916808e736405b0b428d6a5580ac4df16fed0eb",
+   "bytes": 1236992,
+   "gz_bytes": 739875,
+   "sha256": "068a8a9a313bdf984197c8014359e313676171f5bb5f25ac4c8a78b5c08a64d1",
    "bundled": false
   },
   "t009012": {
@@ -3145,9 +3145,9 @@
    "level": "乙級",
    "prof": "00901",
    "file": "packs/t009012.sqlite.gz",
-   "bytes": 995328,
-   "gz_bytes": 523811,
-   "sha256": "4db942aa5814e92a4c1d708b2194e214ec3498c1e42e009568e7df6b1d640466",
+   "bytes": 1003520,
+   "gz_bytes": 531046,
+   "sha256": "25ff2c58d873c1c5c42d21166b2098a51acbde6f5ccb77a312b9d61ec5d79488",
    "bundled": false
   },
   "t132003": {
@@ -3160,9 +3160,9 @@
    "level": "丙級",
    "prof": "13200",
    "file": "packs/t132003.sqlite.gz",
-   "bytes": 1028096,
-   "gz_bytes": 360130,
-   "sha256": "8adf60f084bf8bae83ed0fa13ce497c998b7e804de7835104b983087d25b0b41",
+   "bytes": 1032192,
+   "gz_bytes": 367407,
+   "sha256": "997d69be3453fefab09758f55e6594b216775c3b91f3b76e7f1c5b9b30bc5edb",
    "bundled": false
   },
   "t205003": {
@@ -3175,9 +3175,9 @@
    "level": "丙級",
    "prof": "20500",
    "file": "packs/t205003.sqlite.gz",
-   "bytes": 913408,
-   "gz_bytes": 404259,
-   "sha256": "dcea60547f7481d8d2d390112ebd227a7c88c4f40918dda2da6fb2253c330fd4",
+   "bytes": 925696,
+   "gz_bytes": 411547,
+   "sha256": "b702c81b32c93f91ebc9c15ba0ac3a5b458a7dc90ed1ea121777f86c95f3bd08",
    "bundled": false
   },
   "t079003": {
@@ -3190,9 +3190,9 @@
    "level": "丙級",
    "prof": "07900",
    "file": "packs/t079003.sqlite.gz",
-   "bytes": 1638400,
-   "gz_bytes": 974930,
-   "sha256": "76ce7e7dc51d2a4a3dcd7cfe297fa22f0f4c3fb07485e78180c7f5b52006e45f",
+   "bytes": 1646592,
+   "gz_bytes": 982349,
+   "sha256": "42d2ebc03db9f661a77ae4242a2909b0aa228fb42427d8da62e1cf4a3c7cf95d",
    "bundled": false
   },
   "t079002": {
@@ -3205,9 +3205,9 @@
    "level": "乙級",
    "prof": "07900",
    "file": "packs/t079002.sqlite.gz",
-   "bytes": 3035136,
-   "gz_bytes": 2090522,
-   "sha256": "9551c70b08e8187fa59b449967aa0f59c6128a8f96181a1415dd19a77a17b05d",
+   "bytes": 3047424,
+   "gz_bytes": 2097722,
+   "sha256": "f724b2eeef0339e92b1868395bef6c73ee64c9012e080b7a52d922f140dda69a",
    "bundled": false
   },
   "t192003": {
@@ -3220,9 +3220,9 @@
    "level": "丙級",
    "prof": "19200",
    "file": "packs/t192003.sqlite.gz",
-   "bytes": 716800,
-   "gz_bytes": 264812,
-   "sha256": "8a322fc6b652b9f8d2564345ca0ba0e899b9a10878a830fab59a0b4c73b32c3a",
+   "bytes": 724992,
+   "gz_bytes": 272218,
+   "sha256": "d31436b4488339e56dff03711f77a152a0d88496745c80066b50ccb6e1dfee99",
    "bundled": false
   },
   "t192002": {
@@ -3235,9 +3235,9 @@
    "level": "乙級",
    "prof": "19200",
    "file": "packs/t192002.sqlite.gz",
-   "bytes": 749568,
-   "gz_bytes": 274559,
-   "sha256": "65eb341f280beca4c526e23185a8d385ec7e7933b5e3eeb255204d4c9d1bf35b",
+   "bytes": 757760,
+   "gz_bytes": 281899,
+   "sha256": "b1f08193225f46ccff1155405afbce3bfa7cd00e2c088bc8ed2b37d4c4ae40df",
    "bundled": false
   },
   "t121003": {
@@ -3250,9 +3250,9 @@
    "level": "丙級",
    "prof": "12100",
    "file": "packs/t121003.sqlite.gz",
-   "bytes": 974848,
-   "gz_bytes": 494396,
-   "sha256": "c930c002071747cfc98447083e30578125fa8fa4230ccad05aa973f353c1d8b0",
+   "bytes": 987136,
+   "gz_bytes": 501853,
+   "sha256": "f9c5c1214c3edb4d2d2fe136ab405f539e0a6d9dd4f505babb46a0fd01913dd5",
    "bundled": false
   },
   "t121002": {
@@ -3265,9 +3265,9 @@
    "level": "乙級",
    "prof": "12100",
    "file": "packs/t121002.sqlite.gz",
-   "bytes": 970752,
-   "gz_bytes": 503629,
-   "sha256": "4a58e8afb99ad97eff9c2f34130431a5ff023b77a9710e870a986220b2cbdb7c",
+   "bytes": 978944,
+   "gz_bytes": 511034,
+   "sha256": "f4fc3a2d7f7c133769df3ae85e41473ce0ca78e6589a624a02dbf4b426e91c6c",
    "bundled": false
   },
   "t121001": {
@@ -3280,9 +3280,9 @@
    "level": "甲級",
    "prof": "12100",
    "file": "packs/t121001.sqlite.gz",
-   "bytes": 1966080,
-   "gz_bytes": 1454680,
-   "sha256": "8217692d15f295e37ed5dfbad2dab5a0087035be422067d724d3395eb3fc4569",
+   "bytes": 1974272,
+   "gz_bytes": 1462090,
+   "sha256": "f8bcb31b64508e68f86567ffd0a7bb90d6d645c145144fa229545f2ed646d3c0",
    "bundled": false
   },
   "t184022": {
@@ -3295,9 +3295,9 @@
    "level": "乙級",
    "prof": "18402",
    "file": "packs/t184022.sqlite.gz",
-   "bytes": 2408448,
-   "gz_bytes": 1715975,
-   "sha256": "34a75621d92bc53fcb7bec8552b53f792fc06430d3e0bed8865dd2c68795c01f",
+   "bytes": 2416640,
+   "gz_bytes": 1723274,
+   "sha256": "6f3f5f6896af00558a761522ff76246510b86e6b13349e7fdf3307289f0ce8c8",
    "bundled": false
   },
   "t201012": {
@@ -3310,9 +3310,9 @@
    "level": "乙級",
    "prof": "20101",
    "file": "packs/t201012.sqlite.gz",
-   "bytes": 1757184,
-   "gz_bytes": 1182993,
-   "sha256": "7dda88029ccd12a35b4b4d77e4b3ce512643998e85067a3e299f2c1d34d00862",
+   "bytes": 1765376,
+   "gz_bytes": 1190328,
+   "sha256": "f0c3b59ed85dd2d9f5f7018542032bfdaf424646a291d761f7d3fafec3f9ca7e",
    "bundled": false
   },
   "t036003": {
@@ -3325,9 +3325,9 @@
    "level": "丙級",
    "prof": "03600",
    "file": "packs/t036003.sqlite.gz",
-   "bytes": 946176,
-   "gz_bytes": 511668,
-   "sha256": "779af2cf517a5520914eb4a45d409b71fcac8509250b8e7445c2e35bc032f2de",
+   "bytes": 954368,
+   "gz_bytes": 519029,
+   "sha256": "d22cfea5cb4ab6e695339867ef7992fd8bd56de43aaefd88df0ab8b2cd0f1e33",
    "bundled": false
   },
   "t036002": {
@@ -3340,9 +3340,9 @@
    "level": "乙級",
    "prof": "03600",
    "file": "packs/t036002.sqlite.gz",
-   "bytes": 987136,
-   "gz_bytes": 496882,
-   "sha256": "01d81883a356daadd16631003a9d2282475be3d852f99cc876240ad2fb249ea5",
+   "bytes": 999424,
+   "gz_bytes": 504278,
+   "sha256": "7b95deb5b9ec19451a0fa9f2acc5fee86666255a4082b1fdaeeb1d4fb907fd55",
    "bundled": false
   },
   "t212004": {
@@ -3355,9 +3355,9 @@
    "level": "單一級",
    "prof": "21200",
    "file": "packs/t212004.sqlite.gz",
-   "bytes": 1634304,
-   "gz_bytes": 1171108,
-   "sha256": "03f69e019f19e93fd8ff77707ebe9b8f18c1a0d596a9e50ccd23c830b28ccdbf",
+   "bytes": 1642496,
+   "gz_bytes": 1178362,
+   "sha256": "1bc143a73722a3416cd1354496e38b6e12377708f40c162f44ca47e55a488f34",
    "bundled": false
   },
   "t009033": {
@@ -3370,9 +3370,9 @@
    "level": "丙級",
    "prof": "00903",
    "file": "packs/t009033.sqlite.gz",
-   "bytes": 741376,
-   "gz_bytes": 326974,
-   "sha256": "ba201c6f8b093c38d025f7d3d50020d752dacba41e54c8bfa81cea13334a7b48",
+   "bytes": 753664,
+   "gz_bytes": 334379,
+   "sha256": "40209f387d69c75e0f52557f6730dc6a4404c8be1e72ce17687dc5a746551cd6",
    "bundled": false
   },
   "t009032": {
@@ -3385,9 +3385,9 @@
    "level": "乙級",
    "prof": "00903",
    "file": "packs/t009032.sqlite.gz",
-   "bytes": 872448,
-   "gz_bytes": 413547,
-   "sha256": "18dbc22339e06809fa551c6e5cd9925c5c0516eb509c6f5d5768537eadef9d77",
+   "bytes": 884736,
+   "gz_bytes": 420838,
+   "sha256": "e5b4d12ae42442a89738018fc8e406496cc0be25254a12816df26b7949b50283",
    "bundled": false
   },
   "t018003": {
@@ -3400,9 +3400,9 @@
    "level": "丙級",
    "prof": "01800",
    "file": "packs/t018003.sqlite.gz",
-   "bytes": 966656,
-   "gz_bytes": 515083,
-   "sha256": "f6fc831883b61b27ea0ca6a249cd7e3c1fecf698e7d3935822859fe954b43108",
+   "bytes": 974848,
+   "gz_bytes": 522383,
+   "sha256": "3a7b588c7136e534b48604f85b633c2b27c34c6a59b6afc6768a4f1030ae72c1",
    "bundled": false
   },
   "t081022": {
@@ -3415,9 +3415,9 @@
    "level": "乙級",
    "prof": "08102",
    "file": "packs/t081022.sqlite.gz",
-   "bytes": 1036288,
-   "gz_bytes": 527218,
-   "sha256": "37ea0d5f4e1be82051fab9852a2c3a280942db85195a6f995c4ddccb9c6afd31",
+   "bytes": 1048576,
+   "gz_bytes": 534604,
+   "sha256": "7e52fe13d815b95e8e4050cc6456128a75813e0510bed1fa323f840357e391f7",
    "bundled": false
   },
   "t165003": {
@@ -3430,9 +3430,9 @@
    "level": "丙級",
    "prof": "16500",
    "file": "packs/t165003.sqlite.gz",
-   "bytes": 778240,
-   "gz_bytes": 328435,
-   "sha256": "25b0eccf1cdd21e411e8b45926b5f31aacca56e0cca26c150305129653a726ae",
+   "bytes": 786432,
+   "gz_bytes": 335668,
+   "sha256": "1cfe0f20c10d1c537d1de7fefba41b82b4d70abb83bdeab51829554cc65d674e",
    "bundled": false
   },
   "t165002": {
@@ -3445,9 +3445,9 @@
    "level": "乙級",
    "prof": "16500",
    "file": "packs/t165002.sqlite.gz",
-   "bytes": 786432,
-   "gz_bytes": 335301,
-   "sha256": "e85b3355d6df342f5688333031fa394b3fa5ab6db70020b0e50c7f0835994642",
+   "bytes": 794624,
+   "gz_bytes": 342666,
+   "sha256": "abe8897a1e1d7085984fda1688199725bce7ff31a7a8690e966a00b607e2c050",
    "bundled": false
   },
   "t184012": {
@@ -3460,9 +3460,9 @@
    "level": "乙級",
    "prof": "18401",
    "file": "packs/t184012.sqlite.gz",
-   "bytes": 1798144,
-   "gz_bytes": 1058643,
-   "sha256": "0be406c62c8122fb143efd91efb457b277ecf5bf0cd925853f6e16acf747de41",
+   "bytes": 1806336,
+   "gz_bytes": 1065955,
+   "sha256": "3a4f2ff2d58ecd1bf8b1351a4cb83933bc997e811963410657b22351673f33cd",
    "bundled": false
   },
   "t224002": {
@@ -3475,9 +3475,9 @@
    "level": "乙級",
    "prof": "22400",
    "file": "packs/t224002.sqlite.gz",
-   "bytes": 798720,
-   "gz_bytes": 282403,
-   "sha256": "675d615698d3605216b7bdb3f932e8f677735be21f592284f734c7307d093ea5",
+   "bytes": 806912,
+   "gz_bytes": 289731,
+   "sha256": "87b178954300caa5bcffc03d29023a2fb76b023e4ba3a45650c17a766da3508a",
    "bundled": false
   },
   "t224001": {
@@ -3490,9 +3490,9 @@
    "level": "甲級",
    "prof": "22400",
    "file": "packs/t224001.sqlite.gz",
-   "bytes": 811008,
-   "gz_bytes": 291920,
-   "sha256": "35c6d752c404381ff9d698b64b089dbeed656b9596ab24ec46b07abdf0108daf",
+   "bytes": 819200,
+   "gz_bytes": 299262,
+   "sha256": "7e350cbb2435140b5b54e744948167a9c84169639442699ee6b350b2dd03ee2b",
    "bundled": false
   },
   "t098003": {
@@ -3505,9 +3505,9 @@
    "level": "丙級",
    "prof": "09800",
    "file": "packs/t098003.sqlite.gz",
-   "bytes": 1081344,
-   "gz_bytes": 622322,
-   "sha256": "f9abfe8fc9d82e24ba1bd53f39fc1f55140fdace1c24bb2b3c2c3ac6cee09780",
+   "bytes": 1089536,
+   "gz_bytes": 629606,
+   "sha256": "560ef99705eaeec1b2eb1fb06b33e4a6d0b1aa7c354b6e5e8fd29fb790f82c4b",
    "bundled": false
   },
   "t098002": {
@@ -3520,9 +3520,9 @@
    "level": "乙級",
    "prof": "09800",
    "file": "packs/t098002.sqlite.gz",
-   "bytes": 765952,
-   "gz_bytes": 309873,
-   "sha256": "d94027f2b1d5c446bb4905ea2e256450219cc4650bf5ca4e3bf27993054ac2a8",
+   "bytes": 774144,
+   "gz_bytes": 317261,
+   "sha256": "a539df6709081dbc1779b7e944fc6311cc8f4dcc0f408480ec07b30b8d28d5a0",
    "bundled": false
   },
   "t201022": {
@@ -3535,9 +3535,9 @@
    "level": "乙級",
    "prof": "20102",
    "file": "packs/t201022.sqlite.gz",
-   "bytes": 2297856,
-   "gz_bytes": 1714586,
-   "sha256": "02aa1226b8be9a15629791965da628b33fcdc6a5126839c546530a876b03ac0c",
+   "bytes": 2306048,
+   "gz_bytes": 1721916,
+   "sha256": "da601ea2ea2bcbaaf6325b12c6bd96d26f7700b076df07ce67117848d4de97e1",
    "bundled": false
   },
   "t071003": {
@@ -3550,9 +3550,9 @@
    "level": "丙級",
    "prof": "07100",
    "file": "packs/t071003.sqlite.gz",
-   "bytes": 700416,
-   "gz_bytes": 264923,
-   "sha256": "33a894c8084a3f2b8a199efd2b8bcff94b5488ee3738617fd4a5c2bc1aaee319",
+   "bytes": 708608,
+   "gz_bytes": 272331,
+   "sha256": "e0cee3db0395bc334478749a6bd53f9637c767ba1c5e96522056f86a098cfd51",
    "bundled": false
   },
   "t071002": {
@@ -3565,9 +3565,9 @@
    "level": "乙級",
    "prof": "07100",
    "file": "packs/t071002.sqlite.gz",
-   "bytes": 761856,
-   "gz_bytes": 295688,
-   "sha256": "a5cf18aca90d3212130e62fe5b25fa8cb05d88951b4104c214c44eba5a7e1f51",
+   "bytes": 770048,
+   "gz_bytes": 302932,
+   "sha256": "239b3e7e008e204cdd9f6c7903e077de6d0c100fd023c13fe9fb7770d303bca4",
    "bundled": false
   },
   "t157023": {
@@ -3580,9 +3580,9 @@
    "level": "丙級",
    "prof": "15702",
    "file": "packs/t157023.sqlite.gz",
-   "bytes": 806912,
-   "gz_bytes": 298070,
-   "sha256": "4243faabb9d57fc24b54e2d9d209e78ae8b2349dc57a7a15ac1a8904b0beec18",
+   "bytes": 815104,
+   "gz_bytes": 305285,
+   "sha256": "46e89811e75e0dba6392bb1c08e546a1178cceeb648ac7fee099a58e24401fff",
    "bundled": false
   },
   "t070014": {
@@ -3595,9 +3595,9 @@
    "level": "單一級",
    "prof": "07001",
    "file": "packs/t070014.sqlite.gz",
-   "bytes": 815104,
-   "gz_bytes": 329664,
-   "sha256": "b97c31cef904e61dc91c55f77e4894d334b290738b986aef672a0401cfc9f7dd",
+   "bytes": 823296,
+   "gz_bytes": 337062,
+   "sha256": "af1e2b7602d6a53a83c470af0fff1d759953a78a07d4deb668e42663bc48efa2",
    "bundled": false
   },
   "t207013": {
@@ -3610,9 +3610,9 @@
    "level": "丙級",
    "prof": "20701",
    "file": "packs/t207013.sqlite.gz",
-   "bytes": 2482176,
-   "gz_bytes": 1974512,
-   "sha256": "9a3a15c2e9d53029ca590eb504b3337b069c2c81087a526f4e3769d69acc8cc1",
+   "bytes": 2490368,
+   "gz_bytes": 1981819,
+   "sha256": "1e6e91232adc936bd877b94522abfa85ca8e205e3882acbebb84a554188a1e84",
    "bundled": false
   },
   "t157053": {
@@ -3625,9 +3625,9 @@
    "level": "丙級",
    "prof": "15705",
    "file": "packs/t157053.sqlite.gz",
-   "bytes": 786432,
-   "gz_bytes": 288056,
-   "sha256": "3b3cb6c5ef95104ab7883f6036e34bcb3127006321deb07c7e6458a8fd448ee5",
+   "bytes": 794624,
+   "gz_bytes": 295355,
+   "sha256": "6186b20621da0aa42e90f1a90336ebab81ee2825703ae59d6924d8e134399482",
    "bundled": false
   },
   "t050002": {
@@ -3640,9 +3640,9 @@
    "level": "乙級",
    "prof": "05000",
    "file": "packs/t050002.sqlite.gz",
-   "bytes": 770048,
-   "gz_bytes": 302224,
-   "sha256": "f1625ff432103301f7246b0e9a8d86bf03595fa3bd99c5953fd30c66152dee8f",
+   "bytes": 778240,
+   "gz_bytes": 309575,
+   "sha256": "96a967899a7cf52874a344d471378a55a46dfa86310b3be4800a1d46292fadf1",
    "bundled": false
   },
   "t009023": {
@@ -3655,9 +3655,9 @@
    "level": "丙級",
    "prof": "00902",
    "file": "packs/t009023.sqlite.gz",
-   "bytes": 753664,
-   "gz_bytes": 337204,
-   "sha256": "b04a96c580c0efcf4957a4e5b703beba527fb683f37ff348393c76067188263b",
+   "bytes": 765952,
+   "gz_bytes": 344603,
+   "sha256": "d183da768301808089da8264d2bd00f524e10027a0c86e91cda5c6eade51f52c",
    "bundled": false
   },
   "t009022": {
@@ -3670,9 +3670,9 @@
    "level": "乙級",
    "prof": "00902",
    "file": "packs/t009022.sqlite.gz",
-   "bytes": 909312,
-   "gz_bytes": 445712,
-   "sha256": "296b8c8a49e88a8a5748e09fd993d66f615d7bee4ede56f6de89d20c7dd30710",
+   "bytes": 917504,
+   "gz_bytes": 452875,
+   "sha256": "e82bd750f5b6e0704c4d67012a83d823dce31c3c407726383334e6424ff996a7",
    "bundled": false
   },
   "t015003": {
@@ -3685,9 +3685,9 @@
    "level": "丙級",
    "prof": "01500",
    "file": "packs/t015003.sqlite.gz",
-   "bytes": 864256,
-   "gz_bytes": 421321,
-   "sha256": "60c662d9796e714ed80a8f385f2de0c5b73856930e32df48ba00daf53d67046f",
+   "bytes": 872448,
+   "gz_bytes": 428620,
+   "sha256": "6027d39c3c2f95db8c08c630d356def847417373549b4aa7a26038ab09e92021",
    "bundled": false
   },
   "t015002": {
@@ -3700,9 +3700,9 @@
    "level": "乙級",
    "prof": "01500",
    "file": "packs/t015002.sqlite.gz",
-   "bytes": 1224704,
-   "gz_bytes": 751302,
-   "sha256": "a5f9a9cac26eeb6c253d300894e774423ba7d65cc669b060924554def88f238b",
+   "bytes": 1232896,
+   "gz_bytes": 758545,
+   "sha256": "5b029d946c511f6c9754e0fa9d24016681d87cec81d41195a08ee926bc99380c",
    "bundled": false
   },
   "t015001": {
@@ -3715,9 +3715,9 @@
    "level": "甲級",
    "prof": "01500",
    "file": "packs/t015001.sqlite.gz",
-   "bytes": 1114112,
-   "gz_bytes": 639961,
-   "sha256": "b2fc17fce038af84d811bfc5580796430f4b1b124c0bd52001a651b3904be033",
+   "bytes": 1122304,
+   "gz_bytes": 647375,
+   "sha256": "bc7716f2781364827839d5ce3728b609ddb8bde14e350edacb64e0836454c39b",
    "bundled": false
   },
   "t039003": {
@@ -3730,9 +3730,9 @@
    "level": "丙級",
    "prof": "03900",
    "file": "packs/t039003.sqlite.gz",
-   "bytes": 1159168,
-   "gz_bytes": 715589,
-   "sha256": "30c12dd7477fba2a5b48c75f72e4dd201a8acc387c57192caa9755ecec886597",
+   "bytes": 1171456,
+   "gz_bytes": 722966,
+   "sha256": "c51d37a0f5985c93b56d1dc0c864c18d9227aee7a3d233495f12eae7c2fc67c2",
    "bundled": false
   },
   "t039002": {
@@ -3745,9 +3745,9 @@
    "level": "乙級",
    "prof": "03900",
    "file": "packs/t039002.sqlite.gz",
-   "bytes": 1642496,
-   "gz_bytes": 1067156,
-   "sha256": "655bd4424d4a6f1fa0e552de738fe816edfc8e5403e4edd2caae905dc265d6d9",
+   "bytes": 1654784,
+   "gz_bytes": 1074496,
+   "sha256": "81e18e9731118c4f56b8fcfc6f6f7b470492c2638b3b98768bda8f0a894178b4",
    "bundled": false
   },
   "t039001": {
@@ -3760,9 +3760,9 @@
    "level": "甲級",
    "prof": "03900",
    "file": "packs/t039001.sqlite.gz",
-   "bytes": 1597440,
-   "gz_bytes": 1075963,
-   "sha256": "f726a07278edf0577af47b9f3856613ab099e43d745a4c33ac502b8da0f96d7b",
+   "bytes": 1609728,
+   "gz_bytes": 1083423,
+   "sha256": "a27b0595e5b79f75e521e79cbbaa21f34b0e9fd2b234bc84c5107d887cc69721",
    "bundled": false
   },
   "t087003": {
@@ -3775,9 +3775,9 @@
    "level": "丙級",
    "prof": "08700",
    "file": "packs/t087003.sqlite.gz",
-   "bytes": 692224,
-   "gz_bytes": 265628,
-   "sha256": "e561fbcb0c10b683806095f52a30aa41b2828003075fc7476bc1af5f265eaae5",
+   "bytes": 700416,
+   "gz_bytes": 272883,
+   "sha256": "07215966b85ce4ff6af3f6ce46f5af781b6af6b50bb2f2ba12674da7582863dc",
    "bundled": false
   },
   "t087002": {
@@ -3790,9 +3790,9 @@
    "level": "乙級",
    "prof": "08700",
    "file": "packs/t087002.sqlite.gz",
-   "bytes": 823296,
-   "gz_bytes": 387946,
-   "sha256": "214c6f9274341af1369840fcf623f935ea0f9988a80d0fe51414d99723966fd4",
+   "bytes": 835584,
+   "gz_bytes": 395287,
+   "sha256": "61885e0defdf4221d0f8c83e3b86d05e643ef6366d61fca3f14c3018a055cec7",
    "bundled": false
   },
   "t087001": {
@@ -3805,9 +3805,9 @@
    "level": "甲級",
    "prof": "08700",
    "file": "packs/t087001.sqlite.gz",
-   "bytes": 827392,
-   "gz_bytes": 390666,
-   "sha256": "5e241f195459aeba2f1d29b6f13ae467185b9ac67e05d601a4a95f562af9095e",
+   "bytes": 835584,
+   "gz_bytes": 398138,
+   "sha256": "3c830a69c87886b96f9060c8f409c18ac441d09e99cc1eec8baa65153d6a9791",
    "bundled": false
   },
   "t157042": {
@@ -3820,9 +3820,9 @@
    "level": "乙級",
    "prof": "15704",
    "file": "packs/t157042.sqlite.gz",
-   "bytes": 1032192,
-   "gz_bytes": 543073,
-   "sha256": "5d073a58ab17b48beb178b5bc94ed95231a5282aadcf1c4dbb4e534759ae7e25",
+   "bytes": 1040384,
+   "gz_bytes": 550496,
+   "sha256": "bac8adfa2bd9fbefe93d936cf493b3944ae8e45545b006d00a32419321f68fd4",
    "bundled": false
   },
   "t201032": {
@@ -3835,9 +3835,9 @@
    "level": "乙級",
    "prof": "20103",
    "file": "packs/t201032.sqlite.gz",
-   "bytes": 2154496,
-   "gz_bytes": 1562302,
-   "sha256": "4c015040467eb1ce8b2e900504c9221449412692edbfc73d8e67ba15fabb08ef",
+   "bytes": 2162688,
+   "gz_bytes": 1569589,
+   "sha256": "d06f1722ec84c8fbed16b099ab5a6efd9e2cd0eb8cbc043959364324ba592ede",
    "bundled": false
   },
   "t063004": {
@@ -3850,9 +3850,9 @@
    "level": "單一級",
    "prof": "06300",
    "file": "packs/t063004.sqlite.gz",
-   "bytes": 688128,
-   "gz_bytes": 258174,
-   "sha256": "199f54e0d3eb6a76099ab2898176dbe444453e9ff39e27ace5bf0f5acc59eeaf",
+   "bytes": 696320,
+   "gz_bytes": 265418,
+   "sha256": "698011bf9f1c287dde14d0d804e14a8af8476ba2a6b18dd8a81465847694bd1d",
    "bundled": false
   },
   "t009001": {
@@ -3865,9 +3865,9 @@
    "level": "甲級",
    "prof": "00900",
    "file": "packs/t009001.sqlite.gz",
-   "bytes": 1187840,
-   "gz_bytes": 586641,
-   "sha256": "13edc3410fefb3086789ca62cb251742697ce71f9b356bcd8148f3e67c2de7d3",
+   "bytes": 1200128,
+   "gz_bytes": 593935,
+   "sha256": "109e5269a1ac5e4c06fd9b48571abad67168467e63c1b8bf4506c7b2cba0bca1",
    "bundled": false
   },
   "t030011": {
@@ -3880,9 +3880,9 @@
    "level": "甲級",
    "prof": "03001",
    "file": "packs/t030011.sqlite.gz",
-   "bytes": 1228800,
-   "gz_bytes": 705834,
-   "sha256": "acd80a7a01e0fd3efd09951dbf97f18608d141ad264c145b9c6b5157fbcdb48d",
+   "bytes": 1236992,
+   "gz_bytes": 713113,
+   "sha256": "1f397745041691af0e23026571bfa7bebec6753758e09856f0625a3c6c494d2f",
    "bundled": false
   },
   "t030021": {
@@ -3895,9 +3895,9 @@
    "level": "甲級",
    "prof": "03002",
    "file": "packs/t030021.sqlite.gz",
-   "bytes": 892928,
-   "gz_bytes": 381623,
-   "sha256": "f405951908cc7fa755148fe0c1d53d7881670fdbb1fa46c8a80f93c06f94bd23",
+   "bytes": 901120,
+   "gz_bytes": 388660,
+   "sha256": "5d338a289eb2a76f798acd213f00897d64834bed9ec26cf0df59c4a409403b1b",
    "bundled": false
   },
   "t054003": {
@@ -3910,9 +3910,9 @@
    "level": "丙級",
    "prof": "05400",
    "file": "packs/t054003.sqlite.gz",
-   "bytes": 696320,
-   "gz_bytes": 263392,
-   "sha256": "07cc1fb904c14ff0873ce1260740b81ddf68ea6ab1cdf66b3a914e4ed3224f61",
+   "bytes": 708608,
+   "gz_bytes": 270705,
+   "sha256": "cdc881ff244b0378350149486037f9ac6b0aeda0db883cfe5746989e9c1d66b7",
    "bundled": false
   },
   "t054002": {
@@ -3925,9 +3925,9 @@
    "level": "乙級",
    "prof": "05400",
    "file": "packs/t054002.sqlite.gz",
-   "bytes": 716800,
-   "gz_bytes": 267157,
-   "sha256": "d0d31681ed17c0fbaa27ef90f1ad145255dcefb3eed0af1030e3518c19cac91a",
+   "bytes": 724992,
+   "gz_bytes": 274566,
+   "sha256": "a1c2b1a0013de46e1a7ce0b32b73bcebb111376284199c38ae22bae5637a2076",
    "bundled": false
   },
   "t119012": {
@@ -3940,9 +3940,9 @@
    "level": "乙級",
    "prof": "11901",
    "file": "packs/t119012.sqlite.gz",
-   "bytes": 3809280,
-   "gz_bytes": 2945470,
-   "sha256": "d8aa8b933659faae36c53b017ac5bb2e7797beb87d62d56832f0ad455eb46671",
+   "bytes": 3825664,
+   "gz_bytes": 2965165,
+   "sha256": "0ae4e58fdd53bdf8818c62921801c8d022308d9ec3a904e4785493f12767f1fb",
    "bundled": false
   },
   "t119022": {
@@ -3955,9 +3955,9 @@
    "level": "乙級",
    "prof": "11902",
    "file": "packs/t119022.sqlite.gz",
-   "bytes": 3899392,
-   "gz_bytes": 2993893,
-   "sha256": "9cab3916815e10f93e148ce8f6a19ccee0dbe7d72bd0ee541f76371dec3948b6",
+   "bytes": 3915776,
+   "gz_bytes": 3013474,
+   "sha256": "9c3f10dedd6b6f4250fc58517baf7a5d348bdcde56ec70ee0c40a9fe502beb33",
    "bundled": false
   },
   "t124003": {
@@ -3970,9 +3970,9 @@
    "level": "丙級",
    "prof": "12400",
    "file": "packs/t124003.sqlite.gz",
-   "bytes": 675840,
-   "gz_bytes": 260667,
-   "sha256": "206a0dff813f7155b6f8eeadd4459d8b82a8c9474b59cfff296eaabae268229b",
+   "bytes": 684032,
+   "gz_bytes": 267933,
+   "sha256": "4b1ee88c083cc8e635708aa746bfaa101066baddf7765e071b04870e876cbd26",
    "bundled": false
   },
   "t190002": {
@@ -3985,9 +3985,9 @@
    "level": "乙級",
    "prof": "19000",
    "file": "packs/t190002.sqlite.gz",
-   "bytes": 2342912,
-   "gz_bytes": 1790953,
-   "sha256": "bc381c354d0cb0901f2dcfce57a47da9316e8646d75d4ad58ca10c9d528cd97a",
+   "bytes": 2351104,
+   "gz_bytes": 1798374,
+   "sha256": "506a7d22e0e453fecf0e5ee22a2f0c93770e339bf0a7bf82deab57241b807280",
    "bundled": false
   },
   "t198004": {
@@ -4000,9 +4000,9 @@
    "level": "單一級",
    "prof": "19800",
    "file": "packs/t198004.sqlite.gz",
-   "bytes": 692224,
-   "gz_bytes": 259890,
-   "sha256": "a7bbadb99ab0e1322b79a6d73060d2229a6e4bd191dcea7327ca411cc0265433",
+   "bytes": 700416,
+   "gz_bytes": 267010,
+   "sha256": "0e73b98f8bfed76304691c8f25ee8a712f0a877bc1071741a40c0a4a248a26ae",
    "bundled": false
   },
   "t199004": {
@@ -4015,9 +4015,9 @@
    "level": "單一級",
    "prof": "19900",
    "file": "packs/t199004.sqlite.gz",
-   "bytes": 696320,
-   "gz_bytes": 259687,
-   "sha256": "c8104ef67db7e2da78c32805b7abfa66e048baa956b4c3a23d3e62ff3a5c6b93",
+   "bytes": 704512,
+   "gz_bytes": 266928,
+   "sha256": "ed823cf9752efad1f32ab2f8c81b47f72992abb9bdab509f620362c0c7fa33a0",
    "bundled": false
   },
   "t202003": {
@@ -4030,9 +4030,9 @@
    "level": "丙級",
    "prof": "20200",
    "file": "packs/t202003.sqlite.gz",
-   "bytes": 2887680,
-   "gz_bytes": 2384409,
-   "sha256": "1cf06c4b60f777c48bbf0f0d39067a20e827380ba175fb5bd06fca0f6dbafbbd",
+   "bytes": 2895872,
+   "gz_bytes": 2391539,
+   "sha256": "d033e4ab105fb8894ef4d2dbe005b62ee5ce459f9555745ed9da93a850efc7e8",
    "bundled": false
   },
   "t209004": {
@@ -4045,9 +4045,9 @@
    "level": "單一級",
    "prof": "20900",
    "file": "packs/t209004.sqlite.gz",
-   "bytes": 794624,
-   "gz_bytes": 295068,
-   "sha256": "4f87449caeece58a1e5ea612ed52581b566870bd1c3351aa74b9941050714699",
+   "bytes": 802816,
+   "gz_bytes": 302470,
+   "sha256": "b1772428309345199a4739b1262c09a52418f0c761d4426cd22f0df883c33ca3",
    "bundled": false
   },
   "t223002": {
@@ -4060,9 +4060,9 @@
    "level": "乙級",
    "prof": "22300",
    "file": "packs/t223002.sqlite.gz",
-   "bytes": 835584,
-   "gz_bytes": 305313,
-   "sha256": "e0fabafd492e2afeb7ad0437fb2cbb9a5f33c0356104d177a2681fbd1c61bd06",
+   "bytes": 843776,
+   "gz_bytes": 312522,
+   "sha256": "d9630da8767af1adfcb89d80a26cd26f9fd17ef2c611e3e9ab9dcea7f11a764f",
    "bundled": false
   },
   "t223001": {
@@ -4075,13 +4075,13 @@
    "level": "甲級",
    "prof": "22300",
    "file": "packs/t223001.sqlite.gz",
-   "bytes": 823296,
-   "gz_bytes": 298411,
-   "sha256": "f9e882f1a94b79049da94f9082a53ac29bfca633a35806608fdef0cad67ac78d",
+   "bytes": 831488,
+   "gz_bytes": 305554,
+   "sha256": "961d86c84cab65aa14afb9e4ebd97ef1c05604788024a42393d3466bc4951781",
    "bundled": false
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-03T03:09:35+08:00",
+ "generated": "2026-12-03T04:10:13+08:00",
  "schema": 2
 }
