@@ -45,6 +45,21 @@
    "bundled": false,
    "prof": "15100"
   },
+  "nurse": {
+   "name": "護理師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第三次，共 35 次考試",
+   "questions": 12249,
+   "explained": 0,
+   "people": 25000,
+   "level": "",
+   "prof": "nurse",
+   "file": "packs/nurse.sqlite.gz",
+   "bytes": 6488064,
+   "gz_bytes": 2856653,
+   "sha256": "951d88630490c61c1fc6079f69b093d0f4924daf95e3fe8b39720336fa95b34a",
+   "bundled": false
+  },
   "bakery": {
    "name": "烘焙食品 丙級",
    "group": "技術士",
@@ -4067,6 +4082,6 @@
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-02T15:03:54+08:00",
+ "generated": "2026-12-02T16:04:49+08:00",
  "schema": 2
 }
