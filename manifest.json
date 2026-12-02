@@ -8,27 +8,27 @@
    "explained": 808,
    "people": 290000,
    "level": "",
+   "prof": "moto",
    "file": "packs/moto.sqlite.gz",
    "bytes": 4198400,
-   "gz_bytes": 3285760,
-   "sha256": "8686aecc9581a160a6f7186cacff98d73896e1fb8e81e4b74d80192a43b3a997",
-   "bundled": true,
-   "prof": "moto"
+   "gz_bytes": 3285836,
+   "sha256": "15e9edeaab2cdb89dd7f72465f987bfb122377cd5688dc46d6dd766991efca2a",
+   "bundled": true
   },
   "car": {
    "name": "汽車駕照筆試",
    "group": "駕照",
    "version": "115.5.29（公路局 115.06.09 公告，1090 題）",
    "questions": 1090,
-   "explained": 0,
+   "explained": 1090,
    "people": 270000,
    "level": "",
+   "prof": "car",
    "file": "packs/car.sqlite.gz",
-   "bytes": 2379776,
-   "gz_bytes": 1771690,
-   "sha256": "228b200d22a37d211ca6c54468005ece96f1469064443e77b64ccc79fc2f9fe8",
-   "bundled": true,
-   "prof": "car"
+   "bytes": 3309568,
+   "gz_bytes": 2014652,
+   "sha256": "137550f9320fc939bbf162a39ad17148307c0d69debe9be5f915d6e9077ff981",
+   "bundled": true
   },
   "forklift": {
    "name": "堆高機操作",
@@ -38,12 +38,12 @@
    "explained": 0,
    "people": 35039,
    "level": "單一級",
+   "prof": "15100",
    "file": "packs/forklift.sqlite.gz",
-   "bytes": 688128,
-   "gz_bytes": 394697,
-   "sha256": "5cca23b1769fdea5c0becacfd08f1d5d0d7fc05efb5fe631858dc190f4494eb7",
-   "bundled": false,
-   "prof": "15100"
+   "bytes": 974848,
+   "gz_bytes": 479904,
+   "sha256": "1cabed3e5348f89a17d1517e8678d4164b5b002e2e982713fdb9de1a3249f1a1",
+   "bundled": false
   },
   "nurse": {
    "name": "護理師國考歷屆試題",
@@ -70,9 +70,9 @@
    "level": "丙級",
    "prof": "07700",
    "file": "packs/bakery.sqlite.gz",
-   "bytes": 536576,
-   "gz_bytes": 232385,
-   "sha256": "f5d9bcc0f4d89c1520fffdf7348ff2c19e6af19b586fb6c1376a14f9df359412",
+   "bytes": 1036288,
+   "gz_bytes": 379844,
+   "sha256": "45405a1ed7a87965a6a417b0ad54319a4cd6ee483ace016d5609581269fc933e",
    "bundled": false
   },
   "t077002": {
@@ -83,12 +83,12 @@
    "explained": 0,
    "people": 24702,
    "level": "乙級",
+   "prof": "07700",
    "file": "packs/t077002.sqlite.gz",
-   "bytes": 1740800,
-   "gz_bytes": 1367831,
-   "sha256": "3dd2fcf997b779314f8af84483f9367207a5ebb3be631d2323889fb26f0ebc36",
-   "bundled": false,
-   "prof": "07700"
+   "bytes": 2240512,
+   "gz_bytes": 1515246,
+   "sha256": "367456b6913cb98395b75cbce4f892be24f45ea60eb56530c7b6f43453f2e6d2",
+   "bundled": false
   },
   "osh_mgmt": {
    "name": "職業安全衛生管理",
@@ -98,12 +98,12 @@
    "explained": 0,
    "people": 24619,
    "level": "乙級",
+   "prof": "22200",
    "file": "packs/osh_mgmt.sqlite.gz",
-   "bytes": 618496,
-   "gz_bytes": 232668,
-   "sha256": "41d4141f40c660e8b7e9bea76206440f440079aaca7c5d5de274f30c1b572b90",
-   "bundled": false,
-   "prof": "22200"
+   "bytes": 909312,
+   "gz_bytes": 317665,
+   "sha256": "4594da9d0537416fe55d9b85133536520e921805af5a3683027414be476e36bf",
+   "bundled": false
   },
   "computer": {
    "name": "電腦軟體應用 丙級",
@@ -115,9 +115,9 @@
    "level": "丙級",
    "prof": "11800",
    "file": "packs/computer.sqlite.gz",
-   "bytes": 724992,
-   "gz_bytes": 371834,
-   "sha256": "78d3665ab1a57c8cf812f8ab927f8be613d484056182eafc1a6a49fbe2c69bba",
+   "bytes": 1011712,
+   "gz_bytes": 457370,
+   "sha256": "85093aa05334ce89be5550ef52a161b607d1211bf8a4a6063efcae43add00524",
    "bundled": false
   },
   "t118002": {
@@ -128,12 +128,12 @@
    "explained": 0,
    "people": 23147,
    "level": "乙級",
+   "prof": "11800",
    "file": "packs/t118002.sqlite.gz",
-   "bytes": 942080,
-   "gz_bytes": 562630,
-   "sha256": "8f454233597becb0b6e85308e42cb488bbd5a7e75eb5feb7158f3f5ce9d3edde",
-   "bundled": false,
-   "prof": "11800"
+   "bytes": 1228800,
+   "gz_bytes": 647945,
+   "sha256": "af70cb992ae9e5be80f8edfd0aaceb33649723f2484d8f472cb043a322d0ca88",
+   "bundled": false
   },
   "chinese_cook": {
    "name": "中餐烹調─葷食 丙級",
@@ -145,9 +145,9 @@
    "level": "丙級",
    "prof": "07602",
    "file": "packs/chinese_cook.sqlite.gz",
-   "bytes": 548864,
-   "gz_bytes": 225281,
-   "sha256": "98f2588b877fd98ca3dca13a543b9e1cb48da97ed3f3b03754c86fd6907ed02f",
+   "bytes": 1044480,
+   "gz_bytes": 372599,
+   "sha256": "8d54b63981f51dbec2e7e93cd4af32a3cb82ecbf28925f4333f97e09b2258c75",
    "bundled": false
   },
   "t076022": {
@@ -158,12 +158,12 @@
    "explained": 0,
    "people": 22352,
    "level": "乙級",
+   "prof": "07602",
    "file": "packs/t076022.sqlite.gz",
-   "bytes": 561152,
-   "gz_bytes": 230583,
-   "sha256": "4f720c8c936cb6c0f8d601c9686b8d8b78d2cba0db4bd8b9e81bdc9db12d6685",
-   "bundled": false,
-   "prof": "07602"
+   "bytes": 1060864,
+   "gz_bytes": 378169,
+   "sha256": "94d6817f801da3eb030ce4a490efd03d5c9b2bed554a06de1d8b71373da985af",
+   "bundled": false
   },
   "accounting": {
    "name": "會計事務 丙級",
@@ -175,9 +175,9 @@
    "level": "丙級",
    "prof": "14900",
    "file": "packs/accounting.sqlite.gz",
-   "bytes": 532480,
-   "gz_bytes": 205354,
-   "sha256": "18a95853e7d24cbff09f236064c2cb423285129b8967a5806c742432b6726d88",
+   "bytes": 823296,
+   "gz_bytes": 290737,
+   "sha256": "3ca8b6eade36249aaa4ad249f92bb43e17aa7b756fc2f861589ed95a36d58317",
    "bundled": false
   },
   "t149002": {
@@ -188,12 +188,12 @@
    "explained": 0,
    "people": 17287,
    "level": "乙級",
+   "prof": "14900",
    "file": "packs/t149002.sqlite.gz",
-   "bytes": 1196032,
-   "gz_bytes": 739160,
-   "sha256": "52e0d18b6781cbf486e2c37d77f9741aaeae34f26acbe9e5ee38efe89c6bba5f",
-   "bundled": false,
-   "prof": "14900"
+   "bytes": 1482752,
+   "gz_bytes": 823961,
+   "sha256": "5c9f8a686974ef266df5a67027e945fe6cc3e9db35a49444d7a481ebdd458598",
+   "bundled": false
   },
   "beauty": {
    "name": "美容 丙級",
@@ -205,9 +205,9 @@
    "level": "丙級",
    "prof": "10000",
    "file": "packs/beauty.sqlite.gz",
-   "bytes": 434176,
-   "gz_bytes": 186608,
-   "sha256": "3f1e633eb67d016be9f26c2e1f7ce2cad75567894d84d8e9d51b9bd1c01d3e45",
+   "bytes": 724992,
+   "gz_bytes": 271950,
+   "sha256": "4dd4b1b7566e2a89d0ed49b73141d195ec3811c0070294adfcd44a1b277bcc46",
    "bundled": false
   },
   "t100002": {
@@ -218,12 +218,12 @@
    "explained": 0,
    "people": 13582,
    "level": "乙級",
+   "prof": "10000",
    "file": "packs/t100002.sqlite.gz",
-   "bytes": 552960,
-   "gz_bytes": 222926,
-   "sha256": "39364a7920b1d84ea22a6ba688f2fb72d9474329696c828c808a7e09ad9954de",
-   "bundled": false,
-   "prof": "10000"
+   "bytes": 839680,
+   "gz_bytes": 308252,
+   "sha256": "f023f91333e18446b1cbf38b8c42eb5f8a1c2a10cbc5680f1ac6d2339240354e",
+   "bundled": false
   },
   "wiring": {
    "name": "室內配線─屋內線路裝修 丙級",
@@ -235,9 +235,9 @@
    "level": "丙級",
    "prof": "00700",
    "file": "packs/wiring.sqlite.gz",
-   "bytes": 987136,
-   "gz_bytes": 657063,
-   "sha256": "faa0cf624ad288987197af5a17cf8edf01b71b0ae4250fbdaa988f189dd60653",
+   "bytes": 1273856,
+   "gz_bytes": 742192,
+   "sha256": "b11a73dd0a3c137c230e315f66178c431adef784d32260985565a8c2393ed1e3",
    "bundled": false
   },
   "t007002": {
@@ -248,12 +248,12 @@
    "explained": 0,
    "people": 13240,
    "level": "乙級",
+   "prof": "00700",
    "file": "packs/t007002.sqlite.gz",
-   "bytes": 1097728,
-   "gz_bytes": 713580,
-   "sha256": "be79dcdd392c825559eb68dd544f5803e5b9349e2a770eb3c908415592a3a2a6",
-   "bundled": false,
-   "prof": "00700"
+   "bytes": 1388544,
+   "gz_bytes": 798800,
+   "sha256": "e182330cd14f61b5dfb73e17ed5c1f15933fb7db6aa429ccabbd2dec6a4e85ac",
+   "bundled": false
   },
   "t007001": {
    "name": "室內配線─屋內線路裝修 甲級",
@@ -263,12 +263,12 @@
    "explained": 0,
    "people": 13240,
    "level": "甲級",
+   "prof": "00700",
    "file": "packs/t007001.sqlite.gz",
-   "bytes": 970752,
-   "gz_bytes": 596362,
-   "sha256": "006f1fdd167335ec7915b1dc20e621c805d1ba6add62d5ebef3c39ebbc4c5c94",
-   "bundled": false,
-   "prof": "00700"
+   "bytes": 1257472,
+   "gz_bytes": 681520,
+   "sha256": "e04afdf9cc7b5354a0d277c1ef13f3721aadf986639f77678d2d0d937e8dec4a",
+   "bundled": false
   },
   "crane_fixed": {
    "name": "固定式起重機操作",
@@ -278,12 +278,12 @@
    "explained": 0,
    "people": 11813,
    "level": "單一級",
+   "prof": "06100",
    "file": "packs/crane_fixed.sqlite.gz",
-   "bytes": 544768,
-   "gz_bytes": 277356,
-   "sha256": "b48295b70235e3215ca7f3f8754fa9466f039f87f601cddff0c7df694cd018e9",
-   "bundled": false,
-   "prof": "06100"
+   "bytes": 831488,
+   "gz_bytes": 362618,
+   "sha256": "4abb64e29ca9f116f59ed99e3bdcc135304b7bfcd3cc93a8f81b1f95e59920a7",
+   "bundled": false
   },
   "childcare": {
    "name": "托育人員",
@@ -293,12 +293,12 @@
    "explained": 0,
    "people": 11185,
    "level": "單一級",
+   "prof": "15400",
    "file": "packs/childcare.sqlite.gz",
-   "bytes": 618496,
-   "gz_bytes": 246813,
-   "sha256": "de00ffb1559ab06c8891873cfbfb3e44c6b0321b00801e2b85ca32c86e8ea217",
-   "bundled": false,
-   "prof": "15400"
+   "bytes": 905216,
+   "gz_bytes": 332155,
+   "sha256": "e3d7aaf4bff4d3b2dbc4687553c56ab6af09964a0fea0fe04d4c77178be49f12",
+   "bundled": false
   },
   "t028003": {
    "name": "工業電子 丙級",
@@ -308,12 +308,12 @@
    "explained": 0,
    "people": 10414,
    "level": "丙級",
+   "prof": "02800",
    "file": "packs/t028003.sqlite.gz",
-   "bytes": 1495040,
-   "gz_bytes": 1119963,
-   "sha256": "000739b5feed8e524611114637628d8ea85e128c9037e76b8ecf7b5812b09afd",
-   "bundled": false,
-   "prof": "02800"
+   "bytes": 1785856,
+   "gz_bytes": 1205196,
+   "sha256": "a956af32dc1c5bf73dcd29db4ae02b01129420b738049d3ce3f2f0a219d5a2f3",
+   "bundled": false
   },
   "caregiver": {
    "name": "照顧服務員",
@@ -323,12 +323,12 @@
    "explained": 0,
    "people": 8982,
    "level": "單一級",
+   "prof": "17800",
    "file": "packs/caregiver.sqlite.gz",
-   "bytes": 479232,
-   "gz_bytes": 206355,
-   "sha256": "b88f93bb66e19bc2d034776ae8256f7871b2378bde572e18c09f78040bcd62e6",
-   "bundled": false,
-   "prof": "17800"
+   "bytes": 765952,
+   "gz_bytes": 291002,
+   "sha256": "96bd211fed124db08587054d471905c818a1b11f50ef53b32a37f9a1a11da11a",
+   "bundled": false
   },
   "beverage": {
    "name": "飲料調製 丙級",
@@ -340,9 +340,9 @@
    "level": "丙級",
    "prof": "20600",
    "file": "packs/beverage.sqlite.gz",
-   "bytes": 643072,
-   "gz_bytes": 312896,
-   "sha256": "2a6416023d3e245de175c7922a544c7ed45a3da6c56307d63d6416c0fc1827ee",
+   "bytes": 1142784,
+   "gz_bytes": 460587,
+   "sha256": "60c1d2cd2cdaca8cddfd300106d7b8758e6264163692b6bbe8188377c0116622",
    "bundled": false
   },
   "t206002": {
@@ -353,12 +353,12 @@
    "explained": 0,
    "people": 8722,
    "level": "乙級",
+   "prof": "20600",
    "file": "packs/t206002.sqlite.gz",
-   "bytes": 479232,
-   "gz_bytes": 203975,
-   "sha256": "b339acc5a8f2979c11057d15b53c9ee44b0fa7d4e2fc90d8eb7c9952dd24a55c",
-   "bundled": false,
-   "prof": "20600"
+   "bytes": 978944,
+   "gz_bytes": 351288,
+   "sha256": "d25df38a96350930d4d4e708d74ca6a125aa44700684d36c963d9d52bbe92ede",
+   "bundled": false
   },
   "t191013": {
    "name": "印前製程─圖文組版項 丙級",
@@ -368,12 +368,12 @@
    "explained": 0,
    "people": 7668,
    "level": "丙級",
+   "prof": "19101",
    "file": "packs/t191013.sqlite.gz",
-   "bytes": 942080,
-   "gz_bytes": 641557,
-   "sha256": "1948d6b4fe4f465a0bc76f564fed027fb43bc4e8b0350b275d5598fdc3358854",
-   "bundled": false,
-   "prof": "19101"
+   "bytes": 1228800,
+   "gz_bytes": 726789,
+   "sha256": "d64cacc7644a1a36fb378d0ed70a34099cf64750dda3522be6b6e5c4cc6183aa",
+   "bundled": false
   },
   "t195002": {
    "name": "就業服務 乙級",
@@ -383,12 +383,12 @@
    "explained": 0,
    "people": 7308,
    "level": "乙級",
+   "prof": "19500",
    "file": "packs/t195002.sqlite.gz",
-   "bytes": 892928,
-   "gz_bytes": 285615,
-   "sha256": "6acea5dbbef7a1b1aa2ff1b67a8a638a4f0e964210437fcfe03d1b4e3df50296",
-   "bundled": false,
-   "prof": "19500"
+   "bytes": 1179648,
+   "gz_bytes": 370831,
+   "sha256": "72944398e46d2983f1be83278b520570bc78a7c9c9ae402daf45a5194cdcbde2",
+   "bundled": false
   },
   "t120003": {
    "name": "電腦硬體裝修 丙級",
@@ -398,12 +398,12 @@
    "explained": 0,
    "people": 7211,
    "level": "丙級",
+   "prof": "12000",
    "file": "packs/t120003.sqlite.gz",
-   "bytes": 950272,
-   "gz_bytes": 621876,
-   "sha256": "3284c13fc9ad1c88d1e6a28458d43a4960a95a0e8567b1c36546b03902bd5b7d",
-   "bundled": false,
-   "prof": "12000"
+   "bytes": 1236992,
+   "gz_bytes": 706920,
+   "sha256": "f2cdf95405787c407dcb5fd7b2246a1454750b436dd1e0d7e72272f70986b47c",
+   "bundled": false
   },
   "t120002": {
    "name": "電腦硬體裝修 乙級",
@@ -413,12 +413,12 @@
    "explained": 0,
    "people": 7211,
    "level": "乙級",
+   "prof": "12000",
    "file": "packs/t120002.sqlite.gz",
-   "bytes": 1302528,
-   "gz_bytes": 905828,
-   "sha256": "bbc91da1e40d2d536d6245aac17282c308e791e92461cfcb364864fb38e1b4d5",
-   "bundled": false,
-   "prof": "12000"
+   "bytes": 1589248,
+   "gz_bytes": 991233,
+   "sha256": "e9979954556247d0b226c304fe8a176130aa4ff3f22b2f72653fa67b8537a852",
+   "bundled": false
   },
   "t126002": {
    "name": "建築物室內裝修工程管理 乙級",
@@ -428,12 +428,12 @@
    "explained": 0,
    "people": 6971,
    "level": "乙級",
+   "prof": "12600",
    "file": "packs/t126002.sqlite.gz",
-   "bytes": 778240,
-   "gz_bytes": 428176,
-   "sha256": "1ec2c76d8084543f1a49a6488ad901d7f007a096adb772b81e24826ee07f648d",
-   "bundled": false,
-   "prof": "12600"
+   "bytes": 1064960,
+   "gz_bytes": 512855,
+   "sha256": "560262bf74207f31561894fca9983c4ec3fe9b140e868c9bcb53becf6e1a3c3b",
+   "bundled": false
   },
   "store": {
    "name": "門市服務 丙級",
@@ -445,9 +445,9 @@
    "level": "丙級",
    "prof": "18100",
    "file": "packs/store.sqlite.gz",
-   "bytes": 1179648,
-   "gz_bytes": 887284,
-   "sha256": "2f5373a26ae9c4b6d6ca76b74ee825da70be046e451729c5fe4af1c624a3dc41",
+   "bytes": 1466368,
+   "gz_bytes": 972221,
+   "sha256": "35cee3572f6f592b8b0f67b3e5fb53a07d5f05a88552543db3e12b0e98beaa36",
    "bundled": false
   },
   "t181002": {
@@ -458,12 +458,12 @@
    "explained": 0,
    "people": 6229,
    "level": "乙級",
+   "prof": "18100",
    "file": "packs/t181002.sqlite.gz",
-   "bytes": 569344,
-   "gz_bytes": 260102,
-   "sha256": "d2cc547165ef6222f5e2648f6fa20ee69b2b6b5ffbde8b2a74779ffea1abd219",
-   "bundled": false,
-   "prof": "18100"
+   "bytes": 856064,
+   "gz_bytes": 345275,
+   "sha256": "94ec1acf5b01c242a32c2e14d718cde1a3a5682a84f69969ce5b1c9abd4cceb4",
+   "bundled": false
   },
   "crane_mobile": {
    "name": "移動式起重機操作",
@@ -473,12 +473,12 @@
    "explained": 0,
    "people": 6216,
    "level": "單一級",
+   "prof": "06200",
    "file": "packs/crane_mobile.sqlite.gz",
-   "bytes": 577536,
-   "gz_bytes": 294276,
-   "sha256": "336ef276aae065f373eccfa01962b7cfc0c217301d6b0fa610caf41338744962",
-   "bundled": false,
-   "prof": "06200"
+   "bytes": 864256,
+   "gz_bytes": 379723,
+   "sha256": "4172e229a2416253fddc6321d5d1bfb5551e5842e5dda678008c18f775f48846",
+   "bundled": false
   },
   "t020003": {
    "name": "汽車修護 丙級",
@@ -488,12 +488,12 @@
    "explained": 0,
    "people": 5875,
    "level": "丙級",
+   "prof": "02000",
    "file": "packs/t020003.sqlite.gz",
-   "bytes": 937984,
-   "gz_bytes": 596424,
-   "sha256": "ec34a48c13bdf29c96ee1542acc2b9ff673bf239aaa9c4b1d572ff968df2ff38",
-   "bundled": false,
-   "prof": "02000"
+   "bytes": 1224704,
+   "gz_bytes": 682056,
+   "sha256": "3b3ec804c760a8321651dbafc9f5016d36375ce7a2151aeaa42436076583d063",
+   "bundled": false
   },
   "t020002": {
    "name": "汽車修護 乙級",
@@ -503,12 +503,12 @@
    "explained": 0,
    "people": 5875,
    "level": "乙級",
+   "prof": "02000",
    "file": "packs/t020002.sqlite.gz",
-   "bytes": 3620864,
-   "gz_bytes": 3199779,
-   "sha256": "5aa8bb6d20b731326d78599f07dd3790328d92f96e1c5f99aff4c17d1788ae56",
-   "bundled": false,
-   "prof": "02000"
+   "bytes": 3907584,
+   "gz_bytes": 3285580,
+   "sha256": "7669c758260efc08742435b5690c7d4a4f37c2b5fc748dd181a142586232db5c",
+   "bundled": false
   },
   "t020001": {
    "name": "汽車修護 甲級",
@@ -518,12 +518,12 @@
    "explained": 0,
    "people": 5875,
    "level": "甲級",
+   "prof": "02000",
    "file": "packs/t020001.sqlite.gz",
-   "bytes": 7737344,
-   "gz_bytes": 7226794,
-   "sha256": "867546d2b5179cfd5cdfe9fc061d811ba5d45f29f8b7e68a61326be4361d3960",
-   "bundled": false,
-   "prof": "02000"
+   "bytes": 8024064,
+   "gz_bytes": 7312002,
+   "sha256": "c28289f1eafa8350cd30e6bfc824c257b217dd7b0d32613f2109b22c9a42149d",
+   "bundled": false
   },
   "t013003": {
    "name": "工業配線 丙級",
@@ -533,12 +533,12 @@
    "explained": 0,
    "people": 5366,
    "level": "丙級",
+   "prof": "01300",
    "file": "packs/t013003.sqlite.gz",
-   "bytes": 1167360,
-   "gz_bytes": 819942,
-   "sha256": "2f6a7431063ad1e7bcbff133e46fb970756fbf47d8e68b563475faed8a30cbc4",
-   "bundled": false,
-   "prof": "01300"
+   "bytes": 1454080,
+   "gz_bytes": 905288,
+   "sha256": "0e1ad7a6a991430dbfff743cbe51787e7cc044d19d18cf4dfd33ed7fd98cdbc6",
+   "bundled": false
   },
   "t013002": {
    "name": "工業配線 乙級",
@@ -548,12 +548,12 @@
    "explained": 0,
    "people": 5366,
    "level": "乙級",
+   "prof": "01300",
    "file": "packs/t013002.sqlite.gz",
-   "bytes": 2285568,
-   "gz_bytes": 1837442,
-   "sha256": "34acd014646e203904e5736266be3fddb13afab4087d062bc914e55fcbcd4b07",
-   "bundled": false,
-   "prof": "01300"
+   "bytes": 2572288,
+   "gz_bytes": 1922959,
+   "sha256": "bab20d98b0a13acfdd63e7b2b8db62592f089d9b9ffba5671d95d029be5b1f97",
+   "bundled": false
   },
   "t013001": {
    "name": "工業配線 甲級",
@@ -563,12 +563,12 @@
    "explained": 0,
    "people": 5366,
    "level": "甲級",
+   "prof": "01300",
    "file": "packs/t013001.sqlite.gz",
-   "bytes": 1441792,
-   "gz_bytes": 1055258,
-   "sha256": "e36865a4dad15219c735dfc9bccb9612d67e8253e5d1b5b250ea5343dc337def",
-   "bundled": false,
-   "prof": "01300"
+   "bytes": 1728512,
+   "gz_bytes": 1140881,
+   "sha256": "fcc3677684b38f16aa683002b9f0f422e37f8cdd1dcc072255e552c9c07de5b4",
+   "bundled": false
   },
   "t185003": {
    "name": "機械加工 丙級",
@@ -578,12 +578,12 @@
    "explained": 0,
    "people": 5228,
    "level": "丙級",
+   "prof": "18500",
    "file": "packs/t185003.sqlite.gz",
-   "bytes": 856064,
-   "gz_bytes": 454075,
-   "sha256": "e052ca8204a64c0344c6925e3526084034b28c410e33305feaa6ff6d0e553748",
-   "bundled": false,
-   "prof": "18500"
+   "bytes": 1142784,
+   "gz_bytes": 539614,
+   "sha256": "871e8c0c51af16a7b2fc3e4ba6595deadf7a3c2994e9932ee3fe6a6ba59d0999",
+   "bundled": false
   },
   "t185002": {
    "name": "機械加工 乙級",
@@ -593,12 +593,12 @@
    "explained": 0,
    "people": 5228,
    "level": "乙級",
+   "prof": "18500",
    "file": "packs/t185002.sqlite.gz",
-   "bytes": 1372160,
-   "gz_bytes": 913903,
-   "sha256": "84b270ee6a5faa7376687dea128146377cfa94cf42988d1a0e9a78057b0d1eec",
-   "bundled": false,
-   "prof": "18500"
+   "bytes": 1658880,
+   "gz_bytes": 998911,
+   "sha256": "785f2ac0368b7e035716bd8864fcde78fcf20d8eb149263230383e3e06257e1a",
+   "bundled": false
   },
   "t201003": {
    "name": "視覺傳達設計 丙級",
@@ -608,12 +608,12 @@
    "explained": 0,
    "people": 5210,
    "level": "丙級",
+   "prof": "20100",
    "file": "packs/t201003.sqlite.gz",
-   "bytes": 839680,
-   "gz_bytes": 583327,
-   "sha256": "c5251be89cd928fb19fa451064611f82ee9a0943dd0fd51d47cc36d398deaad7",
-   "bundled": false,
-   "prof": "20100"
+   "bytes": 1126400,
+   "gz_bytes": 668416,
+   "sha256": "6db5ae6e9e79b6b293d332b8ec5553833eee5f6fe9e3c2995a74d7be58e29490",
+   "bundled": false
   },
   "t145003": {
    "name": "機器腳踏車修護 丙級",
@@ -623,12 +623,12 @@
    "explained": 0,
    "people": 5008,
    "level": "丙級",
+   "prof": "14500",
    "file": "packs/t145003.sqlite.gz",
-   "bytes": 1290240,
-   "gz_bytes": 945661,
-   "sha256": "b1ee269c9bbdab1e80f98d1c3135a8947d24fd5d8bd35942d0b0de36848fdc13",
-   "bundled": false,
-   "prof": "14500"
+   "bytes": 1576960,
+   "gz_bytes": 1030666,
+   "sha256": "6e5ea9c49b3b83073f4a9e88abfbe33161d2b9fc229d6ab6b455cdbbf4d5ed57",
+   "bundled": false
   },
   "t145002": {
    "name": "機器腳踏車修護 乙級",
@@ -638,12 +638,12 @@
    "explained": 0,
    "people": 5008,
    "level": "乙級",
+   "prof": "14500",
    "file": "packs/t145002.sqlite.gz",
-   "bytes": 2281472,
-   "gz_bytes": 1912438,
-   "sha256": "53340b93021dbb7318871c9268d0e8cb4df270dbe3c66c5bb9052acdd25c753a",
-   "bundled": false,
-   "prof": "14500"
+   "bytes": 2568192,
+   "gz_bytes": 1997559,
+   "sha256": "9708c914370f4ae26c83e9f29863456ffdaad7075b78f1854ae661cbf993b40b",
+   "bundled": false
   },
   "hair": {
    "name": "女子美髮 丙級",
@@ -655,9 +655,9 @@
    "level": "丙級",
    "prof": "06700",
    "file": "packs/hair.sqlite.gz",
-   "bytes": 487424,
-   "gz_bytes": 202001,
-   "sha256": "f2bbaf3b4d35d1c6925a4e8026a5609aebf71f2d709b7288288278e2506925d5",
+   "bytes": 778240,
+   "gz_bytes": 287781,
+   "sha256": "f21fe6b42277fbaee31a937f7ecd0840760a9c1397f44342ac7983cab187538e",
    "bundled": false
   },
   "t067002": {
@@ -668,12 +668,12 @@
    "explained": 0,
    "people": 4954,
    "level": "乙級",
+   "prof": "06700",
    "file": "packs/t067002.sqlite.gz",
-   "bytes": 491520,
-   "gz_bytes": 203404,
-   "sha256": "f141286cc3c6f2a0181ad7250ff7103928841681e42265d5b982f80c1c784609",
-   "bundled": false,
-   "prof": "06700"
+   "bytes": 778240,
+   "gz_bytes": 288481,
+   "sha256": "16b7f6dc53dbff28f5e19b60ca20f6248faa7821d078f1e5244b13fcebe0f0e2",
+   "bundled": false
   },
   "t096003": {
    "name": "中式麵食加工 丙級",
@@ -683,12 +683,12 @@
    "explained": 0,
    "people": 4938,
    "level": "丙級",
+   "prof": "09600",
    "file": "packs/t096003.sqlite.gz",
-   "bytes": 532480,
-   "gz_bytes": 215831,
-   "sha256": "4d8959baa13da99c34d11b7f209f7414a16d14a7d197f8b8759f99696baf833b",
-   "bundled": false,
-   "prof": "09600"
+   "bytes": 1032192,
+   "gz_bytes": 363119,
+   "sha256": "7620aecdac1b538ea5431c9b7d8f66ce996632ae263ed12f00c205a552f78d96",
+   "bundled": false
   },
   "t096002": {
    "name": "中式麵食加工 乙級",
@@ -698,12 +698,12 @@
    "explained": 0,
    "people": 4938,
    "level": "乙級",
+   "prof": "09600",
    "file": "packs/t096002.sqlite.gz",
-   "bytes": 569344,
-   "gz_bytes": 228441,
-   "sha256": "e51f36b9487f9fef5237b84479bdd26b5846e25007bb3448123e437dabb297ca",
-   "bundled": false,
-   "prof": "09600"
+   "bytes": 1069056,
+   "gz_bytes": 375906,
+   "sha256": "08ddf44f5c10119fc55c60ae6168efbbf46aa5c9e31028b695e7d9169a65d2f8",
+   "bundled": false
   },
   "t001003": {
    "name": "冷凍空調裝修 丙級",
@@ -713,12 +713,12 @@
    "explained": 0,
    "people": 4616,
    "level": "丙級",
+   "prof": "00100",
    "file": "packs/t001003.sqlite.gz",
-   "bytes": 479232,
-   "gz_bytes": 206783,
-   "sha256": "fdf259200091ccd09449c27053714eb921148b51731f2b7a69d61fb48847c7c7",
-   "bundled": false,
-   "prof": "00100"
+   "bytes": 765952,
+   "gz_bytes": 292075,
+   "sha256": "1d5b0bea90c842c154fda60d1809eeefe8ed39784189d7a8c1f90c3e2a5369a7",
+   "bundled": false
   },
   "t001002": {
    "name": "冷凍空調裝修 乙級",
@@ -728,12 +728,12 @@
    "explained": 0,
    "people": 4616,
    "level": "乙級",
+   "prof": "00100",
    "file": "packs/t001002.sqlite.gz",
-   "bytes": 815104,
-   "gz_bytes": 429339,
-   "sha256": "18c53ad0f20debe2bde5ddc30580880e57ef80e91fac10cb417fa76881778c9b",
-   "bundled": false,
-   "prof": "00100"
+   "bytes": 1101824,
+   "gz_bytes": 514646,
+   "sha256": "2741318c3683ac28ebc1ef31e3901b85c333afc9ca49e5e1a6a3e992ccac9144",
+   "bundled": false
   },
   "t001001": {
    "name": "冷凍空調裝修 甲級",
@@ -743,12 +743,12 @@
    "explained": 0,
    "people": 4616,
    "level": "甲級",
+   "prof": "00100",
    "file": "packs/t001001.sqlite.gz",
-   "bytes": 688128,
-   "gz_bytes": 358288,
-   "sha256": "7d467004eeb10051e3a74edaac5bfcf35db21b404975fd90f58df238c9205da3",
-   "bundled": false,
-   "prof": "00100"
+   "bytes": 974848,
+   "gz_bytes": 443585,
+   "sha256": "90533c39a5b3f190054bf73d3bbda3477db4e38342bd2bc5d2954b5df225dba1",
+   "bundled": false
   },
   "excavator": {
    "name": "挖掘機操作",
@@ -758,12 +758,12 @@
    "explained": 0,
    "people": 4118,
    "level": "單一級",
+   "prof": "07002",
    "file": "packs/excavator.sqlite.gz",
-   "bytes": 565248,
-   "gz_bytes": 281951,
-   "sha256": "1956f3ec3296842f699d509f0e96b888629dc2d7e881cf1dfd2fb8cb20fcf015",
-   "bundled": false,
-   "prof": "07002"
+   "bytes": 851968,
+   "gz_bytes": 367055,
+   "sha256": "b4756949c28ce4fe9369303b3e8289ae702f04f28655702b2bc3033a35078eaa",
+   "bundled": false
   },
   "t016003": {
    "name": "自來水管配管 丙級",
@@ -773,12 +773,12 @@
    "explained": 0,
    "people": 3828,
    "level": "丙級",
+   "prof": "01600",
    "file": "packs/t016003.sqlite.gz",
-   "bytes": 917504,
-   "gz_bytes": 602065,
-   "sha256": "d3c991adec185f391e4506d1aa811c150ee6a5bfea71c03740aec2746375f360",
-   "bundled": false,
-   "prof": "01600"
+   "bytes": 1204224,
+   "gz_bytes": 687707,
+   "sha256": "e014b1d938a803a87cdff1c16cf5d19ffe1511486c6d20189f860bf69a799906",
+   "bundled": false
   },
   "t016002": {
    "name": "自來水管配管 乙級",
@@ -788,12 +788,12 @@
    "explained": 0,
    "people": 3828,
    "level": "乙級",
+   "prof": "01600",
    "file": "packs/t016002.sqlite.gz",
-   "bytes": 1040384,
-   "gz_bytes": 684009,
-   "sha256": "ad46306afd760d47abd8a4a53d6bf8d66c461c1b6b0e0fda5f913efb9f5ce0c0",
-   "bundled": false,
-   "prof": "01600"
+   "bytes": 1327104,
+   "gz_bytes": 769246,
+   "sha256": "50554070a35737cb7949bea6aa971b27b945df2eaa7915db1245d5a9ee0f7c0b",
+   "bundled": false
   },
   "t220001": {
    "name": "職業安全管理 甲級",
@@ -803,12 +803,12 @@
    "explained": 0,
    "people": 3644,
    "level": "甲級",
+   "prof": "22000",
    "file": "packs/t220001.sqlite.gz",
-   "bytes": 589824,
-   "gz_bytes": 290128,
-   "sha256": "2e1b4dd933a8c08baebb1d69bf56f844a7a95b500d8b33d00501992bef424d66",
-   "bundled": false,
-   "prof": "22000"
+   "bytes": 876544,
+   "gz_bytes": 375301,
+   "sha256": "0df0df6049e56be83fb4f15e48be96bc25afce47c4ebc5fc090a7d574895d33d",
+   "bundled": false
   },
   "t030003": {
    "name": "化學 丙級",
@@ -818,12 +818,12 @@
    "explained": 0,
    "people": 3294,
    "level": "丙級",
+   "prof": "03000",
    "file": "packs/t030003.sqlite.gz",
-   "bytes": 430080,
-   "gz_bytes": 186789,
-   "sha256": "f3377d889901f7f7a0efad56d4d2bf61837857a95a9a02ca2a65c665dfb9a79b",
-   "bundled": false,
-   "prof": "03000"
+   "bytes": 720896,
+   "gz_bytes": 272120,
+   "sha256": "633f1865de4b223c186a40dd3e5d5f285a0a5d82706eb8cbc9fcec0174783fd6",
+   "bundled": false
   },
   "t030002": {
    "name": "化學 乙級",
@@ -833,12 +833,12 @@
    "explained": 0,
    "people": 3294,
    "level": "乙級",
+   "prof": "03000",
    "file": "packs/t030002.sqlite.gz",
-   "bytes": 540672,
-   "gz_bytes": 253947,
-   "sha256": "86230e1b6a0770aecda3c6cf3a237075750a070d79fd1160582a7c6809050cf9",
-   "bundled": false,
-   "prof": "03000"
+   "bytes": 827392,
+   "gz_bytes": 338857,
+   "sha256": "060ba9c4bb1126f83a969e43f3b411bb29f2cc58f560a2005e7bff01a03a98cd",
+   "bundled": false
   },
   "t221001": {
    "name": "職業衛生管理 甲級",
@@ -848,12 +848,12 @@
    "explained": 0,
    "people": 3162,
    "level": "甲級",
+   "prof": "22100",
    "file": "packs/t221001.sqlite.gz",
-   "bytes": 634880,
-   "gz_bytes": 304323,
-   "sha256": "dfec0e8821a00bbe3c15a468a0a8f35f65bd33d2ad567aa56430f0649b445e01",
-   "bundled": false,
-   "prof": "22100"
+   "bytes": 921600,
+   "gz_bytes": 389955,
+   "sha256": "c1d406d33a3c7db2a3e98450938e3f5c38feebd8b1fbb72df892259398c22412",
+   "bundled": false
   },
   "t125002": {
    "name": "建築物室內設計 乙級",
@@ -863,12 +863,12 @@
    "explained": 0,
    "people": 3062,
    "level": "乙級",
+   "prof": "12500",
    "file": "packs/t125002.sqlite.gz",
-   "bytes": 716800,
-   "gz_bytes": 364888,
-   "sha256": "593fe02c1b82bbfcd4f0a6f25792ce33792a3fc24dc33df10626c8cc307021c6",
-   "bundled": false,
-   "prof": "12500"
+   "bytes": 1003520,
+   "gz_bytes": 449709,
+   "sha256": "87bf10f03d3daf23c5cf243991aef05b6d44fe10cb06f333cfb94bd880f59c79",
+   "bundled": false
   },
   "t117002": {
    "name": "數位電子 乙級",
@@ -878,12 +878,12 @@
    "explained": 0,
    "people": 2988,
    "level": "乙級",
+   "prof": "11700",
    "file": "packs/t117002.sqlite.gz",
-   "bytes": 4984832,
-   "gz_bytes": 4490980,
-   "sha256": "9c58497c6fb9d17dabf9da590af0cc47eca7c2d40303010bc4dae780b4705cf9",
-   "bundled": false,
-   "prof": "11700"
+   "bytes": 5275648,
+   "gz_bytes": 4576188,
+   "sha256": "6bf4513db323fed04c56d7228353f755861fec6e836bbc9657c0034d1855a1eb",
+   "bundled": false
   },
   "t117001": {
    "name": "數位電子 甲級",
@@ -893,12 +893,12 @@
    "explained": 0,
    "people": 2988,
    "level": "甲級",
+   "prof": "11700",
    "file": "packs/t117001.sqlite.gz",
-   "bytes": 9232384,
-   "gz_bytes": 8690775,
-   "sha256": "74c5832026def1289d1543497fe4226ad77166d15ee606a00ccc0de9eea9a5d1",
-   "bundled": false,
-   "prof": "11700"
+   "bytes": 9519104,
+   "gz_bytes": 8775469,
+   "sha256": "143f55bb63c9a962ef45c7677e891ef30e3d976da06e8085091d18b2f9c3645a",
+   "bundled": false
   },
   "t042003": {
    "name": "測量 丙級",
@@ -908,12 +908,12 @@
    "explained": 0,
    "people": 2888,
    "level": "丙級",
+   "prof": "04200",
    "file": "packs/t042003.sqlite.gz",
-   "bytes": 843776,
-   "gz_bytes": 494116,
-   "sha256": "0523054a07ab7760f0f1412bce075d85ad2bb73717008a16886bd64b22d6a2de",
-   "bundled": false,
-   "prof": "04200"
+   "bytes": 1130496,
+   "gz_bytes": 579529,
+   "sha256": "26742f4f301cd3477e35d176b70bafeda846434273944b015ebf386aa5af4369",
+   "bundled": false
   },
   "t140003": {
    "name": "西餐烹調 丙級",
@@ -923,12 +923,12 @@
    "explained": 0,
    "people": 2711,
    "level": "丙級",
+   "prof": "14000",
    "file": "packs/t140003.sqlite.gz",
-   "bytes": 516096,
-   "gz_bytes": 215294,
-   "sha256": "7c3bf7ea1e6dbea1114093acad9990e96ba7fcbdf8a1f0a74267733bd15bc98e",
-   "bundled": false,
-   "prof": "14000"
+   "bytes": 1015808,
+   "gz_bytes": 362723,
+   "sha256": "d9a2e0bd48c21146640fbf9bef5b1352e157b7bc3927c61bb5d879a95054b1da",
+   "bundled": false
   },
   "t140002": {
    "name": "西餐烹調 乙級",
@@ -938,12 +938,12 @@
    "explained": 0,
    "people": 2711,
    "level": "乙級",
+   "prof": "14000",
    "file": "packs/t140002.sqlite.gz",
-   "bytes": 868352,
-   "gz_bytes": 510563,
-   "sha256": "f4919e8d203c4d313514a26a5c94d4183fdf9bb01a05951a007250872a3e504a",
-   "bundled": false,
-   "prof": "14000"
+   "bytes": 1368064,
+   "gz_bytes": 658206,
+   "sha256": "8844899bcd6c6ddf35a2748ea6e7ccf0f9669453c4d99886cdd753b2c08c7a07",
+   "bundled": false
   },
   "t208003": {
    "name": "電腦輔助機械設計製圖 丙級",
@@ -953,12 +953,12 @@
    "explained": 0,
    "people": 2679,
    "level": "丙級",
+   "prof": "20800",
    "file": "packs/t208003.sqlite.gz",
-   "bytes": 1597440,
-   "gz_bytes": 1220374,
-   "sha256": "1082ccb7e88bf7f99cb2e685f034af81691c0125538b8c9ba560b81bc09d5f0b",
-   "bundled": false,
-   "prof": "20800"
+   "bytes": 1884160,
+   "gz_bytes": 1304979,
+   "sha256": "b5940dbd1a10ecd216f1646ce593eabe6c95f09cfa6cf485226bc8419a42a93f",
+   "bundled": false
   },
   "t208002": {
    "name": "電腦輔助機械設計製圖 乙級",
@@ -968,12 +968,12 @@
    "explained": 0,
    "people": 2679,
    "level": "乙級",
+   "prof": "20800",
    "file": "packs/t208002.sqlite.gz",
-   "bytes": 3235840,
-   "gz_bytes": 2661774,
-   "sha256": "75fce2a661b86c1d91391189de4a3e6bcd16c9402ccccc30eb46335889cf1916",
-   "bundled": false,
-   "prof": "20800"
+   "bytes": 3522560,
+   "gz_bytes": 2746071,
+   "sha256": "d7bbf7a2e1b5450735ae1cf01dbfcb1be92756cc8a2cec7e2129a25ce2752a03",
+   "bundled": false
   },
   "t211013": {
    "name": "建築製圖應用─電腦繪圖 丙級",
@@ -983,12 +983,12 @@
    "explained": 0,
    "people": 2622,
    "level": "丙級",
+   "prof": "21101",
    "file": "packs/t211013.sqlite.gz",
-   "bytes": 1093632,
-   "gz_bytes": 795126,
-   "sha256": "1040fc5646cd327b883d21ffc6d5a3cfd994532047dd66b3b9f172b6c7c54c7e",
-   "bundled": false,
-   "prof": "21101"
+   "bytes": 1380352,
+   "gz_bytes": 880165,
+   "sha256": "7bcc5829b2fa508220f628ceaaa72807c84ccd7256bbfd99cc1e98488d22b74a",
+   "bundled": false
   },
   "t203003": {
    "name": "喪禮服務 丙級",
@@ -998,12 +998,12 @@
    "explained": 0,
    "people": 2578,
    "level": "丙級",
+   "prof": "20300",
    "file": "packs/t203003.sqlite.gz",
-   "bytes": 475136,
-   "gz_bytes": 193585,
-   "sha256": "55fc93a561ad2e41de7d9be43608f5b3b8045a624948743a11053f4ddd112ba3",
-   "bundled": false,
-   "prof": "20300"
+   "bytes": 761856,
+   "gz_bytes": 279024,
+   "sha256": "5799ea0bb4c7fe4103ba02144545a21f3616276288448e39a5ec677d01d5d879",
+   "bundled": false
   },
   "t203002": {
    "name": "喪禮服務 乙級",
@@ -1013,12 +1013,12 @@
    "explained": 0,
    "people": 2578,
    "level": "乙級",
+   "prof": "20300",
    "file": "packs/t203002.sqlite.gz",
-   "bytes": 581632,
-   "gz_bytes": 241178,
-   "sha256": "a4ce0adb6b07aae20bd031682a45c427a45b2a02b5793b9f3c88f8c1fe8a8bd4",
-   "bundled": false,
-   "prof": "20300"
+   "bytes": 868352,
+   "gz_bytes": 326272,
+   "sha256": "72a7fffe15eee98291d2cf61b3ea227b77c1f3c6b21ca3cd99d0a728aa56b793",
+   "bundled": false
   },
   "t172003": {
    "name": "網路架設 丙級",
@@ -1028,12 +1028,12 @@
    "explained": 0,
    "people": 2545,
    "level": "丙級",
+   "prof": "17200",
    "file": "packs/t172003.sqlite.gz",
-   "bytes": 790528,
-   "gz_bytes": 468914,
-   "sha256": "c5f1291e149d3d23b49fac8a38ff1843e11d6104e64b60166a9247bf0c514ece",
-   "bundled": false,
-   "prof": "17200"
+   "bytes": 1077248,
+   "gz_bytes": 553998,
+   "sha256": "0e1db8bd72592e321ca23f1fb04f95ec4d9db4c18b60f56b9069be089f5764b6",
+   "bundled": false
   },
   "t172002": {
    "name": "網路架設 乙級",
@@ -1043,12 +1043,12 @@
    "explained": 0,
    "people": 2545,
    "level": "乙級",
+   "prof": "17200",
    "file": "packs/t172002.sqlite.gz",
-   "bytes": 1241088,
-   "gz_bytes": 794000,
-   "sha256": "f0ff3643f0a98dbb30200ae72bc7bfa5f42ee84c06515995cd6e1bc168ad279b",
-   "bundled": false,
-   "prof": "17200"
+   "bytes": 1527808,
+   "gz_bytes": 879050,
+   "sha256": "a2203dde8987ad59955e19af3dacb7ecb74de8ac0d43cfd430582728047217bb",
+   "bundled": false
   },
   "t200003": {
    "name": "國貿業務 丙級",
@@ -1058,12 +1058,12 @@
    "explained": 0,
    "people": 2508,
    "level": "丙級",
+   "prof": "20000",
    "file": "packs/t200003.sqlite.gz",
-   "bytes": 557056,
-   "gz_bytes": 212379,
-   "sha256": "3a6447dbae0b3bc51fa5b6c2c461ac3ee7d8d794264b2d74fb2c81ab1f5bc5ce",
-   "bundled": false,
-   "prof": "20000"
+   "bytes": 843776,
+   "gz_bytes": 297430,
+   "sha256": "f0c1a42a481f26a281c9d82d537cb18ff9379af1ce887dfe2bd4b5473110092b",
+   "bundled": false
   },
   "t200002": {
    "name": "國貿業務 乙級",
@@ -1073,12 +1073,12 @@
    "explained": 0,
    "people": 2508,
    "level": "乙級",
+   "prof": "20000",
    "file": "packs/t200002.sqlite.gz",
-   "bytes": 626688,
-   "gz_bytes": 246481,
-   "sha256": "95ee41fce782c8a92673e1c1653156219e95ae8586ac8814465453cb0ba602dc",
-   "bundled": false,
-   "prof": "20000"
+   "bytes": 913408,
+   "gz_bytes": 331292,
+   "sha256": "ca4a16b67ea2ae25b33c8e647cd8845be3a5f9b62f05ac1d15a42ac3f8a2a629",
+   "bundled": false
   },
   "t070044": {
    "name": "重機械操作─鏟裝機",
@@ -1088,12 +1088,12 @@
    "explained": 0,
    "people": 2289,
    "level": "單一級",
+   "prof": "07004",
    "file": "packs/t070044.sqlite.gz",
-   "bytes": 544768,
-   "gz_bytes": 264996,
-   "sha256": "3ade96d63f3c2b7e9c07fa6f71485e577d93f574d58d9135a524d2a925a61194",
-   "bundled": false,
-   "prof": "07004"
+   "bytes": 835584,
+   "gz_bytes": 350389,
+   "sha256": "0c29390222d3ba0bc84ea22b86d527e6610037ec8ae54a363d25953a1e9e0fec",
+   "bundled": false
   },
   "t021003": {
    "name": "熱處理 丙級",
@@ -1103,12 +1103,12 @@
    "explained": 0,
    "people": 2282,
    "level": "丙級",
+   "prof": "02100",
    "file": "packs/t021003.sqlite.gz",
-   "bytes": 462848,
-   "gz_bytes": 201644,
-   "sha256": "95c5cf023738cb39cded7fe3503d07a213e6afcf4f338a740e31fb6e844d4192",
-   "bundled": false,
-   "prof": "02100"
+   "bytes": 749568,
+   "gz_bytes": 286424,
+   "sha256": "4ff7815deac98332a68fd3a5d3c53a30e536bbee88958dea342ba3f074bc4c16",
+   "bundled": false
   },
   "t021002": {
    "name": "熱處理 乙級",
@@ -1118,12 +1118,12 @@
    "explained": 0,
    "people": 2282,
    "level": "乙級",
+   "prof": "02100",
    "file": "packs/t021002.sqlite.gz",
-   "bytes": 528384,
-   "gz_bytes": 249957,
-   "sha256": "ee37ff785419e67ae3f6edcead2d22c4a466f7a5b411cad095b135d26fc8bfc9",
-   "bundled": false,
-   "prof": "02100"
+   "bytes": 815104,
+   "gz_bytes": 335264,
+   "sha256": "5bbdd464ae0ff0d6996942543ddf5f6615214868ebb56c8db2f85ff7bebdf7bf",
+   "bundled": false
   },
   "t099004": {
    "name": "第一種壓力容器操作",
@@ -1133,12 +1133,12 @@
    "explained": 0,
    "people": 2278,
    "level": "單一級",
+   "prof": "09900",
    "file": "packs/t099004.sqlite.gz",
-   "bytes": 471040,
-   "gz_bytes": 193191,
-   "sha256": "0a6923b8968f04dce7c171fcbf7e318bd94da3c47c984e6ada89b90b44c92f12",
-   "bundled": false,
-   "prof": "09900"
+   "bytes": 757760,
+   "gz_bytes": 278651,
+   "sha256": "cddb119c7d291b7799e9c914d841cbae94654c35f522e5c87a60db330ef1f70f",
+   "bundled": false
   },
   "catering": {
    "name": "餐飲服務",
@@ -1148,12 +1148,12 @@
    "explained": 0,
    "people": 2223,
    "level": "丙級",
+   "prof": "21500",
    "file": "packs/catering.sqlite.gz",
-   "bytes": 618496,
-   "gz_bytes": 305266,
-   "sha256": "e0e3fb00e5fd6736ff10e3ce655b4ca74ef33591ef7055aadb72da226f37e5e3",
-   "bundled": false,
-   "prof": "21500"
+   "bytes": 1118208,
+   "gz_bytes": 452832,
+   "sha256": "e0d4164ba611de1c49cafbccde4cdd6b4d6207ee39566979a9545ec7878735b8",
+   "bundled": false
   },
   "t191002": {
    "name": "印前製程 乙級",
@@ -1163,12 +1163,12 @@
    "explained": 0,
    "people": 2220,
    "level": "乙級",
+   "prof": "19100",
    "file": "packs/t191002.sqlite.gz",
-   "bytes": 1007616,
-   "gz_bytes": 651274,
-   "sha256": "be08b2a9ef139fcb9b65e59d4ca9c0447bef8766a3de42a3d4170484e3fb7845",
-   "bundled": false,
-   "prof": "19100"
+   "bytes": 1294336,
+   "gz_bytes": 736465,
+   "sha256": "15441e02602b17c3dad5c81632ecdb729c2ba1a23b4536890ee97867c4ab80bd",
+   "bundled": false
   },
   "t176003": {
    "name": "飛機修護 丙級",
@@ -1178,12 +1178,12 @@
    "explained": 0,
    "people": 2086,
    "level": "丙級",
+   "prof": "17600",
    "file": "packs/t176003.sqlite.gz",
-   "bytes": 585728,
-   "gz_bytes": 285147,
-   "sha256": "fff522c9e0e1d85c9da53f6ccc71a2fc02bc76a53bdead8674b3c0562029b20b",
-   "bundled": false,
-   "prof": "17600"
+   "bytes": 872448,
+   "gz_bytes": 370719,
+   "sha256": "0d7d029eeeba55279d424775586c991b62c9d028dcd8175624f785557ddfcd99",
+   "bundled": false
   },
   "t176002": {
    "name": "飛機修護 乙級",
@@ -1193,12 +1193,12 @@
    "explained": 0,
    "people": 2086,
    "level": "乙級",
+   "prof": "17600",
    "file": "packs/t176002.sqlite.gz",
-   "bytes": 524288,
-   "gz_bytes": 219535,
-   "sha256": "fdc2cd02442623af94fb74bf2da86314312676e9a3c8b90f46d0a0e0594b18f5",
-   "bundled": false,
-   "prof": "17600"
+   "bytes": 811008,
+   "gz_bytes": 304314,
+   "sha256": "498a0cedaf5d68e2a1dafc08272b9f29f9c8bbedb49f8225a45cf5c611a295e0",
+   "bundled": false
   },
   "t064003": {
    "name": "升降機裝修 丙級",
@@ -1208,12 +1208,12 @@
    "explained": 0,
    "people": 2050,
    "level": "丙級",
+   "prof": "06400",
    "file": "packs/t064003.sqlite.gz",
-   "bytes": 712704,
-   "gz_bytes": 413005,
-   "sha256": "d21b7c58f8dcefada67cb3b58f4bc013897850af2a749db7e58c135930141218",
-   "bundled": false,
-   "prof": "06400"
+   "bytes": 999424,
+   "gz_bytes": 498581,
+   "sha256": "33088be2f4a84c9bcaaead164fca59c7225f6ca0283ce012fcf974caca8e32c8",
+   "bundled": false
   },
   "t064002": {
    "name": "升降機裝修 乙級",
@@ -1223,12 +1223,12 @@
    "explained": 0,
    "people": 2050,
    "level": "乙級",
+   "prof": "06400",
    "file": "packs/t064002.sqlite.gz",
-   "bytes": 958464,
-   "gz_bytes": 621485,
-   "sha256": "0e5607e2fa813bb9041ad384b86f0a6fd7b4653d27012405e39145f136fa61a7",
-   "bundled": false,
-   "prof": "06400"
+   "bytes": 1245184,
+   "gz_bytes": 706732,
+   "sha256": "a1635121849859cf4144f3ee7e105d1f72e2dbd4ace982eb4b5da20df6255672",
+   "bundled": false
   },
   "t182012": {
    "name": "銑床─CNC銑床 乙級",
@@ -1238,12 +1238,12 @@
    "explained": 0,
    "people": 1938,
    "level": "乙級",
+   "prof": "18201",
    "file": "packs/t182012.sqlite.gz",
-   "bytes": 2306048,
-   "gz_bytes": 1693414,
-   "sha256": "2cfd7b4d4a92d685268d74398053300a65efd859f22f5429181bda8916644661",
-   "bundled": false,
-   "prof": "18201"
+   "bytes": 2592768,
+   "gz_bytes": 1778836,
+   "sha256": "56594f03e5e3a38cf76c935754c8123341b92cb8d865773e0af571ae4d3e76dd",
+   "bundled": false
   },
   "t133003": {
    "name": "園藝 丙級",
@@ -1253,12 +1253,12 @@
    "explained": 0,
    "people": 1915,
    "level": "丙級",
+   "prof": "13300",
    "file": "packs/t133003.sqlite.gz",
-   "bytes": 454656,
-   "gz_bytes": 185917,
-   "sha256": "d5bf8d45059ed9969be267fbef6e05a8e2fd7eeca3d6ee1b883ce833f0813cb9",
-   "bundled": false,
-   "prof": "13300"
+   "bytes": 741376,
+   "gz_bytes": 271193,
+   "sha256": "934b767f66eef6ebd4ffffa9fac92eb6059a76b96deb5f90d1af5fa73c89902c",
+   "bundled": false
   },
   "t031003": {
    "name": "鍋爐操作 丙級",
@@ -1268,12 +1268,12 @@
    "explained": 0,
    "people": 1807,
    "level": "丙級",
+   "prof": "03100",
    "file": "packs/t031003.sqlite.gz",
-   "bytes": 413696,
-   "gz_bytes": 175723,
-   "sha256": "23078a288c7a970e2f22e10a25bebc50116107f6158d4f6c318576d487121d80",
-   "bundled": false,
-   "prof": "03100"
+   "bytes": 700416,
+   "gz_bytes": 260780,
+   "sha256": "5358e31be98510a6dd43bdcbcb90c0d8b9c286c6932028aed95402ce929f1ee8",
+   "bundled": false
   },
   "t031002": {
    "name": "鍋爐操作 乙級",
@@ -1283,12 +1283,12 @@
    "explained": 0,
    "people": 1807,
    "level": "乙級",
+   "prof": "03100",
    "file": "packs/t031002.sqlite.gz",
-   "bytes": 528384,
-   "gz_bytes": 229074,
-   "sha256": "b45a26f691bc7a749056b5c6546c7fc3a46f940c957a8c556d5d96afa0bbfab0",
-   "bundled": false,
-   "prof": "03100"
+   "bytes": 815104,
+   "gz_bytes": 314872,
+   "sha256": "c216e1e1121a88c2a8b7803b5e8cfb1de4285d7c26776cb3512d61e91ad26203",
+   "bundled": false
   },
   "t031001": {
    "name": "鍋爐操作 甲級",
@@ -1298,12 +1298,12 @@
    "explained": 0,
    "people": 1807,
    "level": "甲級",
+   "prof": "03100",
    "file": "packs/t031001.sqlite.gz",
-   "bytes": 565248,
-   "gz_bytes": 269586,
-   "sha256": "b3c78e6247f1319e98839b8ea58e1f1028a5e4fdde7305bb465788f2f8851cb9",
-   "bundled": false,
-   "prof": "03100"
+   "bytes": 851968,
+   "gz_bytes": 354175,
+   "sha256": "bf0f194484467b887e7aacb29b0636c57b6485fa30c143427986725ba3d424f8",
+   "bundled": false
   },
   "t170003": {
    "name": "機電整合 丙級",
@@ -1313,12 +1313,12 @@
    "explained": 0,
    "people": 1749,
    "level": "丙級",
+   "prof": "17000",
    "file": "packs/t170003.sqlite.gz",
-   "bytes": 2207744,
-   "gz_bytes": 1738034,
-   "sha256": "ca708d5215f2ca704be07b487da032c4d9906e327470c70f55e45e919b835608",
-   "bundled": false,
-   "prof": "17000"
+   "bytes": 2494464,
+   "gz_bytes": 1823142,
+   "sha256": "5478db8fb3f478a23f1b1e0bb4b47a7739519c3942a5b277bd62355b6329e6d1",
+   "bundled": false
   },
   "t170002": {
    "name": "機電整合 乙級",
@@ -1328,12 +1328,12 @@
    "explained": 0,
    "people": 1749,
    "level": "乙級",
+   "prof": "17000",
    "file": "packs/t170002.sqlite.gz",
-   "bytes": 10158080,
-   "gz_bytes": 8630081,
-   "sha256": "ddbfea221798bb82555783c5c51365bc83b7166687dd1597fd0d18965657c47f",
-   "bundled": false,
-   "prof": "17000"
+   "bytes": 10444800,
+   "gz_bytes": 8715731,
+   "sha256": "21b63d9eac4c2bb7b7380f150409c5274534e2d7113b870d944da3fa77aab402",
+   "bundled": false
   },
   "t080003": {
    "name": "氣壓 丙級",
@@ -1343,12 +1343,12 @@
    "explained": 0,
    "people": 1716,
    "level": "丙級",
+   "prof": "08000",
    "file": "packs/t080003.sqlite.gz",
-   "bytes": 2215936,
-   "gz_bytes": 1801612,
-   "sha256": "8fc0a575b4ace6b4895d5cf2f421f50ef329342416231e375d4ced997158e607",
-   "bundled": false,
-   "prof": "08000"
+   "bytes": 2502656,
+   "gz_bytes": 1886545,
+   "sha256": "4ad8b639e65239a9df6909a2ae6da93b97755c398d39094c7cf3c04ee200d7f2",
+   "bundled": false
   },
   "t080002": {
    "name": "氣壓 乙級",
@@ -1358,12 +1358,12 @@
    "explained": 0,
    "people": 1716,
    "level": "乙級",
+   "prof": "08000",
    "file": "packs/t080002.sqlite.gz",
-   "bytes": 3592192,
-   "gz_bytes": 2940281,
-   "sha256": "516646a3507c4a441f8cfe158ad0d073932364743f7f91118f9e6058d7212fd8",
-   "bundled": false,
-   "prof": "08000"
+   "bytes": 3878912,
+   "gz_bytes": 3025170,
+   "sha256": "e49fe194469fd4971ca6f9fc7c0bc41723f719ae0c58f50532dbbf530f03b0c2",
+   "bundled": false
   },
   "t183003": {
    "name": "車床─車床項 丙級",
@@ -1373,12 +1373,12 @@
    "explained": 0,
    "people": 1702,
    "level": "丙級",
+   "prof": "18300",
    "file": "packs/t183003.sqlite.gz",
-   "bytes": 892928,
-   "gz_bytes": 466619,
-   "sha256": "6e54d418457096475f54dc127f5b9418d5f7c62f2d7a659a48e43b9d69e83758",
-   "bundled": false,
-   "prof": "18300"
+   "bytes": 1179648,
+   "gz_bytes": 552131,
+   "sha256": "d36b2f38899252a074f8f9382564991a7c4643ea838238b289946f5b92166221",
+   "bundled": false
   },
   "t226004": {
    "name": "民俗調理業傳統整復推拿",
@@ -1388,12 +1388,12 @@
    "explained": 0,
    "people": 1698,
    "level": "單一級",
+   "prof": "22600",
    "file": "packs/t226004.sqlite.gz",
-   "bytes": 491520,
-   "gz_bytes": 194455,
-   "sha256": "01b8807ff546628b75f8d809d86dcd384559fc4b0b1faf91bba2804850d4fd7d",
-   "bundled": false,
-   "prof": "22600"
+   "bytes": 778240,
+   "gz_bytes": 279887,
+   "sha256": "e726d6326918d907ece3384388d29d6db57282b0f891ea17f9ceec21b1d9ac70",
+   "bundled": false
   },
   "t091004": {
    "name": "氬氣鎢極電銲",
@@ -1403,12 +1403,12 @@
    "explained": 0,
    "people": 1642,
    "level": "單一級",
+   "prof": "09100",
    "file": "packs/t091004.sqlite.gz",
-   "bytes": 966656,
-   "gz_bytes": 607433,
-   "sha256": "5408d6eb9418c54f92950016a742525fa402aa62adc58d8f6c970d3d828d8a78",
-   "bundled": false,
-   "prof": "09100"
+   "bytes": 1253376,
+   "gz_bytes": 692776,
+   "sha256": "25bf24af58dad16fc3caec5c5e1220e47c8e527c86428437aa3f35287590d423",
+   "bundled": false
   },
   "t040003": {
    "name": "配電線路裝修 丙級",
@@ -1418,12 +1418,12 @@
    "explained": 0,
    "people": 1595,
    "level": "丙級",
+   "prof": "04000",
    "file": "packs/t040003.sqlite.gz",
-   "bytes": 761856,
-   "gz_bytes": 484267,
-   "sha256": "7092f7867b74b4afa837b2364f620d5aea58a65b8c0185c59e239e7c36cd3a8a",
-   "bundled": false,
-   "prof": "04000"
+   "bytes": 1048576,
+   "gz_bytes": 569455,
+   "sha256": "ad4ee65e0477c53a35ecc11079ef5331d1a2ccb4c569bf29479e74ebb750c9d4",
+   "bundled": false
   },
   "t040002": {
    "name": "配電線路裝修 乙級",
@@ -1433,12 +1433,12 @@
    "explained": 0,
    "people": 1595,
    "level": "乙級",
+   "prof": "04000",
    "file": "packs/t040002.sqlite.gz",
-   "bytes": 962560,
-   "gz_bytes": 645091,
-   "sha256": "ae9fa65f1c45d1292d18187203fb2d6aa198da0e6d3ad29f4c96e92012d978b6",
-   "bundled": false,
-   "prof": "04000"
+   "bytes": 1249280,
+   "gz_bytes": 730503,
+   "sha256": "494581161a4c78cba8a9c8d9bacd1ad8c154f27d3e42d0da1e580be67c72228a",
+   "bundled": false
   },
   "t040001": {
    "name": "配電線路裝修 甲級",
@@ -1448,12 +1448,12 @@
    "explained": 0,
    "people": 1595,
    "level": "甲級",
+   "prof": "04000",
    "file": "packs/t040001.sqlite.gz",
-   "bytes": 2568192,
-   "gz_bytes": 2115341,
-   "sha256": "9ceb350c2a05675f650493f362d31e883611a11ee52adaab7e46d1ba0efe7f4f",
-   "bundled": false,
-   "prof": "04000"
+   "bytes": 2854912,
+   "gz_bytes": 2200731,
+   "sha256": "b18f688dd7b9b7ff28501b7efbb2892b507a0e087faf4739898fb97376882199",
+   "bundled": false
   },
   "t060003": {
    "name": "男子理髮 丙級",
@@ -1463,12 +1463,12 @@
    "explained": 0,
    "people": 1592,
    "level": "丙級",
+   "prof": "06000",
    "file": "packs/t060003.sqlite.gz",
-   "bytes": 462848,
-   "gz_bytes": 191648,
-   "sha256": "06f2887f404d18064a135d56efa03a4aa59272ba93ef73db22effa07a4d3efc0",
-   "bundled": false,
-   "prof": "06000"
+   "bytes": 749568,
+   "gz_bytes": 276865,
+   "sha256": "f76d74c082db11c1c117293f449cbf1eb2d5232dd694d1cd5378bd35fa8ab87f",
+   "bundled": false
   },
   "t060002": {
    "name": "男子理髮 乙級",
@@ -1478,12 +1478,12 @@
    "explained": 0,
    "people": 1592,
    "level": "乙級",
+   "prof": "06000",
    "file": "packs/t060002.sqlite.gz",
-   "bytes": 512000,
-   "gz_bytes": 206796,
-   "sha256": "285979185e2c741d89a46dfd62b5ada15906faaa0c1ca152b87e2160f099250c",
-   "bundled": false,
-   "prof": "06000"
+   "bytes": 802816,
+   "gz_bytes": 291630,
+   "sha256": "4bf7a5dc772e95ce8a0090124b13dacb170c218cd9aad0bf70c32d7b34f6ea0d",
+   "bundled": false
   },
   "t004004": {
    "name": "一般手工電銲",
@@ -1493,12 +1493,12 @@
    "explained": 0,
    "people": 1591,
    "level": "單一級",
+   "prof": "00400",
    "file": "packs/t004004.sqlite.gz",
-   "bytes": 1019904,
-   "gz_bytes": 650531,
-   "sha256": "e6464e2c1afe57cf85a56df228c1d684a65147de34fe463a5dfa487405eddf96",
-   "bundled": false,
-   "prof": "00400"
+   "bytes": 1306624,
+   "gz_bytes": 736153,
+   "sha256": "8bb6ae8a4144e5ca531575b4ad00cb8f03289b54a799cfdeed796c3bb8285275",
+   "bundled": false
   },
   "t092003": {
    "name": "食品檢驗分析 丙級",
@@ -1508,12 +1508,12 @@
    "explained": 0,
    "people": 1497,
    "level": "丙級",
+   "prof": "09200",
    "file": "packs/t092003.sqlite.gz",
-   "bytes": 528384,
-   "gz_bytes": 216906,
-   "sha256": "fa1663fa439b010b692f38c67a6f5d09e88f9afae9408e66fda5376678b6e267",
-   "bundled": false,
-   "prof": "09200"
+   "bytes": 1028096,
+   "gz_bytes": 364197,
+   "sha256": "35889d9e12bd86b10c340e3c1d3c908ccb8ffb9211649ba20590980ee3975bb7",
+   "bundled": false
   },
   "t092002": {
    "name": "食品檢驗分析 乙級",
@@ -1523,12 +1523,12 @@
    "explained": 0,
    "people": 1497,
    "level": "乙級",
+   "prof": "09200",
    "file": "packs/t092002.sqlite.gz",
-   "bytes": 614400,
-   "gz_bytes": 242006,
-   "sha256": "93450c1d88730fd69802281f76873258f89f3a2caadb1bf9377d8509fdeab4ff",
-   "bundled": false,
-   "prof": "09200"
+   "bytes": 1114112,
+   "gz_bytes": 389195,
+   "sha256": "895522aefa6a5f050996c5318221b0dbd8fbc210481207d354206fb007c2a48b",
+   "bundled": false
   },
   "t211023": {
    "name": "建築製圖應用─手繪圖 丙級",
@@ -1538,12 +1538,12 @@
    "explained": 0,
    "people": 1482,
    "level": "丙級",
+   "prof": "21102",
    "file": "packs/t211023.sqlite.gz",
-   "bytes": 1208320,
-   "gz_bytes": 887644,
-   "sha256": "e9e4b8b1b9791f18e9833f06cb73163aac5840888187b5b3aa20f8eae931389e",
-   "bundled": false,
-   "prof": "21102"
+   "bytes": 1495040,
+   "gz_bytes": 972685,
+   "sha256": "75b66a2ba872e920007ebfbca9365072252774d1300c706db480ba54db9849ce",
+   "bundled": false
   },
   "t123003": {
    "name": "化工 丙級",
@@ -1553,12 +1553,12 @@
    "explained": 0,
    "people": 1248,
    "level": "丙級",
+   "prof": "12300",
    "file": "packs/t123003.sqlite.gz",
-   "bytes": 696320,
-   "gz_bytes": 367926,
-   "sha256": "9e8f6f8c7afef867692c10de402682f48514564db23bb47ef4730cc710db7708",
-   "bundled": false,
-   "prof": "12300"
+   "bytes": 983040,
+   "gz_bytes": 453440,
+   "sha256": "523dc04573ff5e2692255dfd0fe36dbc4882ef5971ba88cae1911d71f9a863f0",
+   "bundled": false
   },
   "t123002": {
    "name": "化工 乙級",
@@ -1568,12 +1568,12 @@
    "explained": 0,
    "people": 1248,
    "level": "乙級",
+   "prof": "12300",
    "file": "packs/t123002.sqlite.gz",
-   "bytes": 765952,
-   "gz_bytes": 394924,
-   "sha256": "cc1cd907093673d15ff73dbf6626c25759f22516ef84ed7fbc5f6082e690e229",
-   "bundled": false,
-   "prof": "12300"
+   "bytes": 1056768,
+   "gz_bytes": 479923,
+   "sha256": "dcd5b09d6765922ef992a526ab62568af661a7a202d9b10bcaaf2194ab807735",
+   "bundled": false
   },
   "t173003": {
    "name": "網頁設計 丙級",
@@ -1583,12 +1583,12 @@
    "explained": 0,
    "people": 1248,
    "level": "丙級",
+   "prof": "17300",
    "file": "packs/t173003.sqlite.gz",
-   "bytes": 749568,
-   "gz_bytes": 438019,
-   "sha256": "8e328481c17e51ed300915a6a1f150e302922b05d8cd8e7d218afbcc041402f1",
-   "bundled": false,
-   "prof": "17300"
+   "bytes": 1036288,
+   "gz_bytes": 522849,
+   "sha256": "5219f20135479f1406335bb683449a3cb11fddc2a840168fb3e58a36e2b5a529",
+   "bundled": false
   },
   "t173002": {
    "name": "網頁設計 乙級",
@@ -1598,12 +1598,12 @@
    "explained": 0,
    "people": 1248,
    "level": "乙級",
+   "prof": "17300",
    "file": "packs/t173002.sqlite.gz",
-   "bytes": 1515520,
-   "gz_bytes": 1109306,
-   "sha256": "b27a29c668e266f20cf4c1434c1e1303e72fae6411797845c8e7a843da494a64",
-   "bundled": false,
-   "prof": "17300"
+   "bytes": 1802240,
+   "gz_bytes": 1194635,
+   "sha256": "d1826ef9f0664f4dc67161fa0aba371e5154e37088a621c4edf25e0a003759b7",
+   "bundled": false
   },
   "t042022": {
    "name": "測量─工程測量 乙級",
@@ -1613,12 +1613,12 @@
    "explained": 0,
    "people": 1198,
    "level": "乙級",
+   "prof": "04202",
    "file": "packs/t042022.sqlite.gz",
-   "bytes": 1351680,
-   "gz_bytes": 916712,
-   "sha256": "70e922e8856399bcf98da315b98d3a19eb8c03279079a0b5cc2be4d0320a1a46",
-   "bundled": false,
-   "prof": "04202"
+   "bytes": 1638400,
+   "gz_bytes": 1001729,
+   "sha256": "cb386e78da4b9799f65c2331160446ec4a77cc63eb40abd5cce9b755b4f96ddd",
+   "bundled": false
   },
   "t042021": {
    "name": "測量─工程測量 甲級",
@@ -1628,12 +1628,12 @@
    "explained": 0,
    "people": 1198,
    "level": "甲級",
+   "prof": "04202",
    "file": "packs/t042021.sqlite.gz",
-   "bytes": 1769472,
-   "gz_bytes": 1316207,
-   "sha256": "c34b9c6751b0be9550ccb42e6f9f731f38bdab4821bf47e8b35afd95f804551c",
-   "bundled": false,
-   "prof": "04202"
+   "bytes": 2056192,
+   "gz_bytes": 1400708,
+   "sha256": "aee80f4c09e58e5e6e52349d075d886cb072cadf689f3afe0651beb3c0e371ea",
+   "bundled": false
   },
   "chinese_cook_veg": {
    "name": "中餐烹調─素食 丙級",
@@ -1645,9 +1645,9 @@
    "level": "丙級",
    "prof": "07601",
    "file": "packs/chinese_cook_veg.sqlite.gz",
-   "bytes": 516096,
-   "gz_bytes": 216075,
-   "sha256": "16e15c15e1936a2c3be8e19fc19173f47628bbda9fb3a01a4e414ef8d5dbb4af",
+   "bytes": 1015808,
+   "gz_bytes": 363515,
+   "sha256": "3977267029a29ebb26afad4f54977690fb7f8c2a41499c16b6fe236aad846e20",
    "bundled": false
   },
   "t076012": {
@@ -1658,12 +1658,12 @@
    "explained": 0,
    "people": 1146,
    "level": "乙級",
+   "prof": "07601",
    "file": "packs/t076012.sqlite.gz",
-   "bytes": 548864,
-   "gz_bytes": 224833,
-   "sha256": "3505c202acae9a4d1204410f4fe7b4da45aab01fb2da7ca18e645437647c9a35",
-   "bundled": false,
-   "prof": "07601"
+   "bytes": 1044480,
+   "gz_bytes": 372229,
+   "sha256": "6bcb2da99d164b1692276373e6ad7f5cbcb64c91a68df366333446cb1b79effe",
+   "bundled": false
   },
   "t152003": {
    "name": "電腦輔助立體製圖 丙級",
@@ -1673,12 +1673,12 @@
    "explained": 0,
    "people": 1030,
    "level": "丙級",
+   "prof": "15200",
    "file": "packs/t152003.sqlite.gz",
-   "bytes": 6746112,
-   "gz_bytes": 6148485,
-   "sha256": "c3fe66bee305eee78b2401e14ea0fb22a516a900c6823cbc53f66cce4566ac43",
-   "bundled": false,
-   "prof": "15200"
+   "bytes": 7032832,
+   "gz_bytes": 6234378,
+   "sha256": "926fed05b60f4588c5cfb59cf6e2b0c42b7a86a0114de3d2ad3a9fe92a54470e",
+   "bundled": false
   },
   "t166003": {
    "name": "用電設備檢驗 丙級",
@@ -1688,12 +1688,12 @@
    "explained": 0,
    "people": 977,
    "level": "丙級",
+   "prof": "16600",
    "file": "packs/t166003.sqlite.gz",
-   "bytes": 536576,
-   "gz_bytes": 232257,
-   "sha256": "2e6b6557335f673bf8caa4eec8ecf8448e1661bfb97ed320a95730857d204c99",
-   "bundled": false,
-   "prof": "16600"
+   "bytes": 823296,
+   "gz_bytes": 317643,
+   "sha256": "6aaf49b452bbfc663ce468d42bcfee3e3bcd874604978569473927616f8a395a",
+   "bundled": false
   },
   "t166002": {
    "name": "用電設備檢驗 乙級",
@@ -1703,12 +1703,12 @@
    "explained": 0,
    "people": 977,
    "level": "乙級",
+   "prof": "16600",
    "file": "packs/t166002.sqlite.gz",
-   "bytes": 720896,
-   "gz_bytes": 414626,
-   "sha256": "5cb182918674d99fc35571b20212a55c000f03c1103b6cc4cfe9f629983f263b",
-   "bundled": false,
-   "prof": "16600"
+   "bytes": 1007616,
+   "gz_bytes": 500074,
+   "sha256": "f43a9fc2848753924c4f7731c77cbecd4656314e5c30d9e331a8226012e2d42d",
+   "bundled": false
   },
   "t048003": {
    "name": "女裝 丙級",
@@ -1718,12 +1718,12 @@
    "explained": 0,
    "people": 959,
    "level": "丙級",
+   "prof": "04800",
    "file": "packs/t048003.sqlite.gz",
-   "bytes": 950272,
-   "gz_bytes": 692869,
-   "sha256": "78930e59958804d6dd41891d18602882034211756db4529d1e2a8b4374abff2c",
-   "bundled": false,
-   "prof": "04800"
+   "bytes": 1236992,
+   "gz_bytes": 778290,
+   "sha256": "e8e15fa00985371cc7cd37293d7dba20aeb3d54039ee0ca70b14c53eaaabe136",
+   "bundled": false
   },
   "t048002": {
    "name": "女裝 乙級",
@@ -1733,12 +1733,12 @@
    "explained": 0,
    "people": 959,
    "level": "乙級",
+   "prof": "04800",
    "file": "packs/t048002.sqlite.gz",
-   "bytes": 675840,
-   "gz_bytes": 424002,
-   "sha256": "30b9162b32096aaf9763770214a322e7ca73c93b78337c20dd115822ccfcbcfd",
-   "bundled": false,
-   "prof": "04800"
+   "bytes": 962560,
+   "gz_bytes": 509100,
+   "sha256": "e4ec54829d868e78ed07c90566dae61148b1d35b31e459c08edd535d522aaee9",
+   "bundled": false
   },
   "t048001": {
    "name": "女裝 甲級",
@@ -1748,12 +1748,12 @@
    "explained": 0,
    "people": 959,
    "level": "甲級",
+   "prof": "04800",
    "file": "packs/t048001.sqlite.gz",
-   "bytes": 663552,
-   "gz_bytes": 390552,
-   "sha256": "cc157bf4315e3c044bc37f1c4627770cf681ece2a79c7aaa566486c9797e1687",
-   "bundled": false,
-   "prof": "04800"
+   "bytes": 950272,
+   "gz_bytes": 476060,
+   "sha256": "396e952241f11ce0be0b8733782c4d6fdc3a7e0b2e7725c3b12c606829ae5c1b",
+   "bundled": false
   },
   "t074003": {
    "name": "配電電纜裝修 丙級",
@@ -1763,12 +1763,12 @@
    "explained": 0,
    "people": 893,
    "level": "丙級",
+   "prof": "07400",
    "file": "packs/t074003.sqlite.gz",
-   "bytes": 626688,
-   "gz_bytes": 329405,
-   "sha256": "f308cc9b7438dd67aefca28d7508a4dafc32a304607f9211d512b6f4dac92b51",
-   "bundled": false,
-   "prof": "07400"
+   "bytes": 913408,
+   "gz_bytes": 414595,
+   "sha256": "0f420022946e20d4e7264ca1b9d066d2934875d8461213ffbbda0a91f74e81a5",
+   "bundled": false
   },
   "t074002": {
    "name": "配電電纜裝修 乙級",
@@ -1778,12 +1778,12 @@
    "explained": 0,
    "people": 893,
    "level": "乙級",
+   "prof": "07400",
    "file": "packs/t074002.sqlite.gz",
-   "bytes": 987136,
-   "gz_bytes": 627372,
-   "sha256": "a6ff0f430ca04450c2c5528a714b96bcfe4f4d7c78b9d38160fb6b95f7072680",
-   "bundled": false,
-   "prof": "07400"
+   "bytes": 1277952,
+   "gz_bytes": 713114,
+   "sha256": "821cf95e91d555d92b699735b9eb157e8027b3022e8b426a637826aa060a2be5",
+   "bundled": false
   },
   "t136003": {
    "name": "造園景觀 丙級",
@@ -1793,12 +1793,12 @@
    "explained": 0,
    "people": 883,
    "level": "丙級",
+   "prof": "13600",
    "file": "packs/t136003.sqlite.gz",
-   "bytes": 606208,
-   "gz_bytes": 346857,
-   "sha256": "d9bdde8c65bb33e417683eefe4474638dd448a8a8e855a3be5d22affb9c7b507",
-   "bundled": false,
-   "prof": "13600"
+   "bytes": 892928,
+   "gz_bytes": 432221,
+   "sha256": "fba5e6048e9eda0c6946dad454a41e5296ad0540c2484ecbe72d2373b4eff774",
+   "bundled": false
   },
   "t136002": {
    "name": "造園景觀 乙級",
@@ -1808,12 +1808,12 @@
    "explained": 0,
    "people": 883,
    "level": "乙級",
+   "prof": "13600",
    "file": "packs/t136002.sqlite.gz",
-   "bytes": 4825088,
-   "gz_bytes": 4448776,
-   "sha256": "6c7617aeb8a4b16da0d83efd7533dbd6bedc4bb637fefead588bcbb46b352660",
-   "bundled": false,
-   "prof": "13600"
+   "bytes": 5111808,
+   "gz_bytes": 4533480,
+   "sha256": "b5a569701f71a209b1b64fe98d7016709819a5362ef50190d88e50afe3ddfa9a",
+   "bundled": false
   },
   "t010003": {
    "name": "電器修護 丙級",
@@ -1823,12 +1823,12 @@
    "explained": 0,
    "people": 850,
    "level": "丙級",
+   "prof": "01000",
    "file": "packs/t010003.sqlite.gz",
-   "bytes": 548864,
-   "gz_bytes": 278918,
-   "sha256": "efb335f8ce74fcb92838bf9e0ef7f87e384c7a7e0ae552f4b6e8dcba044a47e6",
-   "bundled": false,
-   "prof": "01000"
+   "bytes": 839680,
+   "gz_bytes": 364199,
+   "sha256": "e47a43a510dcdeb3f9be1bfde2f65637e21327341756a53f3bf802a495694132",
+   "bundled": false
   },
   "t010002": {
    "name": "電器修護 乙級",
@@ -1838,12 +1838,12 @@
    "explained": 0,
    "people": 850,
    "level": "乙級",
+   "prof": "01000",
    "file": "packs/t010002.sqlite.gz",
-   "bytes": 847872,
-   "gz_bytes": 521848,
-   "sha256": "a12b3af99a19e26771f9d8519a6d315c1ad7cd86f47f92a3734b18a0af1aea29",
-   "bundled": false,
-   "prof": "01000"
+   "bytes": 1134592,
+   "gz_bytes": 607331,
+   "sha256": "f561477dc8794a339e772441f4c97312bae4bcafe8cf617c921ab6d86bbe7d8b",
+   "bundled": false
   },
   "t210002": {
    "name": "太陽光電設置 乙級",
@@ -1853,12 +1853,12 @@
    "explained": 0,
    "people": 824,
    "level": "乙級",
+   "prof": "21000",
    "file": "packs/t210002.sqlite.gz",
-   "bytes": 978944,
-   "gz_bytes": 556021,
-   "sha256": "cc4a3f254334cfda99551fd664f86385d650822de9a8ff531d42beb648ddfcbd",
-   "bundled": false,
-   "prof": "21000"
+   "bytes": 1265664,
+   "gz_bytes": 641359,
+   "sha256": "5f028306e7df7bdda70ed12708351c3305a3076b0347c2e8b6293de92415ed10",
+   "bundled": false
   },
   "t155003": {
    "name": "特定瓦斯器具裝修 丙級",
@@ -1868,12 +1868,12 @@
    "explained": 0,
    "people": 820,
    "level": "丙級",
+   "prof": "15500",
    "file": "packs/t155003.sqlite.gz",
-   "bytes": 471040,
-   "gz_bytes": 193251,
-   "sha256": "1bd1c84eb943627cd8e148c80ae9d2df055f56f5c9ae77b9fbd35b3381f282c9",
-   "bundled": false,
-   "prof": "15500"
+   "bytes": 757760,
+   "gz_bytes": 278567,
+   "sha256": "13a8c773b8551d52656be6a94dd296c29d1ef84dc6eae8b78035c112a8a4d0b9",
+   "bundled": false
   },
   "t156003": {
    "name": "通信技術(電信線路) 丙級",
@@ -1883,12 +1883,12 @@
    "explained": 0,
    "people": 814,
    "level": "丙級",
+   "prof": "15600",
    "file": "packs/t156003.sqlite.gz",
-   "bytes": 1380352,
-   "gz_bytes": 1088381,
-   "sha256": "71f936a53ee813adf92ce45f52b602808742806fb6099eb0ea517a6bab3e5f42",
-   "bundled": false,
-   "prof": "15600"
+   "bytes": 1671168,
+   "gz_bytes": 1173773,
+   "sha256": "102b6e044d87279e76e19236f628690aa896f03ab1ccc7c1a2b894efd33fff79",
+   "bundled": false
   },
   "t156002": {
    "name": "通信技術(電信線路) 乙級",
@@ -1898,12 +1898,12 @@
    "explained": 0,
    "people": 814,
    "level": "乙級",
+   "prof": "15600",
    "file": "packs/t156002.sqlite.gz",
-   "bytes": 1171456,
-   "gz_bytes": 852983,
-   "sha256": "8ebaac0deb878a1b398b8d1ae99c41255d3b6271bd77c176460fd41de31147a6",
-   "bundled": false,
-   "prof": "15600"
+   "bytes": 1458176,
+   "gz_bytes": 938507,
+   "sha256": "f096a0aa905e151284538893f6ddaec4c62773d94228cb8e3877eac91527daca",
+   "bundled": false
   },
   "t156001": {
    "name": "通信技術(電信線路) 甲級",
@@ -1913,12 +1913,12 @@
    "explained": 0,
    "people": 814,
    "level": "甲級",
+   "prof": "15600",
    "file": "packs/t156001.sqlite.gz",
-   "bytes": 1691648,
-   "gz_bytes": 1255016,
-   "sha256": "cf5645c947400063a502a904e2f0f60ed9a82db2a8f7039ed90c939737f3cb42",
-   "bundled": false,
-   "prof": "15600"
+   "bytes": 1978368,
+   "gz_bytes": 1340492,
+   "sha256": "260ba290a4fec0763639db0774b7ccae50679e6f5bab4ada6a2e3c3f49dea432",
+   "bundled": false
   },
   "t122003": {
    "name": "氣體燃料導管配管 丙級",
@@ -1928,12 +1928,12 @@
    "explained": 0,
    "people": 799,
    "level": "丙級",
+   "prof": "12200",
    "file": "packs/t122003.sqlite.gz",
-   "bytes": 638976,
-   "gz_bytes": 359717,
-   "sha256": "ffe2903bb4fd26c388f45906b546e66f2f9678f31e1a899c885de7112f31391b",
-   "bundled": false,
-   "prof": "12200"
+   "bytes": 925696,
+   "gz_bytes": 445139,
+   "sha256": "982e24f76c513ecfce572fe4ca55b3cf5d0a2dd796ff32ad0d2f440006edf892",
+   "bundled": false
   },
   "t122002": {
    "name": "氣體燃料導管配管 乙級",
@@ -1943,12 +1943,12 @@
    "explained": 0,
    "people": 799,
    "level": "乙級",
+   "prof": "12200",
    "file": "packs/t122002.sqlite.gz",
-   "bytes": 565248,
-   "gz_bytes": 264428,
-   "sha256": "aa8c1435113536a14645a01a7e2cc20d62cbfda6be4d2150fc6ac80aa4a0fea1",
-   "bundled": false,
-   "prof": "12200"
+   "bytes": 851968,
+   "gz_bytes": 349163,
+   "sha256": "a8aacd8606c7333aaa4eedf80c68dea8e76cee6c1fd8521e5b52cb3c5ddaa010",
+   "bundled": false
   },
   "t216003": {
    "name": "旅館客房服務 丙級",
@@ -1958,12 +1958,12 @@
    "explained": 0,
    "people": 739,
    "level": "丙級",
+   "prof": "21600",
    "file": "packs/t216003.sqlite.gz",
-   "bytes": 454656,
-   "gz_bytes": 206739,
-   "sha256": "bbfb10fc0b0ab2d539759785132818348380e02dd01f5242fbc2e3f62e0b03c9",
-   "bundled": false,
-   "prof": "21600"
+   "bytes": 741376,
+   "gz_bytes": 292306,
+   "sha256": "bb42de0bb5604b2a78aa1ef229af3d1d38c1f13898f2edb62627c0b675e2b9be",
+   "bundled": false
   },
   "t139003": {
    "name": "寵物美容 丙級",
@@ -1973,12 +1973,12 @@
    "explained": 0,
    "people": 734,
    "level": "丙級",
+   "prof": "13900",
    "file": "packs/t139003.sqlite.gz",
-   "bytes": 499712,
-   "gz_bytes": 224267,
-   "sha256": "87709c03b7c964c9b0314385a0401f18bf2fe5d9a2d05435b49293341fe44282",
-   "bundled": false,
-   "prof": "13900"
+   "bytes": 786432,
+   "gz_bytes": 309582,
+   "sha256": "87b63f5423eea86593db681aec4226eeda6676c72e4e7d21a7b1dbd279929869",
+   "bundled": false
   },
   "t115002": {
    "name": "儀表電子 乙級",
@@ -1988,12 +1988,12 @@
    "explained": 0,
    "people": 725,
    "level": "乙級",
+   "prof": "11500",
    "file": "packs/t115002.sqlite.gz",
-   "bytes": 3293184,
-   "gz_bytes": 2783123,
-   "sha256": "66a5c53d7432966ede9caa1f817404a4648710cdcff03020c9b808fe5b630b4a",
-   "bundled": false,
-   "prof": "11500"
+   "bytes": 3579904,
+   "gz_bytes": 2868483,
+   "sha256": "a5b91b6f5b0982fd3dac433d1f21bb3469d37741e7498c74eedeae2dc0192178",
+   "bundled": false
   },
   "t115001": {
    "name": "儀表電子 甲級",
@@ -2003,12 +2003,12 @@
    "explained": 0,
    "people": 725,
    "level": "甲級",
+   "prof": "11500",
    "file": "packs/t115001.sqlite.gz",
-   "bytes": 3092480,
-   "gz_bytes": 2667255,
-   "sha256": "358561566e0e3757075076dadae4924ec2d27921d0137ae220f5e86aaa63f453",
-   "bundled": false,
-   "prof": "11500"
+   "bytes": 3383296,
+   "gz_bytes": 2752106,
+   "sha256": "c1b5dca4401adfc6020611edc473824829c81832142990aba94ee5538511ff1e",
+   "bundled": false
   },
   "t012003": {
    "name": "家具木工 丙級",
@@ -2018,12 +2018,12 @@
    "explained": 0,
    "people": 718,
    "level": "丙級",
+   "prof": "01200",
    "file": "packs/t012003.sqlite.gz",
-   "bytes": 761856,
-   "gz_bytes": 479824,
-   "sha256": "83b6f5a34f094bd7398e6c57fce90dbe505c1aa78949be7ce8568c378613e6ec",
-   "bundled": false,
-   "prof": "01200"
+   "bytes": 1048576,
+   "gz_bytes": 564653,
+   "sha256": "2926443d0dee3766c13cf2ec90ebc3e9bb2c1819db333bb94b6738b9cd4ed2c3",
+   "bundled": false
   },
   "t012002": {
    "name": "家具木工 乙級",
@@ -2033,12 +2033,12 @@
    "explained": 0,
    "people": 718,
    "level": "乙級",
+   "prof": "01200",
    "file": "packs/t012002.sqlite.gz",
-   "bytes": 716800,
-   "gz_bytes": 409251,
-   "sha256": "ffc65fa07e295e106c668f0dc7e930759def8503ff1bef8cbed30e7ffe57a56e",
-   "bundled": false,
-   "prof": "01200"
+   "bytes": 1003520,
+   "gz_bytes": 494721,
+   "sha256": "732416d0c5ca905cbaf22bba794e17a2be2e9199074fdd740b01e9724bc4854e",
+   "bundled": false
   },
   "t012001": {
    "name": "家具木工 甲級",
@@ -2048,12 +2048,12 @@
    "explained": 0,
    "people": 718,
    "level": "甲級",
+   "prof": "01200",
    "file": "packs/t012001.sqlite.gz",
-   "bytes": 606208,
-   "gz_bytes": 342392,
-   "sha256": "062d80fbfd5f4f221c52e181aa63120c3adafca39f41f1ab54a76abd381f02c6",
-   "bundled": false,
-   "prof": "01200"
+   "bytes": 892928,
+   "gz_bytes": 427487,
+   "sha256": "2c5244a6d1dbadaadda2aae25aedb4582fa978cd783d3c1232feb8619dc80434",
+   "bundled": false
   },
   "t032003": {
    "name": "變壓器裝修 丙級",
@@ -2063,12 +2063,12 @@
    "explained": 0,
    "people": 655,
    "level": "丙級",
+   "prof": "03200",
    "file": "packs/t032003.sqlite.gz",
-   "bytes": 1449984,
-   "gz_bytes": 1154534,
-   "sha256": "4080bc3f69f354598452aef5e14318609994a8c93dde8e93111999ac7d6a1d2d",
-   "bundled": false,
-   "prof": "03200"
+   "bytes": 1736704,
+   "gz_bytes": 1239163,
+   "sha256": "fd19242041b4ac293c1c1201b5c67fe4d9a41f3ccae45e2bf40dad86cc7b975a",
+   "bundled": false
   },
   "t032002": {
    "name": "變壓器裝修 乙級",
@@ -2078,12 +2078,12 @@
    "explained": 0,
    "people": 655,
    "level": "乙級",
+   "prof": "03200",
    "file": "packs/t032002.sqlite.gz",
-   "bytes": 712704,
-   "gz_bytes": 419560,
-   "sha256": "13e824078e0db57d9385bd26895cfbdc03083d273d7fc933b70aad8a3e4394c4",
-   "bundled": false,
-   "prof": "03200"
+   "bytes": 999424,
+   "gz_bytes": 504704,
+   "sha256": "70b0a528c192923e9c6546da84d262d55c475c6b034fdd4d13a7be2a8554bfb3",
+   "bundled": false
   },
   "t175003": {
    "name": "混凝土 丙級",
@@ -2093,12 +2093,12 @@
    "explained": 0,
    "people": 644,
    "level": "丙級",
+   "prof": "17500",
    "file": "packs/t175003.sqlite.gz",
-   "bytes": 462848,
-   "gz_bytes": 196405,
-   "sha256": "3b7c29f84958f3ab9cba8aeffad119088afc9d1e38f4c2c39c299a9501b5f97c",
-   "bundled": false,
-   "prof": "17500"
+   "bytes": 749568,
+   "gz_bytes": 281648,
+   "sha256": "0efacc6e05b8365aacb28646114e9fa16bc8511bb5f8a672944f75a070370a75",
+   "bundled": false
   },
   "t095003": {
    "name": "中式米食加工 丙級",
@@ -2108,12 +2108,12 @@
    "explained": 0,
    "people": 622,
    "level": "丙級",
+   "prof": "09500",
    "file": "packs/t095003.sqlite.gz",
-   "bytes": 540672,
-   "gz_bytes": 212788,
-   "sha256": "8a0214f83db7e61ca3ece2d98429cb58482ad929bfc6b71378f1a3fd17e5bb2c",
-   "bundled": false,
-   "prof": "09500"
+   "bytes": 1040384,
+   "gz_bytes": 360195,
+   "sha256": "507c2ccbe10623b4d547686bdf63e8cdf380a247f59c6d40fe77317f26fe5c27",
+   "bundled": false
   },
   "t171003": {
    "name": "裝潢木工 丙級",
@@ -2123,12 +2123,12 @@
    "explained": 0,
    "people": 589,
    "level": "丙級",
+   "prof": "17100",
    "file": "packs/t171003.sqlite.gz",
-   "bytes": 942080,
-   "gz_bytes": 662928,
-   "sha256": "4dc0b7955ff7cb5de08cdbf4a9111c7bb1b008eaf81b490e7f756a180bfb9287",
-   "bundled": false,
-   "prof": "17100"
+   "bytes": 1228800,
+   "gz_bytes": 748122,
+   "sha256": "2c95a7216e26ce9c375d4c86f8bb1c9d39e3b2af43e7a8fc9ae7e8be4871dd29",
+   "bundled": false
   },
   "t171002": {
    "name": "裝潢木工 乙級",
@@ -2138,12 +2138,12 @@
    "explained": 0,
    "people": 589,
    "level": "乙級",
+   "prof": "17100",
    "file": "packs/t171002.sqlite.gz",
-   "bytes": 573440,
-   "gz_bytes": 301361,
-   "sha256": "6ac01d9d4d79a1fb80bbd30816c10e373abeeca93021dc17a9d9ec3419e4062a",
-   "bundled": false,
-   "prof": "17100"
+   "bytes": 860160,
+   "gz_bytes": 386418,
+   "sha256": "9decbf36dc2ed2fbc1f63aaf97cd125bfb549d18075b569fa8b34af7ab1740d4",
+   "bundled": false
   },
   "t184003": {
    "name": "模具─模具項 丙級",
@@ -2153,12 +2153,12 @@
    "explained": 0,
    "people": 550,
    "level": "丙級",
+   "prof": "18400",
    "file": "packs/t184003.sqlite.gz",
-   "bytes": 864256,
-   "gz_bytes": 456202,
-   "sha256": "4690bb9a12b79b208eee6cea74e3e9cacd5b8eb3cc7d54844c8f4167790fd3c8",
-   "bundled": false,
-   "prof": "18400"
+   "bytes": 1155072,
+   "gz_bytes": 541859,
+   "sha256": "0d13c8f575a5b57f4071187ce6910a433f709ed29a32e4afce6bb2219cc4e0b8",
+   "bundled": false
   },
   "t116002": {
    "name": "電力電子 乙級",
@@ -2168,12 +2168,12 @@
    "explained": 0,
    "people": 540,
    "level": "乙級",
+   "prof": "11600",
    "file": "packs/t116002.sqlite.gz",
-   "bytes": 4800512,
-   "gz_bytes": 4278626,
-   "sha256": "dd7066b22a9ad1be9a2ca86a1e18818c88ed56dfd429b9e6c847bcc81beeee4d",
-   "bundled": false,
-   "prof": "11600"
+   "bytes": 5091328,
+   "gz_bytes": 4364270,
+   "sha256": "162118a46d0cf5b3c50589b012a360b4c22e25a379803f5048d3ba87f4592472",
+   "bundled": false
   },
   "t116001": {
    "name": "電力電子 甲級",
@@ -2183,12 +2183,12 @@
    "explained": 0,
    "people": 540,
    "level": "甲級",
+   "prof": "11600",
    "file": "packs/t116001.sqlite.gz",
-   "bytes": 5566464,
-   "gz_bytes": 4804100,
-   "sha256": "7f12f282c6fa5109a547241852c529793338a79e110948f86e4e16bc6cad44e1",
-   "bundled": false,
-   "prof": "11600"
+   "bytes": 5853184,
+   "gz_bytes": 4888546,
+   "sha256": "81b8ffae3e19530a5c79ebe3eeace994739bc4e94ac44d9153676ddc9d990263",
+   "bundled": false
   },
   "t183012": {
    "name": "車床─CNC車床 乙級",
@@ -2198,12 +2198,12 @@
    "explained": 0,
    "people": 529,
    "level": "乙級",
+   "prof": "18301",
    "file": "packs/t183012.sqlite.gz",
-   "bytes": 1671168,
-   "gz_bytes": 1154382,
-   "sha256": "c0bbdfb4b67e9f1f982e89e5ea226a22d5c60f73e5872c46af77107751a8de71",
-   "bundled": false,
-   "prof": "18301"
+   "bytes": 1957888,
+   "gz_bytes": 1238934,
+   "sha256": "f010a02d83b236a41213e75134ecfc978bff308b17a69fd3586ba4e56357a862",
+   "bundled": false
   },
   "t070054": {
    "name": "重機械操作─一般裝載機",
@@ -2213,12 +2213,12 @@
    "explained": 0,
    "people": 445,
    "level": "單一級",
+   "prof": "07005",
    "file": "packs/t070054.sqlite.gz",
-   "bytes": 565248,
-   "gz_bytes": 276354,
-   "sha256": "4757f9a69d538d5ca82f2178c9d0f41eafe8d1b289954c473f4b95555b4bb65e",
-   "bundled": false,
-   "prof": "07005"
+   "bytes": 851968,
+   "gz_bytes": 361887,
+   "sha256": "5f0cb1215b2567f17fc9f725ab914d59a252d5f0401b984e5fc64d6f866b4c18",
+   "bundled": false
   },
   "t097004": {
    "name": "半自動電銲",
@@ -2228,12 +2228,12 @@
    "explained": 0,
    "people": 444,
    "level": "單一級",
+   "prof": "09700",
    "file": "packs/t097004.sqlite.gz",
-   "bytes": 864256,
-   "gz_bytes": 525048,
-   "sha256": "c5bef03deadb68de647c95f0fb79bbfc43c8f5293debe3fb7696a750a75b76c9",
-   "bundled": false,
-   "prof": "09700"
+   "bytes": 1150976,
+   "gz_bytes": 610670,
+   "sha256": "f2f3c158b40382eb7913fbd4eacb5b53fd9a1f2f2f4f0544f9abb6f6469b3cd5",
+   "bundled": false
   },
   "t119003": {
    "name": "電腦軟體設計 丙級",
@@ -2243,12 +2243,12 @@
    "explained": 0,
    "people": 444,
    "level": "丙級",
+   "prof": "11900",
    "file": "packs/t119003.sqlite.gz",
-   "bytes": 1462272,
-   "gz_bytes": 1116489,
-   "sha256": "330cbac1099e00fa06a3d54b957018b303649cdf72c7517a9ceb41c96e3fce33",
-   "bundled": false,
-   "prof": "11900"
+   "bytes": 1748992,
+   "gz_bytes": 1201064,
+   "sha256": "2a871b2b02bb9ff3561ab064dc85990f108c5a58253d416d878862647e82806a",
+   "bundled": false
   },
   "t146003": {
    "name": "金銀珠寶飾品加工 丙級",
@@ -2258,12 +2258,12 @@
    "explained": 0,
    "people": 444,
    "level": "丙級",
+   "prof": "14600",
    "file": "packs/t146003.sqlite.gz",
-   "bytes": 454656,
-   "gz_bytes": 201091,
-   "sha256": "3a85ee1d4493ed9ea1199cddf34be04fbd12f8d5ed099689fe47dd1caf5c6b0c",
-   "bundled": false,
-   "prof": "14600"
+   "bytes": 741376,
+   "gz_bytes": 286267,
+   "sha256": "fc99a4e3a6983c7189888512139603bd3e62407b15797b27407d795a8f87f11d",
+   "bundled": false
   },
   "t146002": {
    "name": "金銀珠寶飾品加工 乙級",
@@ -2273,12 +2273,12 @@
    "explained": 0,
    "people": 444,
    "level": "乙級",
+   "prof": "14600",
    "file": "packs/t146002.sqlite.gz",
-   "bytes": 450560,
-   "gz_bytes": 196269,
-   "sha256": "d179061ad863b57dbe6f960bd8ca13ad8e8bb7289db127457ca53ac67848afea",
-   "bundled": false,
-   "prof": "14600"
+   "bytes": 737280,
+   "gz_bytes": 281652,
+   "sha256": "2bf75e241ac3e4bb0c7c4f6f0421cf4d2d35d4d646c9e8ff6045e2850f36c1ad",
+   "bundled": false
   },
   "t167003": {
    "name": "變電設備裝修 丙級",
@@ -2288,12 +2288,12 @@
    "explained": 0,
    "people": 416,
    "level": "丙級",
+   "prof": "16700",
    "file": "packs/t167003.sqlite.gz",
-   "bytes": 487424,
-   "gz_bytes": 215336,
-   "sha256": "d43cae2f2e4d59515465771dfc8cd7abe812d7f0698e117250ae8f779581914d",
-   "bundled": false,
-   "prof": "16700"
+   "bytes": 774144,
+   "gz_bytes": 300628,
+   "sha256": "0d908d186f3a1f07a5f347fa95ad815329d9454b13b96e476dafd769d7afaaa8",
+   "bundled": false
   },
   "t167002": {
    "name": "變電設備裝修 乙級",
@@ -2303,12 +2303,12 @@
    "explained": 0,
    "people": 416,
    "level": "乙級",
+   "prof": "16700",
    "file": "packs/t167002.sqlite.gz",
-   "bytes": 520192,
-   "gz_bytes": 232462,
-   "sha256": "083b0d33a184c3492989e9ddd42d720594d0f2c9f4288116677868a2612cfa81",
-   "bundled": false,
-   "prof": "16700"
+   "bytes": 806912,
+   "gz_bytes": 318049,
+   "sha256": "229b55de7fa3fba45ea1ed9bc09a281d9917432ec245af5a11998a6ec2a4a4b3",
+   "bundled": false
   },
   "t011003": {
    "name": "鑄造 丙級",
@@ -2318,12 +2318,12 @@
    "explained": 0,
    "people": 413,
    "level": "丙級",
+   "prof": "01100",
    "file": "packs/t011003.sqlite.gz",
-   "bytes": 425984,
-   "gz_bytes": 185774,
-   "sha256": "e35994b6b6c4f12cd3a4d114877920d0a591c7f7e61bdc7469c1fefa3d2102cc",
-   "bundled": false,
-   "prof": "01100"
+   "bytes": 712704,
+   "gz_bytes": 270916,
+   "sha256": "b825fca4e3082ba9d13fcb23d3b16ea6741e173e9f5c08dca93dd3f221fb0cef",
+   "bundled": false
   },
   "t011002": {
    "name": "鑄造 乙級",
@@ -2333,12 +2333,12 @@
    "explained": 0,
    "people": 413,
    "level": "乙級",
+   "prof": "01100",
    "file": "packs/t011002.sqlite.gz",
-   "bytes": 446464,
-   "gz_bytes": 194683,
-   "sha256": "03268587689714fe1dba06f366c7af50a8a80f4410a068279a79c6f302cc8098",
-   "bundled": false,
-   "prof": "01100"
+   "bytes": 733184,
+   "gz_bytes": 279778,
+   "sha256": "618e768483d8b987a3f490e531835c87567fc79819f435cbb448f37b9b9dac88",
+   "bundled": false
   },
   "t011001": {
    "name": "鑄造 甲級",
@@ -2348,12 +2348,12 @@
    "explained": 0,
    "people": 413,
    "level": "甲級",
+   "prof": "01100",
    "file": "packs/t011001.sqlite.gz",
-   "bytes": 442368,
-   "gz_bytes": 204225,
-   "sha256": "d39ab0bb5b5d7eb94a61e7065ba53ebdc10e913d117fe89bc0e82b614562dec7",
-   "bundled": false,
-   "prof": "01100"
+   "bytes": 729088,
+   "gz_bytes": 289207,
+   "sha256": "ab433b4bb0b1bfb1ea1ddd906f820c835604da03526162a44acb8fde97bb9d7a",
+   "bundled": false
   },
   "t052003": {
    "name": "農業機械修護 丙級",
@@ -2363,12 +2363,12 @@
    "explained": 0,
    "people": 378,
    "level": "丙級",
+   "prof": "05200",
    "file": "packs/t052003.sqlite.gz",
-   "bytes": 1155072,
-   "gz_bytes": 813533,
-   "sha256": "b5ebe47d3933525d9238c6ff27e140d5d53ee5360d12643438a30e2e184a7f8c",
-   "bundled": false,
-   "prof": "05200"
+   "bytes": 1441792,
+   "gz_bytes": 899225,
+   "sha256": "faf9327100b970979abfcc051d89febb7d79b983fc0ece6d590d513893edcc06",
+   "bundled": false
   },
   "t052002": {
    "name": "農業機械修護 乙級",
@@ -2378,12 +2378,12 @@
    "explained": 0,
    "people": 378,
    "level": "乙級",
+   "prof": "05200",
    "file": "packs/t052002.sqlite.gz",
-   "bytes": 1486848,
-   "gz_bytes": 1079574,
-   "sha256": "89769ef77c848141754fec238f65d9c714f0218511e99fc81f08d16c4dbe883e",
-   "bundled": false,
-   "prof": "05200"
+   "bytes": 1773568,
+   "gz_bytes": 1164781,
+   "sha256": "6b28e4c0d89548bed48edc426a7a889a3c4dfe2590861815457a212a88fe40bc",
+   "bundled": false
   },
   "t211002": {
    "name": "建築製圖應用 乙級",
@@ -2393,12 +2393,12 @@
    "explained": 0,
    "people": 362,
    "level": "乙級",
+   "prof": "21100",
    "file": "packs/t211002.sqlite.gz",
-   "bytes": 704512,
-   "gz_bytes": 392946,
-   "sha256": "62deacb1e490d63e7a1c48d7b2b3f5416609831c6b7f5b69d44e5d70cc729fc6",
-   "bundled": false,
-   "prof": "21100"
+   "bytes": 991232,
+   "gz_bytes": 478362,
+   "sha256": "bec67e69749ae1a0e9172fd8308f0955cde08db6d969ce0533b6bf1dcfafee28",
+   "bundled": false
   },
   "t211001": {
    "name": "建築製圖應用 甲級",
@@ -2408,12 +2408,12 @@
    "explained": 0,
    "people": 362,
    "level": "甲級",
+   "prof": "21100",
    "file": "packs/t211001.sqlite.gz",
-   "bytes": 1302528,
-   "gz_bytes": 962653,
-   "sha256": "e68d34b455b9800b9d229354cfc5b2cb084c4902996682332f6d9246e030a5d2",
-   "bundled": false,
-   "prof": "21100"
+   "bytes": 1593344,
+   "gz_bytes": 1047405,
+   "sha256": "480572992d058ff1e76054186ccc388cb5687c5b9dd9af7710927dbe21c6acc9",
+   "bundled": false
   },
   "t218004": {
    "name": "食物製備",
@@ -2423,12 +2423,12 @@
    "explained": 0,
    "people": 347,
    "level": "單一級",
+   "prof": "21800",
    "file": "packs/t218004.sqlite.gz",
-   "bytes": 659456,
-   "gz_bytes": 294087,
-   "sha256": "19c5ba31218e97eb73f443a1e9553d3e446ec9813cd28a9b861ade9bb6c26118",
-   "bundled": false,
-   "prof": "21800"
+   "bytes": 1159168,
+   "gz_bytes": 441730,
+   "sha256": "da54e657c5e0ebad0c7ee18783ec5fe54e70901b680076ab000160c92d285e5d",
+   "bundled": false
   },
   "t227004": {
    "name": "民俗調理業腳底按摩",
@@ -2438,12 +2438,12 @@
    "explained": 0,
    "people": 345,
    "level": "單一級",
+   "prof": "22700",
    "file": "packs/t227004.sqlite.gz",
-   "bytes": 528384,
-   "gz_bytes": 203802,
-   "sha256": "f4074d6cfdaddf207b76ee8056ebd2a9b9f81edd84892553c12d7d0b9c57e0b7",
-   "bundled": false,
-   "prof": "22700"
+   "bytes": 815104,
+   "gz_bytes": 288434,
+   "sha256": "fc3cdbb8a046edf04d78734f7772d42e30fc1d5fb1bc034cdf48380bf116a647",
+   "bundled": false
   },
   "t094003": {
    "name": "肉製品加工 丙級",
@@ -2453,12 +2453,12 @@
    "explained": 0,
    "people": 326,
    "level": "丙級",
+   "prof": "09400",
    "file": "packs/t094003.sqlite.gz",
-   "bytes": 512000,
-   "gz_bytes": 208302,
-   "sha256": "908213b2b68b7beed29998787b371a654bc25966b85018a9dfa5e4fe427398ac",
-   "bundled": false,
-   "prof": "09400"
+   "bytes": 1007616,
+   "gz_bytes": 355303,
+   "sha256": "d1e3365c2c51cf16e945ab214db04e3d0402ca8da1adaaa27542cb38336dc824",
+   "bundled": false
   },
   "t182003": {
    "name": "銑床─銑床項 丙級",
@@ -2468,12 +2468,12 @@
    "explained": 0,
    "people": 323,
    "level": "丙級",
+   "prof": "18200",
    "file": "packs/t182003.sqlite.gz",
-   "bytes": 1073152,
-   "gz_bytes": 634931,
-   "sha256": "29e54401de4c07a40a9ec26c5fa505a854062dfc2bfc1f229705443512271494",
-   "bundled": false,
-   "prof": "18200"
+   "bytes": 1359872,
+   "gz_bytes": 720429,
+   "sha256": "a684899ec58eed5b20464ff7b54e59617f14b57c49742edbe7c4aee874334469",
+   "bundled": false
   },
   "t161003": {
    "name": "製茶技術 丙級",
@@ -2483,12 +2483,12 @@
    "explained": 0,
    "people": 284,
    "level": "丙級",
+   "prof": "16100",
    "file": "packs/t161003.sqlite.gz",
-   "bytes": 1400832,
-   "gz_bytes": 1094452,
-   "sha256": "95cf0e6f6220a92b2a7115200baf9b30c404ca54c6f7ce973a4bf08d801b4795",
-   "bundled": false,
-   "prof": "16100"
+   "bytes": 1687552,
+   "gz_bytes": 1179706,
+   "sha256": "b1865612e41d4cd98091ae1d2814d20102d1af6cb754003f85da9c2ae0d792ff",
+   "bundled": false
   },
   "t174003": {
    "name": "營建防水 丙級",
@@ -2498,12 +2498,12 @@
    "explained": 0,
    "people": 281,
    "level": "丙級",
+   "prof": "17400",
    "file": "packs/t174003.sqlite.gz",
-   "bytes": 483328,
-   "gz_bytes": 200169,
-   "sha256": "db5f4c81520026725adc121e909ff2c06540d9f09f5e022154fdbaf0b32a1856",
-   "bundled": false,
-   "prof": "17400"
+   "bytes": 770048,
+   "gz_bytes": 285608,
+   "sha256": "228a41fc33c15a61ad7e2a7ef2a2c9ec5c9b2934918462c452b788f041011be7",
+   "bundled": false
   },
   "t201042": {
    "name": "視覺傳達設計─插畫PC 乙級",
@@ -2513,12 +2513,12 @@
    "explained": 0,
    "people": 280,
    "level": "乙級",
+   "prof": "20104",
    "file": "packs/t201042.sqlite.gz",
-   "bytes": 1630208,
-   "gz_bytes": 1264316,
-   "sha256": "39f80e7c1a4826ed11c2c9489085e88a23f576a9e20260fd94e436612aff2d77",
-   "bundled": false,
-   "prof": "20104"
+   "bytes": 1916928,
+   "gz_bytes": 1349787,
+   "sha256": "cbc62c8ab2e6bb296e9ab198189173b0ef55b63636ea622b8ea5dd5c9145b41d",
+   "bundled": false
   },
   "t029003": {
    "name": "視聽電子 丙級",
@@ -2528,12 +2528,12 @@
    "explained": 0,
    "people": 266,
    "level": "丙級",
+   "prof": "02900",
    "file": "packs/t029003.sqlite.gz",
-   "bytes": 2928640,
-   "gz_bytes": 2473477,
-   "sha256": "2f2212267e756b809f51492de329496b03fed9eee8fe0c7c7acac04cedf8a4a5",
-   "bundled": false,
-   "prof": "02900"
+   "bytes": 3215360,
+   "gz_bytes": 2558373,
+   "sha256": "9856eaaa95b17a62eb524aa7e557a5b4cf0f0fcd87def138f0e612d4aa2cf53b",
+   "bundled": false
   },
   "t029002": {
    "name": "視聽電子 乙級",
@@ -2543,12 +2543,12 @@
    "explained": 0,
    "people": 266,
    "level": "乙級",
+   "prof": "02900",
    "file": "packs/t029002.sqlite.gz",
-   "bytes": 1523712,
-   "gz_bytes": 1161026,
-   "sha256": "cbc2add4daca0076e47b352841c2808640e7cf60955da4dc01f8d9826d5df73e",
-   "bundled": false,
-   "prof": "02900"
+   "bytes": 1810432,
+   "gz_bytes": 1246861,
+   "sha256": "74a37a0180270b0f3604efb36b369025245135532f7dbacd2afca7815e1d8b32",
+   "bundled": false
   },
   "t029001": {
    "name": "視聽電子 甲級",
@@ -2558,12 +2558,12 @@
    "explained": 0,
    "people": 266,
    "level": "甲級",
+   "prof": "02900",
    "file": "packs/t029001.sqlite.gz",
-   "bytes": 1814528,
-   "gz_bytes": 1392918,
-   "sha256": "f6bdba433900b89efda2f5abffc0e3cfafc93f457beb3c1d06fec0f6864a41c8",
-   "bundled": false,
-   "prof": "02900"
+   "bytes": 2101248,
+   "gz_bytes": 1477561,
+   "sha256": "efd8084f554b9781b6121a8910899a582f81633703a34802be1b38a3baae8c81",
+   "bundled": false
   },
   "t169003": {
    "name": "輸電架空線路裝修 丙級",
@@ -2573,12 +2573,12 @@
    "explained": 0,
    "people": 256,
    "level": "丙級",
+   "prof": "16900",
    "file": "packs/t169003.sqlite.gz",
-   "bytes": 720896,
-   "gz_bytes": 413406,
-   "sha256": "2f3002575a91ee120dfd770c4cd2ac30b7aa114e8b78e2d1a8104146af3a2a9a",
-   "bundled": false,
-   "prof": "16900"
+   "bytes": 1007616,
+   "gz_bytes": 498724,
+   "sha256": "eb2ce08b176dd46b9562aa2c5b321870da7ae8f6331b67fcd5572609c232c921",
+   "bundled": false
   },
   "t169002": {
    "name": "輸電架空線路裝修 乙級",
@@ -2588,12 +2588,12 @@
    "explained": 0,
    "people": 256,
    "level": "乙級",
+   "prof": "16900",
    "file": "packs/t169002.sqlite.gz",
-   "bytes": 479232,
-   "gz_bytes": 195042,
-   "sha256": "bf72289c4d99132f02989bd30fec8d6ac33128d0a508891dab35189593f9356c",
-   "bundled": false,
-   "prof": "16900"
+   "bytes": 765952,
+   "gz_bytes": 280372,
+   "sha256": "dfd89d6c710b533f17e374957e00cb5090d12309e325a354dcc6e2ef69e3c8dc",
+   "bundled": false
   },
   "t027023": {
    "name": "重機械修護(引擎) 丙級",
@@ -2603,12 +2603,12 @@
    "explained": 0,
    "people": 248,
    "level": "丙級",
+   "prof": "02702",
    "file": "packs/t027023.sqlite.gz",
-   "bytes": 688128,
-   "gz_bytes": 400063,
-   "sha256": "84a14c87ee49c7b6f95be2a29578dcbbade505384e10e782eb1a6616f61adcdd",
-   "bundled": false,
-   "prof": "02702"
+   "bytes": 974848,
+   "gz_bytes": 485201,
+   "sha256": "758d7be4824faef74b55b1bdbeb8f244a6e17257b666d970fe07c99f47bc97ab",
+   "bundled": false
   },
   "t027022": {
    "name": "重機械修護(引擎) 乙級",
@@ -2618,12 +2618,12 @@
    "explained": 0,
    "people": 248,
    "level": "乙級",
+   "prof": "02702",
    "file": "packs/t027022.sqlite.gz",
-   "bytes": 1392640,
-   "gz_bytes": 1085260,
-   "sha256": "f080c643132f01196cbc7041b22097379197caf647e52d6d8ba97fd329f96113",
-   "bundled": false,
-   "prof": "02702"
+   "bytes": 1683456,
+   "gz_bytes": 1170849,
+   "sha256": "3e250eed9462127d85d00af570ac4b62b0b6879f9a8e5839d4a59559fd533966",
+   "bundled": false
   },
   "t081042": {
    "name": "下水道設施操作維護─水質檢驗 乙級",
@@ -2633,12 +2633,12 @@
    "explained": 0,
    "people": 248,
    "level": "乙級",
+   "prof": "08104",
    "file": "packs/t081042.sqlite.gz",
-   "bytes": 471040,
-   "gz_bytes": 203728,
-   "sha256": "b116582396da1edea9f6ce4a4b35b88cf91e76ba59aea2a52ccca1d7b197150d",
-   "bundled": false,
-   "prof": "08104"
+   "bytes": 761856,
+   "gz_bytes": 288977,
+   "sha256": "a412564dd221931cdf48bce57bf9372923c18d92c2d38bb8eb35821b7e9f7f71",
+   "bundled": false
   },
   "t127003": {
    "name": "機械停車設備裝修 丙級",
@@ -2648,12 +2648,12 @@
    "explained": 0,
    "people": 241,
    "level": "丙級",
+   "prof": "12700",
    "file": "packs/t127003.sqlite.gz",
-   "bytes": 544768,
-   "gz_bytes": 282273,
-   "sha256": "ee66710dfabf901f170b2c7029d8b3f8e629d5ac8d4761b82f464a83859992dc",
-   "bundled": false,
-   "prof": "12700"
+   "bytes": 831488,
+   "gz_bytes": 367376,
+   "sha256": "612367db9cd12e8805de7068bc666d49f5d9214954ce6015720ad2702f1ed5b9",
+   "bundled": false
   },
   "t127002": {
    "name": "機械停車設備裝修 乙級",
@@ -2663,12 +2663,12 @@
    "explained": 0,
    "people": 241,
    "level": "乙級",
+   "prof": "12700",
    "file": "packs/t127002.sqlite.gz",
-   "bytes": 831488,
-   "gz_bytes": 500772,
-   "sha256": "28aa6ce41712b4ebffd76e49cf4c714f03e9f6a19c9afc7e84d9e6b32f9445d5",
-   "bundled": false,
-   "prof": "12700"
+   "bytes": 1118208,
+   "gz_bytes": 586299,
+   "sha256": "4259127d2f603c9e633db9aecc875d495b6438559a42f211b68f6650d6584602",
+   "bundled": false
   },
   "t168003": {
    "name": "輸電地下電纜裝修 丙級",
@@ -2678,12 +2678,12 @@
    "explained": 0,
    "people": 237,
    "level": "丙級",
+   "prof": "16800",
    "file": "packs/t168003.sqlite.gz",
-   "bytes": 409600,
-   "gz_bytes": 195813,
-   "sha256": "1385b8c2912555efe090624636959099a975069f983359f4c2243cca5601fd15",
-   "bundled": false,
-   "prof": "16800"
+   "bytes": 696320,
+   "gz_bytes": 281121,
+   "sha256": "fc34a900b5bc42a79c01acc34d7f3d8d8063d345e06bbf30b3b2dba1e006d9b5",
+   "bundled": false
   },
   "t168002": {
    "name": "輸電地下電纜裝修 乙級",
@@ -2693,12 +2693,12 @@
    "explained": 0,
    "people": 237,
    "level": "乙級",
+   "prof": "16800",
    "file": "packs/t168002.sqlite.gz",
-   "bytes": 688128,
-   "gz_bytes": 394669,
-   "sha256": "328cfa2adef11989e05e3c1f677399a2f249fab1e72e4b260cb953152795f78e",
-   "bundled": false,
-   "prof": "16800"
+   "bytes": 974848,
+   "gz_bytes": 479746,
+   "sha256": "9288584bab1e24d160c2bd49bacb751cea2222c8b83cc46f5545e63eb9c9a0ee",
+   "bundled": false
   },
   "t134003": {
    "name": "農藝 丙級",
@@ -2708,12 +2708,12 @@
    "explained": 0,
    "people": 232,
    "level": "丙級",
+   "prof": "13400",
    "file": "packs/t134003.sqlite.gz",
-   "bytes": 458752,
-   "gz_bytes": 193367,
-   "sha256": "68579ad6862ab07734305b6a6025506e3557a67e559a25ad54bd383664d47fa6",
-   "bundled": false,
-   "prof": "13400"
+   "bytes": 745472,
+   "gz_bytes": 278643,
+   "sha256": "280aedd937be55daf0e726b41a85219fcc304c94e4e23155f326c2b184ab3753",
+   "bundled": false
   },
   "t078003": {
    "name": "眼鏡鏡片製作 丙級",
@@ -2723,12 +2723,12 @@
    "explained": 0,
    "people": 230,
    "level": "丙級",
+   "prof": "07800",
    "file": "packs/t078003.sqlite.gz",
-   "bytes": 409600,
-   "gz_bytes": 201219,
-   "sha256": "2480d08c540e65e2b3eb2bb66465376a6ce40f7f20f24274041e50cb186f6520",
-   "bundled": false,
-   "prof": "07800"
+   "bytes": 696320,
+   "gz_bytes": 286704,
+   "sha256": "613fc48ef496e04195378db53549e95b0ea60c6367d31297d9c0594205394ec6",
+   "bundled": false
   },
   "t148003": {
    "name": "建築塗裝 丙級",
@@ -2738,12 +2738,12 @@
    "explained": 0,
    "people": 221,
    "level": "丙級",
+   "prof": "14800",
    "file": "packs/t148003.sqlite.gz",
-   "bytes": 430080,
-   "gz_bytes": 182875,
-   "sha256": "d432f7955c18c7d179ab949331f8b93e49fd1465ca625475e8bbd41bc3d245a4",
-   "bundled": false,
-   "prof": "14800"
+   "bytes": 720896,
+   "gz_bytes": 267978,
+   "sha256": "424d5e13b0962cb805c42f6fabb05f96fa7b6bddcca4fff2891b75f2f27968e8",
+   "bundled": false
   },
   "t148002": {
    "name": "建築塗裝 乙級",
@@ -2753,12 +2753,12 @@
    "explained": 0,
    "people": 221,
    "level": "乙級",
+   "prof": "14800",
    "file": "packs/t148002.sqlite.gz",
-   "bytes": 479232,
-   "gz_bytes": 202007,
-   "sha256": "119ae1b1b5d463efe170c320bc7afbecd50b0eb6bf8aca7dee181470faee4af5",
-   "bundled": false,
-   "prof": "14800"
+   "bytes": 765952,
+   "gz_bytes": 287582,
+   "sha256": "1927fbe0a46122e9f9c354abe9a3f7a7576386f8089a6a72a617bb420dcdcbba",
+   "bundled": false
   },
   "t153003": {
    "name": "汽車車體板金 丙級",
@@ -2768,12 +2768,12 @@
    "explained": 0,
    "people": 213,
    "level": "丙級",
+   "prof": "15300",
    "file": "packs/t153003.sqlite.gz",
-   "bytes": 573440,
-   "gz_bytes": 300407,
-   "sha256": "ea64167441c47344dbe5a065739dba631eb5052f6bed2b2c8446d8298e40c531",
-   "bundled": false,
-   "prof": "15300"
+   "bytes": 864256,
+   "gz_bytes": 385822,
+   "sha256": "755e4efc6cc0939881109ea2c3743930b8b2d4682595ea6becd129e8ca70a03a",
+   "bundled": false
   },
   "t153002": {
    "name": "汽車車體板金 乙級",
@@ -2783,12 +2783,12 @@
    "explained": 0,
    "people": 213,
    "level": "乙級",
+   "prof": "15300",
    "file": "packs/t153002.sqlite.gz",
-   "bytes": 532480,
-   "gz_bytes": 253614,
-   "sha256": "3eeaaf14a3256ba40f5c13bbc4a3226692e480403affac47e5f1c341313045b7",
-   "bundled": false,
-   "prof": "15300"
+   "bytes": 819200,
+   "gz_bytes": 338695,
+   "sha256": "8d443d1832035b4ec692854f75c9cccb4c20d303fdb1fbb0eadfc94ddb8ed35f",
+   "bundled": false
   },
   "t081032": {
    "name": "下水道設施操作維護─處理系統 乙級",
@@ -2798,12 +2798,12 @@
    "explained": 0,
    "people": 198,
    "level": "乙級",
+   "prof": "08103",
    "file": "packs/t081032.sqlite.gz",
-   "bytes": 557056,
-   "gz_bytes": 261869,
-   "sha256": "c7d047ffe015d21ecd837f2a4cac0155c045c7d935051092658765e8807cb13d",
-   "bundled": false,
-   "prof": "08103"
+   "bytes": 843776,
+   "gz_bytes": 347307,
+   "sha256": "175befde7b7089f4f6d6929c89dc93a2f4900829db5f4cbc9c079922a7785049",
+   "bundled": false
   },
   "t164003": {
    "name": "車輛塗裝 丙級",
@@ -2813,12 +2813,12 @@
    "explained": 0,
    "people": 194,
    "level": "丙級",
+   "prof": "16400",
    "file": "packs/t164003.sqlite.gz",
-   "bytes": 446464,
-   "gz_bytes": 183150,
-   "sha256": "1116b69f750acc1c2db945d4b54a088aeec0394015a273d7510390eb8aa2b18e",
-   "bundled": false,
-   "prof": "16400"
+   "bytes": 733184,
+   "gz_bytes": 268342,
+   "sha256": "6bf96b223e090c0908a71667581bfe2203743ac69e09dc6daa25a32312d90f4a",
+   "bundled": false
   },
   "t164002": {
    "name": "車輛塗裝 乙級",
@@ -2828,12 +2828,12 @@
    "explained": 0,
    "people": 194,
    "level": "乙級",
+   "prof": "16400",
    "file": "packs/t164002.sqlite.gz",
-   "bytes": 499712,
-   "gz_bytes": 196517,
-   "sha256": "78f2504375696b2cbd3ab4b11a3285212530ccf2d0626fac208cf46ed3d611ac",
-   "bundled": false,
-   "prof": "16400"
+   "bytes": 786432,
+   "gz_bytes": 282106,
+   "sha256": "29214d93a7eda27b6b695c20591a928a057728e8bcfb45eb2729630e944ab0ba",
+   "bundled": false
   },
   "t069002": {
    "name": "建築工程管理 乙級",
@@ -2843,12 +2843,12 @@
    "explained": 0,
    "people": 186,
    "level": "乙級",
+   "prof": "06900",
    "file": "packs/t069002.sqlite.gz",
-   "bytes": 839680,
-   "gz_bytes": 521844,
-   "sha256": "d0506ee8f52fd1527f94997ca8ca6aaa8317011893b0d61eed8167d90255f148",
-   "bundled": false,
-   "prof": "06900"
+   "bytes": 1126400,
+   "gz_bytes": 606879,
+   "sha256": "cb710b36ce610c9cda7867214644c1b52b7f6b2956d24a081e9ca8c8d4cde15b",
+   "bundled": false
   },
   "t069001": {
    "name": "建築工程管理 甲級",
@@ -2858,12 +2858,12 @@
    "explained": 0,
    "people": 186,
    "level": "甲級",
+   "prof": "06900",
    "file": "packs/t069001.sqlite.gz",
-   "bytes": 1134592,
-   "gz_bytes": 799883,
-   "sha256": "77b5f3575061e0e256fd754ea386babcb251244bc19aaadc6630ba455024a251",
-   "bundled": false,
-   "prof": "06900"
+   "bytes": 1421312,
+   "gz_bytes": 884761,
+   "sha256": "5e8f0979d5cac735897ba2c7ca643807b74f7edfafb487562822c32c957b9fbe",
+   "bundled": false
   },
   "t177003": {
    "name": "手語翻譯 丙級",
@@ -2873,12 +2873,12 @@
    "explained": 0,
    "people": 185,
    "level": "丙級",
+   "prof": "17700",
    "file": "packs/t177003.sqlite.gz",
-   "bytes": 409600,
-   "gz_bytes": 179445,
-   "sha256": "0e6d37a6315057cddb5ebc2816a679feb6b18b6cb6ac855c56f7cd08b250ab72",
-   "bundled": false,
-   "prof": "17700"
+   "bytes": 696320,
+   "gz_bytes": 264107,
+   "sha256": "8a20998c9fd645e008aad03e54de92109ccce1734717cdfa33fb55176c1c3e17",
+   "bundled": false
   },
   "t177002": {
    "name": "手語翻譯 乙級",
@@ -2888,12 +2888,12 @@
    "explained": 0,
    "people": 185,
    "level": "乙級",
+   "prof": "17700",
    "file": "packs/t177002.sqlite.gz",
-   "bytes": 417792,
-   "gz_bytes": 185208,
-   "sha256": "cc4421181b519e2e2397e523d960175487452e733dde8552a1afbc9027e879b6",
-   "bundled": false,
-   "prof": "17700"
+   "bytes": 704512,
+   "gz_bytes": 270402,
+   "sha256": "9da719516caaf4c73cffb51d1b843b6e78795f09b8409fcbbddfbcce0d2c9a9a",
+   "bundled": false
   },
   "t081012": {
    "name": "下水道設施操作維護─管渠系統 乙級",
@@ -2903,12 +2903,12 @@
    "explained": 0,
    "people": 179,
    "level": "乙級",
+   "prof": "08101",
    "file": "packs/t081012.sqlite.gz",
-   "bytes": 765952,
-   "gz_bytes": 456032,
-   "sha256": "05e6f8ec5dfa14d57c66e78ed78ae7fcaa56c9e00a03401f7e367f3889e92ac3",
-   "bundled": false,
-   "prof": "08101"
+   "bytes": 1052672,
+   "gz_bytes": 541689,
+   "sha256": "9bcb44bb3f55d7a1ba748dd2b9aacb6c6fa3d74954f08f83849903bddaba4fc3",
+   "bundled": false
   },
   "t130003": {
    "name": "水族養殖 丙級",
@@ -2918,12 +2918,12 @@
    "explained": 0,
    "people": 172,
    "level": "丙級",
+   "prof": "13000",
    "file": "packs/t130003.sqlite.gz",
-   "bytes": 483328,
-   "gz_bytes": 196494,
-   "sha256": "d56059103f7db5497a9dc92321c7758e9a15b2b43aa78711f48e37aea39b09fa",
-   "bundled": false,
-   "prof": "13000"
+   "bytes": 770048,
+   "gz_bytes": 282054,
+   "sha256": "492738df2b76427a6e8760fd2e0c76778cb739b04fd54b0680e7cc6aa1888ebe",
+   "bundled": false
   },
   "t214003": {
    "name": "金屬成形 丙級",
@@ -2933,12 +2933,12 @@
    "explained": 0,
    "people": 166,
    "level": "丙級",
+   "prof": "21400",
    "file": "packs/t214003.sqlite.gz",
-   "bytes": 1236992,
-   "gz_bytes": 918120,
-   "sha256": "c5c5f3d61881f342488a79009be01fa2e727cac1f74ba174955641dc8080aefb",
-   "bundled": false,
-   "prof": "21400"
+   "bytes": 1523712,
+   "gz_bytes": 1002997,
+   "sha256": "bed4f501bdfade75712e7f5874b06edeb007f49431e75229547f59b491b5b54a",
+   "bundled": false
   },
   "t214002": {
    "name": "金屬成形 乙級",
@@ -2948,12 +2948,12 @@
    "explained": 0,
    "people": 166,
    "level": "乙級",
+   "prof": "21400",
    "file": "packs/t214002.sqlite.gz",
-   "bytes": 2510848,
-   "gz_bytes": 2118875,
-   "sha256": "f1448237d512e3fc15203ef31e8a68168dc760c97e64338f9e6d3e9c7c97fd0f",
-   "bundled": false,
-   "prof": "21400"
+   "bytes": 2797568,
+   "gz_bytes": 2204144,
+   "sha256": "9c121af6a7ee64d5f32d6229090e4533b87860543dcb8d7cee6198fc95586a17",
+   "bundled": false
   },
   "t072003": {
    "name": "按摩 丙級",
@@ -2963,12 +2963,12 @@
    "explained": 0,
    "people": 154,
    "level": "丙級",
+   "prof": "07200",
    "file": "packs/t072003.sqlite.gz",
-   "bytes": 446464,
-   "gz_bytes": 180832,
-   "sha256": "292148d8c5abe18b1c3b2376119ef13f93985ffa045f5fb9d13a8973444113f6",
-   "bundled": false,
-   "prof": "07200"
+   "bytes": 733184,
+   "gz_bytes": 265776,
+   "sha256": "365b64b816b548d4dbb4bc861605f6f2918548184aadb41ba2409604dda6c05d",
+   "bundled": false
   },
   "t072002": {
    "name": "按摩 乙級",
@@ -2978,12 +2978,12 @@
    "explained": 0,
    "people": 154,
    "level": "乙級",
+   "prof": "07200",
    "file": "packs/t072002.sqlite.gz",
-   "bytes": 454656,
-   "gz_bytes": 189941,
-   "sha256": "aa11e7c8c12672822a0b3d69a6a35728bfaeebb110ba49ba39ad00fdba0f021f",
-   "bundled": false,
-   "prof": "07200"
+   "bytes": 741376,
+   "gz_bytes": 274990,
+   "sha256": "33bc2c8eac08f3c712e281aa34296d9abd75ae9f30719b71192c2d09ff2c5843",
+   "bundled": false
   },
   "t213003": {
    "name": "陶瓷手拉坯 丙級",
@@ -2993,12 +2993,12 @@
    "explained": 0,
    "people": 140,
    "level": "丙級",
+   "prof": "21300",
    "file": "packs/t213003.sqlite.gz",
-   "bytes": 1724416,
-   "gz_bytes": 1421746,
-   "sha256": "98e657b08f43c5aa2b211b4b471da53b277bef87be8abfbd9168b3cb1795bd2b",
-   "bundled": false,
-   "prof": "21300"
+   "bytes": 2011136,
+   "gz_bytes": 1506854,
+   "sha256": "0265ea4a72893a896d2b35e6919ebc4784c5447f96aa63dd0709fccb07ae572b",
+   "bundled": false
   },
   "t204003": {
    "name": "攝影 丙級",
@@ -3008,12 +3008,12 @@
    "explained": 0,
    "people": 137,
    "level": "丙級",
+   "prof": "20400",
    "file": "packs/t204003.sqlite.gz",
-   "bytes": 487424,
-   "gz_bytes": 203922,
-   "sha256": "7666997ffb2dbd9cb22edc12fc640949afa8ebcaacdf164f756cd0091ebc9586",
-   "bundled": false,
-   "prof": "20400"
+   "bytes": 774144,
+   "gz_bytes": 288778,
+   "sha256": "429175cebb8871f0d45e8979d1491c4825602c9bf3160b6769553112f1de123c",
+   "bundled": false
   },
   "t180002": {
    "name": "營造工程管理 乙級",
@@ -3023,12 +3023,12 @@
    "explained": 0,
    "people": 134,
    "level": "乙級",
+   "prof": "18000",
    "file": "packs/t180002.sqlite.gz",
-   "bytes": 782336,
-   "gz_bytes": 447224,
-   "sha256": "04fc47a15468fde891e952a82292d242f089c8dd7eb03c240a76e13378e86bf3",
-   "bundled": false,
-   "prof": "18000"
+   "bytes": 1073152,
+   "gz_bytes": 532418,
+   "sha256": "c93f1c5e1e4bc961b4255d94ba55614696de7dd912b69b90710c302c3ca8ac72",
+   "bundled": false
   },
   "t180001": {
    "name": "營造工程管理 甲級",
@@ -3038,12 +3038,12 @@
    "explained": 0,
    "people": 134,
    "level": "甲級",
+   "prof": "18000",
    "file": "packs/t180001.sqlite.gz",
-   "bytes": 761856,
-   "gz_bytes": 397440,
-   "sha256": "344c12d993fe7122aa9c0f06c027a32589e6759ff7eddf39bf68716f129391bc",
-   "bundled": false,
-   "prof": "18000"
+   "bytes": 1048576,
+   "gz_bytes": 482982,
+   "sha256": "12e2098cb93b6ccb21e013a5ec4597a44e393131c2119627d37853f5a94fce40",
+   "bundled": false
   },
   "t042032": {
    "name": "測量─地籍測量 乙級",
@@ -3053,12 +3053,12 @@
    "explained": 0,
    "people": 131,
    "level": "乙級",
+   "prof": "04203",
    "file": "packs/t042032.sqlite.gz",
-   "bytes": 897024,
-   "gz_bytes": 485654,
-   "sha256": "6eb8e6c1319644d8a50d2f3256e2e9b7c6983ba46823e346a2523027e537e4c4",
-   "bundled": false,
-   "prof": "04203"
+   "bytes": 1183744,
+   "gz_bytes": 570706,
+   "sha256": "542a7da6ec96348f5da6565003ccffd3660f9e011b4d46b9a9cc90a4b0e19f50",
+   "bundled": false
   },
   "t042031": {
    "name": "測量─地籍測量 甲級",
@@ -3068,12 +3068,12 @@
    "explained": 0,
    "people": 131,
    "level": "甲級",
+   "prof": "04203",
    "file": "packs/t042031.sqlite.gz",
-   "bytes": 786432,
-   "gz_bytes": 428903,
-   "sha256": "2a1b4cb15092cac219a8070812ba8ad1cd74987a1260ed07c0e1ceb4d9bf6c4d",
-   "bundled": false,
-   "prof": "04203"
+   "bytes": 1073152,
+   "gz_bytes": 514656,
+   "sha256": "a3aadfe601c38f662358110f7751221d026f42525c00c5b4d1e7ad9003b7b59b",
+   "bundled": false
   },
   "t019003": {
    "name": "模板 丙級",
@@ -3083,12 +3083,12 @@
    "explained": 0,
    "people": 120,
    "level": "丙級",
+   "prof": "01900",
    "file": "packs/t019003.sqlite.gz",
-   "bytes": 1425408,
-   "gz_bytes": 1180039,
-   "sha256": "9ceabcf3c2e29430938e9ed03c3e0a4cc9caf4b4e532938a9670350a3ddf619e",
-   "bundled": false,
-   "prof": "01900"
+   "bytes": 1712128,
+   "gz_bytes": 1265567,
+   "sha256": "4ab08fe74c485dd85e06f3ca1ba873166513137d4b4ef163849d74382753fa26",
+   "bundled": false
   },
   "t019002": {
    "name": "模板 乙級",
@@ -3098,12 +3098,12 @@
    "explained": 0,
    "people": 120,
    "level": "乙級",
+   "prof": "01900",
    "file": "packs/t019002.sqlite.gz",
-   "bytes": 536576,
-   "gz_bytes": 280948,
-   "sha256": "2a71dd918816994eef5575c86ef9a0fc2f42410993cfa72a9ac3e5dad9aaf616",
-   "bundled": false,
-   "prof": "01900"
+   "bytes": 823296,
+   "gz_bytes": 365879,
+   "sha256": "88a3a535e93e47752e4f793be4c344e2c164da69c9025a3b722d60a064a29541",
+   "bundled": false
   },
   "t019001": {
    "name": "模板 甲級",
@@ -3113,12 +3113,12 @@
    "explained": 0,
    "people": 120,
    "level": "甲級",
+   "prof": "01900",
    "file": "packs/t019001.sqlite.gz",
-   "bytes": 1355776,
-   "gz_bytes": 1065474,
-   "sha256": "a05ae70a3b6d580c74424b82402df3973c3fe0a31fcdc66a151ed191bf197d8d",
-   "bundled": false,
-   "prof": "01900"
+   "bytes": 1646592,
+   "gz_bytes": 1150660,
+   "sha256": "3448fe18a43919b94a432367e02ef83dccf8c8a4dc357506013d3cf26f87ccde",
+   "bundled": false
   },
   "t009013": {
    "name": "泥水─砌磚 丙級",
@@ -3128,12 +3128,12 @@
    "explained": 0,
    "people": 119,
    "level": "丙級",
+   "prof": "00901",
    "file": "packs/t009013.sqlite.gz",
-   "bytes": 937984,
-   "gz_bytes": 647187,
-   "sha256": "75ad9c60d25a9b281ca6ba5711eae6afafbc5a0a8ee00fdc6235399d0f9bcdb8",
-   "bundled": false,
-   "prof": "00901"
+   "bytes": 1224704,
+   "gz_bytes": 732443,
+   "sha256": "a3e188b25cedcd670d1e8d20bd9b6b3595f98f332aa815c25d10806feb33cb07",
+   "bundled": false
   },
   "t009012": {
    "name": "泥水─砌磚 乙級",
@@ -3143,12 +3143,12 @@
    "explained": 0,
    "people": 119,
    "level": "乙級",
+   "prof": "00901",
    "file": "packs/t009012.sqlite.gz",
-   "bytes": 708608,
-   "gz_bytes": 438386,
-   "sha256": "120952b5b26cf78caac919010568540f4bbce389558381fec4b60a66aad7a629",
-   "bundled": false,
-   "prof": "00901"
+   "bytes": 995328,
+   "gz_bytes": 523818,
+   "sha256": "ebee856de8929e17ae6c76d31580ea8fac16936b0c68d81bb97bf0f698840cde",
+   "bundled": false
   },
   "t132003": {
    "name": "水產食品加工 丙級",
@@ -3158,12 +3158,12 @@
    "explained": 0,
    "people": 110,
    "level": "丙級",
+   "prof": "13200",
    "file": "packs/t132003.sqlite.gz",
-   "bytes": 528384,
-   "gz_bytes": 212712,
-   "sha256": "e7a90b8e01c4553696461ff3f1f895c78283c2fa46847631eba76b850b974354",
-   "bundled": false,
-   "prof": "13200"
+   "bytes": 1028096,
+   "gz_bytes": 360111,
+   "sha256": "cef0bd45ee17c2420fcd1d9681df86a0593b820f8d4dc6def63af6bb0cb4fd04",
+   "bundled": false
   },
   "t205003": {
    "name": "下水道用戶排水設備配管 丙級",
@@ -3173,12 +3173,12 @@
    "explained": 0,
    "people": 96,
    "level": "丙級",
+   "prof": "20500",
    "file": "packs/t205003.sqlite.gz",
-   "bytes": 626688,
-   "gz_bytes": 318732,
-   "sha256": "222e6dc4022662763db5ec64d8ca0ace8bc9ddc98f8e5e2b35fd81310dfe671c",
-   "bundled": false,
-   "prof": "20500"
+   "bytes": 913408,
+   "gz_bytes": 404238,
+   "sha256": "06a4b9d7df6c8a4ff61b3f705b6ba913b62e86e24395a1bb7af725f5f8c3b9f1",
+   "bundled": false
   },
   "t079003": {
    "name": "油壓 丙級",
@@ -3188,12 +3188,12 @@
    "explained": 0,
    "people": 92,
    "level": "丙級",
+   "prof": "07900",
    "file": "packs/t079003.sqlite.gz",
-   "bytes": 1351680,
-   "gz_bytes": 889813,
-   "sha256": "9f3f748de96ace7af7d24f2fcbcbfe1ec847e2d78e5d33bce9001b1de9be07e2",
-   "bundled": false,
-   "prof": "07900"
+   "bytes": 1638400,
+   "gz_bytes": 974911,
+   "sha256": "1eb9c0a541e521b6cc2bdf22f04e03363fa186bb3fdedfdfbda7a487992b9e08",
+   "bundled": false
   },
   "t079002": {
    "name": "油壓 乙級",
@@ -3203,12 +3203,12 @@
    "explained": 0,
    "people": 92,
    "level": "乙級",
+   "prof": "07900",
    "file": "packs/t079002.sqlite.gz",
-   "bytes": 2748416,
-   "gz_bytes": 2004902,
-   "sha256": "1517610bf76bf20b863b0ee6ccb3bf83d59ebb63e9e3af8dbb45b0d70261cf5d",
-   "bundled": false,
-   "prof": "07900"
+   "bytes": 3035136,
+   "gz_bytes": 2090525,
+   "sha256": "dde66d056a6521656e0480482f728c89a1a7f7514dab60b440f113b57f12d8c9",
+   "bundled": false
   },
   "t192003": {
    "name": "網版製版印刷 丙級",
@@ -3218,12 +3218,12 @@
    "explained": 0,
    "people": 89,
    "level": "丙級",
+   "prof": "19200",
    "file": "packs/t192003.sqlite.gz",
-   "bytes": 430080,
-   "gz_bytes": 180130,
-   "sha256": "18005953b5639d9570dc171f69486b9090cbaf111c7e4e3e2f8390a3bd9007ad",
-   "bundled": false,
-   "prof": "19200"
+   "bytes": 716800,
+   "gz_bytes": 264796,
+   "sha256": "c0df7777b4b612a642a84cf27b4d16451dec425d4d3bcba6b99db9b8c976894d",
+   "bundled": false
   },
   "t192002": {
    "name": "網版製版印刷 乙級",
@@ -3233,12 +3233,12 @@
    "explained": 0,
    "people": 89,
    "level": "乙級",
+   "prof": "19200",
    "file": "packs/t192002.sqlite.gz",
-   "bytes": 462848,
-   "gz_bytes": 189318,
-   "sha256": "58e9138a10627156a875c0a113ae3aa1ff7b8ae99564210bdde4627103e82461",
-   "bundled": false,
-   "prof": "19200"
+   "bytes": 749568,
+   "gz_bytes": 274551,
+   "sha256": "78438f22053f357c8b02cc2267f4b6cad15887069e0d55643cf6167c75433768",
+   "bundled": false
   },
   "t121003": {
    "name": "工業用管配管 丙級",
@@ -3248,12 +3248,12 @@
    "explained": 0,
    "people": 82,
    "level": "丙級",
+   "prof": "12100",
    "file": "packs/t121003.sqlite.gz",
-   "bytes": 688128,
-   "gz_bytes": 409326,
-   "sha256": "4a655dde5aece3840c8c5524f8fc0c95a49052856aecc5be6007ec44f3bbc115",
-   "bundled": false,
-   "prof": "12100"
+   "bytes": 974848,
+   "gz_bytes": 494390,
+   "sha256": "35f2613bbab9e6d3fd12a0522bd06d93e330024a8efded0d68ac9c02f4ee1940",
+   "bundled": false
   },
   "t121002": {
    "name": "工業用管配管 乙級",
@@ -3263,12 +3263,12 @@
    "explained": 0,
    "people": 82,
    "level": "乙級",
+   "prof": "12100",
    "file": "packs/t121002.sqlite.gz",
-   "bytes": 684032,
-   "gz_bytes": 418975,
-   "sha256": "bb4f5127a3f700ebe523bc613a84a909fa04dc5d1bf16e747a8d56a3e44710b3",
-   "bundled": false,
-   "prof": "12100"
+   "bytes": 970752,
+   "gz_bytes": 503604,
+   "sha256": "1135d8a6be810212db96cb097f1a8ca4af7b8690603cce6068b730e5b5e2f868",
+   "bundled": false
   },
   "t121001": {
    "name": "工業用管配管 甲級",
@@ -3278,12 +3278,12 @@
    "explained": 0,
    "people": 82,
    "level": "甲級",
+   "prof": "12100",
    "file": "packs/t121001.sqlite.gz",
-   "bytes": 1675264,
-   "gz_bytes": 1369453,
-   "sha256": "f368cd104c703c6ba1827472584e07e5df50b69eaf3e8a256510827bf4f796d5",
-   "bundled": false,
-   "prof": "12100"
+   "bytes": 1966080,
+   "gz_bytes": 1454658,
+   "sha256": "d33b10f055dab6ed60f055359759ef3c056841a3ff1bfe91aa66d3e1a4c66e53",
+   "bundled": false
   },
   "t184022": {
    "name": "模具─塑膠射出模具 乙級",
@@ -3293,12 +3293,12 @@
    "explained": 0,
    "people": 79,
    "level": "乙級",
+   "prof": "18402",
    "file": "packs/t184022.sqlite.gz",
-   "bytes": 2121728,
-   "gz_bytes": 1630437,
-   "sha256": "2613b5bcd4a2c165808e1aadcf30702a9cb6428966747aa263b9eee2df99a5b5",
-   "bundled": false,
-   "prof": "18402"
+   "bytes": 2408448,
+   "gz_bytes": 1715956,
+   "sha256": "3d9fc92dfa915b3d9b0ac508c5f5322d4b66418d13cdc67dc8a2d4d3428f017e",
+   "bundled": false
   },
   "t201012": {
    "name": "視覺傳達設計─識別形象設計PC 乙級",
@@ -3308,12 +3308,12 @@
    "explained": 0,
    "people": 76,
    "level": "乙級",
+   "prof": "20101",
    "file": "packs/t201012.sqlite.gz",
-   "bytes": 1470464,
-   "gz_bytes": 1097688,
-   "sha256": "f98b732c247e955e9e0c5f74b20e2796aa4995e41d3f1a500bac8f9c887ec515",
-   "bundled": false,
-   "prof": "20101"
+   "bytes": 1757184,
+   "gz_bytes": 1182977,
+   "sha256": "462b6a2f37ec47aeae355a2b8fb2ac4671858917577ae1ec5df4a53af0f025b5",
+   "bundled": false
   },
   "t036003": {
    "name": "工業儀器 丙級",
@@ -3323,12 +3323,12 @@
    "explained": 0,
    "people": 60,
    "level": "丙級",
+   "prof": "03600",
    "file": "packs/t036003.sqlite.gz",
-   "bytes": 659456,
-   "gz_bytes": 426181,
-   "sha256": "b6d13141148ec64badb0bb8382b989a654bd5327ccd5022ede6b052fdbf3b9d7",
-   "bundled": false,
-   "prof": "03600"
+   "bytes": 946176,
+   "gz_bytes": 511651,
+   "sha256": "e3e49f49c1e2b89520c0a83e331e410d270b95817d15b6c69c035bcfea935b90",
+   "bundled": false
   },
   "t036002": {
    "name": "工業儀器 乙級",
@@ -3338,12 +3338,12 @@
    "explained": 0,
    "people": 60,
    "level": "乙級",
+   "prof": "03600",
    "file": "packs/t036002.sqlite.gz",
-   "bytes": 700416,
-   "gz_bytes": 411360,
-   "sha256": "006741c98fac9b425ce5516759fc0aafc21e7ea540ad92f87dd3957888973080",
-   "bundled": false,
-   "prof": "03600"
+   "bytes": 987136,
+   "gz_bytes": 496855,
+   "sha256": "29d0d7140be5ba93d9ad7d2c07a4e1cf89014126722f5ad6cd2dd9b9a443c874",
+   "bundled": false
   },
   "t212004": {
    "name": "竹編",
@@ -3353,12 +3353,12 @@
    "explained": 0,
    "people": 57,
    "level": "單一級",
+   "prof": "21200",
    "file": "packs/t212004.sqlite.gz",
-   "bytes": 1347584,
-   "gz_bytes": 1086119,
-   "sha256": "db6c4b5be5a217a13ec9bc28b613350e415150680c1879a5b3d6c37b1047a939",
-   "bundled": false,
-   "prof": "21200"
+   "bytes": 1634304,
+   "gz_bytes": 1171095,
+   "sha256": "f550a097f61c1b0e9f3d940e058e419e9e5a2ca528fcb2040bca0ff23eb37c98",
+   "bundled": false
   },
   "t009033": {
    "name": "泥水─面材舖貼 丙級",
@@ -3368,12 +3368,12 @@
    "explained": 0,
    "people": 56,
    "level": "丙級",
+   "prof": "00903",
    "file": "packs/t009033.sqlite.gz",
-   "bytes": 454656,
-   "gz_bytes": 241641,
-   "sha256": "5114e145a793a49b4d5ff4b4e8e00bdf23744ac9df454c79545bb7b197fa73bf",
-   "bundled": false,
-   "prof": "00903"
+   "bytes": 741376,
+   "gz_bytes": 326953,
+   "sha256": "645a68d419483297f389ac91a9dec0f505657b22515c5633f9eebe943d279c3b",
+   "bundled": false
   },
   "t009032": {
    "name": "泥水─面材舖貼 乙級",
@@ -3383,12 +3383,12 @@
    "explained": 0,
    "people": 56,
    "level": "乙級",
+   "prof": "00903",
    "file": "packs/t009032.sqlite.gz",
-   "bytes": 585728,
-   "gz_bytes": 328159,
-   "sha256": "770a30f381b526371a5b3770926040d77056de658bde6edb624318ee99a70259",
-   "bundled": false,
-   "prof": "00903"
+   "bytes": 872448,
+   "gz_bytes": 413537,
+   "sha256": "4bb43969d28ac8645204675828270a446972272de61a4c2a64fd98ee91a1a676",
+   "bundled": false
   },
   "t018003": {
    "name": "鋼筋 丙級",
@@ -3398,12 +3398,12 @@
    "explained": 0,
    "people": 55,
    "level": "丙級",
+   "prof": "01800",
    "file": "packs/t018003.sqlite.gz",
-   "bytes": 679936,
-   "gz_bytes": 429643,
-   "sha256": "3df3a0763cf8a0056f44a8968063c13b6e36d0d14884a47575d029c72d4131b7",
-   "bundled": false,
-   "prof": "01800"
+   "bytes": 966656,
+   "gz_bytes": 515075,
+   "sha256": "9412e685dbfe47654455f50bdcfe017ad0ea8116eb680548899ca70513f80578",
+   "bundled": false
   },
   "t081022": {
    "name": "下水道設施操作維護─機電設備 乙級",
@@ -3413,12 +3413,12 @@
    "explained": 0,
    "people": 54,
    "level": "乙級",
+   "prof": "08102",
    "file": "packs/t081022.sqlite.gz",
-   "bytes": 749568,
-   "gz_bytes": 441667,
-   "sha256": "339cc6ad28647b2d17ac7eb40648aade67fc48577cf60330e4a36307d4cb72e3",
-   "bundled": false,
-   "prof": "08102"
+   "bytes": 1036288,
+   "gz_bytes": 527203,
+   "sha256": "477290a1b97a7edb51a91b30dd829d6a45e2ec8954524ea19bbc40c968ddce28",
+   "bundled": false
   },
   "t165003": {
    "name": "工程泵(幫浦)類檢修 丙級",
@@ -3428,12 +3428,12 @@
    "explained": 0,
    "people": 54,
    "level": "丙級",
+   "prof": "16500",
    "file": "packs/t165003.sqlite.gz",
-   "bytes": 491520,
-   "gz_bytes": 243451,
-   "sha256": "37b0732c61d72679930739c33b1534f9dde4c9cf9ee91855899e569d202fff06",
-   "bundled": false,
-   "prof": "16500"
+   "bytes": 778240,
+   "gz_bytes": 328431,
+   "sha256": "63790f0c689d861b2693bf53912678c17826bf94e1e2247abf46513ec0b4b311",
+   "bundled": false
   },
   "t165002": {
    "name": "工程泵(幫浦)類檢修 乙級",
@@ -3443,12 +3443,12 @@
    "explained": 0,
    "people": 54,
    "level": "乙級",
+   "prof": "16500",
    "file": "packs/t165002.sqlite.gz",
-   "bytes": 499712,
-   "gz_bytes": 250602,
-   "sha256": "59bca15b38b62feacb355c6fa3087133474cdddfe39859c3578068941661f9f6",
-   "bundled": false,
-   "prof": "16500"
+   "bytes": 786432,
+   "gz_bytes": 335288,
+   "sha256": "631dec4b77fd72675403818e5d202a4dad87c55a64bca3007a6c8221fa8b4d93",
+   "bundled": false
   },
   "t184012": {
    "name": "模具─沖壓模具項 乙級",
@@ -3458,12 +3458,12 @@
    "explained": 0,
    "people": 54,
    "level": "乙級",
+   "prof": "18401",
    "file": "packs/t184012.sqlite.gz",
-   "bytes": 1511424,
-   "gz_bytes": 973151,
-   "sha256": "8a1dee731780857c8e067417d3c858639babba035d54dab801ab64ea08abb6db",
-   "bundled": false,
-   "prof": "18401"
+   "bytes": 1798144,
+   "gz_bytes": 1058617,
+   "sha256": "6b110535978bd6e5755224f2acab6903fe0039f33cf06e265826c94ca30e5046",
+   "bundled": false
   },
   "t224002": {
    "name": "化學性因子作業環境監測 乙級",
@@ -3473,12 +3473,12 @@
    "explained": 0,
    "people": 48,
    "level": "乙級",
+   "prof": "22400",
    "file": "packs/t224002.sqlite.gz",
-   "bytes": 507904,
-   "gz_bytes": 196734,
-   "sha256": "0f5547ea4929d953fcc0b345a24d86ecff21bde3703dc2c42fef60e9f21e9ec7",
-   "bundled": false,
-   "prof": "22400"
+   "bytes": 798720,
+   "gz_bytes": 282395,
+   "sha256": "a1b600ee42ef0a4f24764245850dc45b2581f9f3db069967cf8cc51f526823d9",
+   "bundled": false
   },
   "t224001": {
    "name": "化學性因子作業環境監測 甲級",
@@ -3488,12 +3488,12 @@
    "explained": 0,
    "people": 48,
    "level": "甲級",
+   "prof": "22400",
    "file": "packs/t224001.sqlite.gz",
-   "bytes": 524288,
-   "gz_bytes": 206188,
-   "sha256": "eaede5b47bdede9d9f956f4126316e3562217f823633dc28cd1fe7253c716c0c",
-   "bundled": false,
-   "prof": "22400"
+   "bytes": 811008,
+   "gz_bytes": 291924,
+   "sha256": "cc89a8aa31b0ec8319b55ccdfc3b774f83bec1caccc0c9232e7c2214e9edbe52",
+   "bundled": false
   },
   "t098003": {
    "name": "職業潛水 丙級",
@@ -3503,12 +3503,12 @@
    "explained": 0,
    "people": 40,
    "level": "丙級",
+   "prof": "09800",
    "file": "packs/t098003.sqlite.gz",
-   "bytes": 790528,
-   "gz_bytes": 536923,
-   "sha256": "168bca1117ed5c2edeef0dc37130c5fb32c40026b5adab858a4e612d0c37c754",
-   "bundled": false,
-   "prof": "09800"
+   "bytes": 1081344,
+   "gz_bytes": 622346,
+   "sha256": "5622c67ac0d3d8bff301fe7772369a5317526436adcefa7534efb75986d177a9",
+   "bundled": false
   },
   "t098002": {
    "name": "職業潛水 乙級",
@@ -3518,12 +3518,12 @@
    "explained": 0,
    "people": 40,
    "level": "乙級",
+   "prof": "09800",
    "file": "packs/t098002.sqlite.gz",
-   "bytes": 479232,
-   "gz_bytes": 224758,
-   "sha256": "3ed270f920e637eddcb635c4a82a36caf9b6dd36a9aec7853f309217f4338fdb",
-   "bundled": false,
-   "prof": "09800"
+   "bytes": 765952,
+   "gz_bytes": 309861,
+   "sha256": "291bdedd3f1c0ce581c261a99f11fd6d069e95b930f79337dcc83a75ca42d143",
+   "bundled": false
   },
   "t201022": {
    "name": "視覺傳達設計─平面設計PC 乙級",
@@ -3533,12 +3533,12 @@
    "explained": 0,
    "people": 39,
    "level": "乙級",
+   "prof": "20102",
    "file": "packs/t201022.sqlite.gz",
-   "bytes": 2011136,
-   "gz_bytes": 1629080,
-   "sha256": "d6eea2135297271d684677d71b36d7847d3ad9a4e100619ad7ecbae88fb7b26b",
-   "bundled": false,
-   "prof": "20102"
+   "bytes": 2297856,
+   "gz_bytes": 1714569,
+   "sha256": "b909cf950dbb4d5a31720f41e7a28a0a82b630e0aef94a581f9325337e1c70a5",
+   "bundled": false
   },
   "t071003": {
    "name": "製鞋 丙級",
@@ -3548,12 +3548,12 @@
    "explained": 0,
    "people": 38,
    "level": "丙級",
+   "prof": "07100",
    "file": "packs/t071003.sqlite.gz",
-   "bytes": 413696,
-   "gz_bytes": 179980,
-   "sha256": "8f21c3f4ad3d1eeeed4316e5ca7880fa48a8452d00439be18d23f294a8fb3664",
-   "bundled": false,
-   "prof": "07100"
+   "bytes": 700416,
+   "gz_bytes": 264912,
+   "sha256": "0b0f4f216a54b8388de256ef56f68d7f6c32c24bb125fdb285357a1aa89b74bf",
+   "bundled": false
   },
   "t071002": {
    "name": "製鞋 乙級",
@@ -3563,12 +3563,12 @@
    "explained": 0,
    "people": 38,
    "level": "乙級",
+   "prof": "07100",
    "file": "packs/t071002.sqlite.gz",
-   "bytes": 475136,
-   "gz_bytes": 211025,
-   "sha256": "7919fa04757313c7dc1551712b00f284cc21cb371e00ce8e29014ebe55511d57",
-   "bundled": false,
-   "prof": "07100"
+   "bytes": 761856,
+   "gz_bytes": 295673,
+   "sha256": "293f213b9e9543c308d3f674eeb61cae47f2ffb49c7b1abcdc24de11ca23e192",
+   "bundled": false
   },
   "t157023": {
    "name": "農田灌溉排水─設施維護管理(田間項) 丙級",
@@ -3578,12 +3578,12 @@
    "explained": 0,
    "people": 36,
    "level": "丙級",
+   "prof": "15702",
    "file": "packs/t157023.sqlite.gz",
-   "bytes": 520192,
-   "gz_bytes": 212405,
-   "sha256": "3c9a3967a06829a26f9ab3a8ec36fdf7958f2c89a0fca37c96284b578df1c7a5",
-   "bundled": false,
-   "prof": "15702"
+   "bytes": 806912,
+   "gz_bytes": 298059,
+   "sha256": "36e44459d33d81790fb473c9a7e103939dfcbaa72a853b333fe68abe120735ab",
+   "bundled": false
   },
   "t070014": {
    "name": "重機械操作─推土機",
@@ -3593,12 +3593,12 @@
    "explained": 0,
    "people": 33,
    "level": "單一級",
+   "prof": "07001",
    "file": "packs/t070014.sqlite.gz",
-   "bytes": 528384,
-   "gz_bytes": 244236,
-   "sha256": "8c6fd5ab04174540830150f30e869fa0fa50cf7d6027b9d7491fd913042e36b3",
-   "bundled": false,
-   "prof": "07001"
+   "bytes": 815104,
+   "gz_bytes": 329650,
+   "sha256": "5f426744ffb85513306f390bd633ac9fd84412c72cd13ec737cc496c91781673",
+   "bundled": false
   },
   "t207013": {
    "name": "金屬帷幕牆─帷幕牆項 丙級",
@@ -3608,12 +3608,12 @@
    "explained": 0,
    "people": 27,
    "level": "丙級",
+   "prof": "20701",
    "file": "packs/t207013.sqlite.gz",
-   "bytes": 2195456,
-   "gz_bytes": 1889383,
-   "sha256": "78ef9120f3e7421585d8a88f5272a1e8a679c823ddae7279a1bba7bf56c694cd",
-   "bundled": false,
-   "prof": "20701"
+   "bytes": 2482176,
+   "gz_bytes": 1974505,
+   "sha256": "573bb09cb22aa55c67b870e24921c9a075414e4ee7604050fb12841e67b739d9",
+   "bundled": false
   },
   "t157053": {
    "name": "農田灌溉排水─管路灌溉項 丙級",
@@ -3623,12 +3623,12 @@
    "explained": 0,
    "people": 23,
    "level": "丙級",
+   "prof": "15705",
    "file": "packs/t157053.sqlite.gz",
-   "bytes": 499712,
-   "gz_bytes": 202388,
-   "sha256": "e5cabf6bf88081fc9e215f80419cc5037b47e9753e0956fa98f9cbb3c5e06360",
-   "bundled": false,
-   "prof": "15705"
+   "bytes": 786432,
+   "gz_bytes": 288040,
+   "sha256": "07603ddf6ccf4bb97e56ccc40af19e72106979b616afad7aa1fa154ca100948d",
+   "bundled": false
   },
   "t050002": {
    "name": "石油化學 乙級",
@@ -3638,12 +3638,12 @@
    "explained": 0,
    "people": 11,
    "level": "乙級",
+   "prof": "05000",
    "file": "packs/t050002.sqlite.gz",
-   "bytes": 483328,
-   "gz_bytes": 216486,
-   "sha256": "d712eb76179867205afb02098fe9f0f7667d0253657d136956d7bef0b93c8ed5",
-   "bundled": false,
-   "prof": "05000"
+   "bytes": 770048,
+   "gz_bytes": 302173,
+   "sha256": "847656ea291b3d2d7a2be2677d8c170afd4dee957dcdafb2d880a1fd433d5b71",
+   "bundled": false
   },
   "t009023": {
    "name": "泥水─粉刷 丙級",
@@ -3653,12 +3653,12 @@
    "explained": 0,
    "people": 5,
    "level": "丙級",
+   "prof": "00902",
    "file": "packs/t009023.sqlite.gz",
-   "bytes": 466944,
-   "gz_bytes": 251876,
-   "sha256": "5cf064d5f6db11935189593aa1ca20e1cae3a61224d1bd0ab7cb80bc3db211df",
-   "bundled": false,
-   "prof": "00902"
+   "bytes": 753664,
+   "gz_bytes": 337195,
+   "sha256": "6802153c0b8005a9f8117f55f881dbd7359dee57cd01e8bceec72c30d6f57736",
+   "bundled": false
   },
   "t009022": {
    "name": "泥水─粉刷 乙級",
@@ -3668,12 +3668,12 @@
    "explained": 0,
    "people": 5,
    "level": "乙級",
+   "prof": "00902",
    "file": "packs/t009022.sqlite.gz",
-   "bytes": 622592,
-   "gz_bytes": 360570,
-   "sha256": "5d63523ce78df95fcab618b925911f3d13f68c76b8727a3ee37ce2de1f3624f1",
-   "bundled": false,
-   "prof": "00902"
+   "bytes": 909312,
+   "gz_bytes": 445717,
+   "sha256": "8bdae918b386217ee3faf00d3cea6b2af67ef2a637fc8b592da77489481d8a93",
+   "bundled": false
   },
   "t015003": {
    "name": "冷作 丙級",
@@ -3683,12 +3683,12 @@
    "explained": 0,
    "people": 5,
    "level": "丙級",
+   "prof": "01500",
    "file": "packs/t015003.sqlite.gz",
-   "bytes": 577536,
-   "gz_bytes": 335802,
-   "sha256": "be5ca1c0316fba3389a497a4565709e81e1460ebd7a6992a954a92b6a3a94b69",
-   "bundled": false,
-   "prof": "01500"
+   "bytes": 864256,
+   "gz_bytes": 421317,
+   "sha256": "dd562672c940360d4543e8aff46b1f62b2bc103a5c23510987853e72d0d72bac",
+   "bundled": false
   },
   "t015002": {
    "name": "冷作 乙級",
@@ -3698,12 +3698,12 @@
    "explained": 0,
    "people": 5,
    "level": "乙級",
+   "prof": "01500",
    "file": "packs/t015002.sqlite.gz",
-   "bytes": 937984,
-   "gz_bytes": 666629,
-   "sha256": "d6cf159bf7e65743f246879dd56459d6b0f8708ab965232424a1ef99706566d4",
-   "bundled": false,
-   "prof": "01500"
+   "bytes": 1224704,
+   "gz_bytes": 751284,
+   "sha256": "e954e2dfcaf7e4d6aa0ffa4495c2dd9a1568903b70867b2426c126f6232f7ff2",
+   "bundled": false
   },
   "t015001": {
    "name": "冷作 甲級",
@@ -3713,12 +3713,12 @@
    "explained": 0,
    "people": 5,
    "level": "甲級",
+   "prof": "01500",
    "file": "packs/t015001.sqlite.gz",
-   "bytes": 827392,
-   "gz_bytes": 555044,
-   "sha256": "427aeedf44987191828b5041d2b3b57725062cc6dfc2b8d4c9bf8f0ed6c6087e",
-   "bundled": false,
-   "prof": "01500"
+   "bytes": 1114112,
+   "gz_bytes": 639955,
+   "sha256": "f1093dc1d09925c6d616025f1e409118bf7002922937fb7229a1881d1106b145",
+   "bundled": false
   },
   "t039003": {
    "name": "門窗木工 丙級",
@@ -3728,12 +3728,12 @@
    "explained": 0,
    "people": 5,
    "level": "丙級",
+   "prof": "03900",
    "file": "packs/t039003.sqlite.gz",
-   "bytes": 872448,
-   "gz_bytes": 629933,
-   "sha256": "3db233d89d5fa2809fcfb47b759d7fd9f34df40d7e567dfa0f3111bba62db1af",
-   "bundled": false,
-   "prof": "03900"
+   "bytes": 1159168,
+   "gz_bytes": 715569,
+   "sha256": "edea3f13234d62beb0346aecff1a90975bbe0bf95ebb9198f67b7c8b43657e63",
+   "bundled": false
   },
   "t039002": {
    "name": "門窗木工 乙級",
@@ -3743,12 +3743,12 @@
    "explained": 0,
    "people": 5,
    "level": "乙級",
+   "prof": "03900",
    "file": "packs/t039002.sqlite.gz",
-   "bytes": 1355776,
-   "gz_bytes": 981723,
-   "sha256": "f05c231139b44f2281aab99c5a2e3a08f053d6963c86a28d4301721bd263fc09",
-   "bundled": false,
-   "prof": "03900"
+   "bytes": 1642496,
+   "gz_bytes": 1067153,
+   "sha256": "97d8c4c840c9aa44f8bcdde8c783834969aa1402073e9c840ed886bc6f15c2dc",
+   "bundled": false
   },
   "t039001": {
    "name": "門窗木工 甲級",
@@ -3758,12 +3758,12 @@
    "explained": 0,
    "people": 5,
    "level": "甲級",
+   "prof": "03900",
    "file": "packs/t039001.sqlite.gz",
-   "bytes": 1310720,
-   "gz_bytes": 990809,
-   "sha256": "cbb40b545be2ad3f6cbd3a450583efa26a415e58266d16355e1594fa7454ffb1",
-   "bundled": false,
-   "prof": "03900"
+   "bytes": 1597440,
+   "gz_bytes": 1075948,
+   "sha256": "872047effb931787810b1c3bbebc3add6b43023ba03911944aae29e4e83e441c",
+   "bundled": false
   },
   "t087003": {
    "name": "平版印刷 丙級",
@@ -3773,12 +3773,12 @@
    "explained": 0,
    "people": 5,
    "level": "丙級",
+   "prof": "08700",
    "file": "packs/t087003.sqlite.gz",
-   "bytes": 405504,
-   "gz_bytes": 180197,
-   "sha256": "1261fd0cf672326037ca4d7345b249cba1203af02a73b394edf995361fb644cc",
-   "bundled": false,
-   "prof": "08700"
+   "bytes": 692224,
+   "gz_bytes": 265618,
+   "sha256": "a8576f2f00d6f54d56abc62a2fdc963166b5215068daabfb71e6263b70622afe",
+   "bundled": false
   },
   "t087002": {
    "name": "平版印刷 乙級",
@@ -3788,12 +3788,12 @@
    "explained": 0,
    "people": 5,
    "level": "乙級",
+   "prof": "08700",
    "file": "packs/t087002.sqlite.gz",
-   "bytes": 536576,
-   "gz_bytes": 302261,
-   "sha256": "237ad68bf78f818975b16ed5b229e4d00a172813cdca8a57b167bb817a76b884",
-   "bundled": false,
-   "prof": "08700"
+   "bytes": 823296,
+   "gz_bytes": 387938,
+   "sha256": "7014b92603c899d1b92148644b6711719dcfd899bd090a71862b1deeacb73c93",
+   "bundled": false
   },
   "t087001": {
    "name": "平版印刷 甲級",
@@ -3803,12 +3803,12 @@
    "explained": 0,
    "people": 5,
    "level": "甲級",
+   "prof": "08700",
    "file": "packs/t087001.sqlite.gz",
-   "bytes": 540672,
-   "gz_bytes": 306092,
-   "sha256": "8b626ce387df62e20eab9f355f3f9435b2e665be61a0418fc8b42141a42246da",
-   "bundled": false,
-   "prof": "08700"
+   "bytes": 827392,
+   "gz_bytes": 390655,
+   "sha256": "eb8fa4df7fc0bbeafb0fc8053eda9968e8265cb2c944d6775a51eedb8eb2882f",
+   "bundled": false
   },
   "t157042": {
    "name": "農田灌溉排水─灌溉水質管理及檢驗項 乙級",
@@ -3818,12 +3818,12 @@
    "explained": 0,
    "people": 2,
    "level": "乙級",
+   "prof": "15704",
    "file": "packs/t157042.sqlite.gz",
-   "bytes": 745472,
-   "gz_bytes": 457980,
-   "sha256": "35ab6f606179a5b0c0991eb0799e6ed1e810e7438904423ab8de6ffd13a12d5a",
-   "bundled": false,
-   "prof": "15704"
+   "bytes": 1032192,
+   "gz_bytes": 543035,
+   "sha256": "1b799bc53344b1686470da6909530a172a23ff67e719458d1cd7c579dc4195a7",
+   "bundled": false
   },
   "t201032": {
    "name": "視覺傳達設計─包裝設計PC 乙級",
@@ -3833,12 +3833,12 @@
    "explained": 0,
    "people": 2,
    "level": "乙級",
+   "prof": "20103",
    "file": "packs/t201032.sqlite.gz",
-   "bytes": 1867776,
-   "gz_bytes": 1476689,
-   "sha256": "7565ae9ec377d46190c7dfb20b07e413a42b6edc9b01edc418f64bd5563bc691",
-   "bundled": false,
-   "prof": "20103"
+   "bytes": 2154496,
+   "gz_bytes": 1562296,
+   "sha256": "3dd9568004ccd6467d47b168a85d6232bcf71a657ffb3d5c122fbf5dc60a9c43",
+   "bundled": false
   },
   "t063004": {
    "name": "人字臂起重桿操作",
@@ -3848,12 +3848,12 @@
    "explained": 0,
    "people": 1,
    "level": "單一級",
+   "prof": "06300",
    "file": "packs/t063004.sqlite.gz",
-   "bytes": 401408,
-   "gz_bytes": 172851,
-   "sha256": "46242893758b1d931c953a71a519c42b7792481f5ba8326b21175207c3baa889",
-   "bundled": false,
-   "prof": "06300"
+   "bytes": 688128,
+   "gz_bytes": 258161,
+   "sha256": "f85ef3095a608ddacda3d6f750d82937491df9fbb69783cdc5fce4eea6db4c0e",
+   "bundled": false
   },
   "t009001": {
    "name": "泥水 甲級",
@@ -3863,12 +3863,12 @@
    "explained": 0,
    "people": 0,
    "level": "甲級",
+   "prof": "00900",
    "file": "packs/t009001.sqlite.gz",
-   "bytes": 901120,
-   "gz_bytes": 501157,
-   "sha256": "85475f9069e0168c3c585a670fdae200d79a8abf8946d04f22335042496cd9cf",
-   "bundled": false,
-   "prof": "00900"
+   "bytes": 1187840,
+   "gz_bytes": 586610,
+   "sha256": "4ce00943f3bb5c48492ed4c76b47b86356eb3013cbbe8eed30bf57bd73e20226",
+   "bundled": false
   },
   "t030011": {
    "name": "化學─有機物檢驗 甲級",
@@ -3878,12 +3878,12 @@
    "explained": 0,
    "people": 0,
    "level": "甲級",
+   "prof": "03001",
    "file": "packs/t030011.sqlite.gz",
-   "bytes": 937984,
-   "gz_bytes": 620369,
-   "sha256": "1aa563d24e7232c547ce363ee1514174275825188a9ac4ff42643bcd35c52997",
-   "bundled": false,
-   "prof": "03001"
+   "bytes": 1224704,
+   "gz_bytes": 705902,
+   "sha256": "c71a267ad204450cbca88e4fa85580a1ac9b489b0faac8227e0748b2d3a4d29a",
+   "bundled": false
   },
   "t030021": {
    "name": "化學─無機物檢驗 甲級",
@@ -3893,12 +3893,12 @@
    "explained": 0,
    "people": 0,
    "level": "甲級",
+   "prof": "03002",
    "file": "packs/t030021.sqlite.gz",
-   "bytes": 602112,
-   "gz_bytes": 296089,
-   "sha256": "85e6b400881e868758d62212c1e91ea0ea4af4198c9b5d37b67b4837f5f9ca95",
-   "bundled": false,
-   "prof": "03002"
+   "bytes": 888832,
+   "gz_bytes": 381646,
+   "sha256": "fe24d5091096cddb3e7631f7b139911c74e074d1259235495a7c194c96956273",
+   "bundled": false
   },
   "t054003": {
    "name": "陶瓷─石膏模 丙級",
@@ -3908,12 +3908,12 @@
    "explained": 0,
    "people": 0,
    "level": "丙級",
+   "prof": "05400",
    "file": "packs/t054003.sqlite.gz",
-   "bytes": 409600,
-   "gz_bytes": 177905,
-   "sha256": "134570d3b3793f85c55be6a0110211c3ba309d924a2632ad0750f6f8b84d7a49",
-   "bundled": false,
-   "prof": "05400"
+   "bytes": 696320,
+   "gz_bytes": 263365,
+   "sha256": "70242ddd74f61e221111577326ddcfaef315d56b60424accbb04ed02358228f4",
+   "bundled": false
   },
   "t054002": {
    "name": "陶瓷─石膏模 乙級",
@@ -3923,12 +3923,12 @@
    "explained": 0,
    "people": 0,
    "level": "乙級",
+   "prof": "05400",
    "file": "packs/t054002.sqlite.gz",
-   "bytes": 430080,
-   "gz_bytes": 182132,
-   "sha256": "f80e60c5ca1cb7625b314945e5f6cb652337d592e62b53aef4867ff8e56a891e",
-   "bundled": false,
-   "prof": "05400"
+   "bytes": 716800,
+   "gz_bytes": 267146,
+   "sha256": "29eb80b949367a995f1102e1132ebcc557c6db3d5555a9525e4957ea0ba5af3b",
+   "bundled": false
   },
   "t119012": {
    "name": "電腦軟體設計(JAVA) 乙級",
@@ -3938,12 +3938,12 @@
    "explained": 0,
    "people": 0,
    "level": "乙級",
+   "prof": "11901",
    "file": "packs/t119012.sqlite.gz",
-   "bytes": 3522560,
-   "gz_bytes": 2859739,
-   "sha256": "7543a1a7f048fe7e681c666d08071d4d7da72300a56718185c037ea2649a7d5c",
-   "bundled": false,
-   "prof": "11901"
+   "bytes": 3809280,
+   "gz_bytes": 2945479,
+   "sha256": "0425db34cb4d0f7f1ec0b60b3880c1f4a2dc416a1be5a3dbecec4825affb09b1",
+   "bundled": false
   },
   "t119022": {
    "name": "電腦軟體設計(C++) 乙級",
@@ -3953,12 +3953,12 @@
    "explained": 0,
    "people": 0,
    "level": "乙級",
+   "prof": "11902",
    "file": "packs/t119022.sqlite.gz",
-   "bytes": 3612672,
-   "gz_bytes": 2907924,
-   "sha256": "75015b37663cf90fdd21d66183fad77fb6e4a1d1f86c7d5bff101f0a76026e2b",
-   "bundled": false,
-   "prof": "11902"
+   "bytes": 3899392,
+   "gz_bytes": 2993873,
+   "sha256": "f108efc4b45e480259fd082bc09d02158d222bbbe5b962c11eadfa15e7ab8e39",
+   "bundled": false
   },
   "t124003": {
    "name": "電繡 丙級",
@@ -3968,12 +3968,12 @@
    "explained": 0,
    "people": 0,
    "level": "丙級",
+   "prof": "12400",
    "file": "packs/t124003.sqlite.gz",
-   "bytes": 385024,
-   "gz_bytes": 175208,
-   "sha256": "06644e605ef7f092b12dab7a93b6c2ded61c1f65e4baba1366e3d26d79f401e5",
-   "bundled": false,
-   "prof": "12400"
+   "bytes": 675840,
+   "gz_bytes": 260655,
+   "sha256": "16464300da40a64558da536fcb75d8594935258b8035c1e9180b9652631812c5",
+   "bundled": false
   },
   "t190002": {
    "name": "地錨 乙級",
@@ -3983,12 +3983,12 @@
    "explained": 0,
    "people": 0,
    "level": "乙級",
+   "prof": "19000",
    "file": "packs/t190002.sqlite.gz",
-   "bytes": 2056192,
-   "gz_bytes": 1705933,
-   "sha256": "77943527deda57d9a2b18d0b0f4c5960985eb5c1976e70f2d78e92853712d067",
-   "bundled": false,
-   "prof": "19000"
+   "bytes": 2342912,
+   "gz_bytes": 1790942,
+   "sha256": "7ac47029f80c8dc120cb244a0f1c4f26c18c501e0173cd7670272e3c1af19340",
+   "bundled": false
   },
   "t198004": {
    "name": "高壓氣體特定設備操作",
@@ -3998,12 +3998,12 @@
    "explained": 0,
    "people": 0,
    "level": "單一級",
+   "prof": "19800",
    "file": "packs/t198004.sqlite.gz",
-   "bytes": 405504,
-   "gz_bytes": 174474,
-   "sha256": "91caf7f2f119e620247e6385992ca5626086087bd0cfc62576383d37506976da",
-   "bundled": false,
-   "prof": "19800"
+   "bytes": 692224,
+   "gz_bytes": 259883,
+   "sha256": "5da9cc68ca02532a6364abeb9979f8df74722bd5e7c91916fd352db9afc7eadb",
+   "bundled": false
   },
   "t199004": {
    "name": "高壓氣體容器操作",
@@ -4013,12 +4013,12 @@
    "explained": 0,
    "people": 0,
    "level": "單一級",
+   "prof": "19900",
    "file": "packs/t199004.sqlite.gz",
-   "bytes": 409600,
-   "gz_bytes": 174323,
-   "sha256": "cd97bfcee6f80769c7331d104534369022f85d2fde55d263be2ccd3128b45bdc",
-   "bundled": false,
-   "prof": "19900"
+   "bytes": 696320,
+   "gz_bytes": 259677,
+   "sha256": "92388229592cb65435600ec7432460e3908313bdaebf90167515640f88af6781",
+   "bundled": false
   },
   "t202003": {
    "name": "鋼管施工架 丙級",
@@ -4028,12 +4028,12 @@
    "explained": 0,
    "people": 0,
    "level": "丙級",
+   "prof": "20200",
    "file": "packs/t202003.sqlite.gz",
-   "bytes": 2600960,
-   "gz_bytes": 2298648,
-   "sha256": "f8474e5f73fc1a56cb937fdb290ee2e83d51dae81f83439f298fe5bdd5e4657f",
-   "bundled": false,
-   "prof": "20200"
+   "bytes": 2887680,
+   "gz_bytes": 2384394,
+   "sha256": "009832d8b38dbb5837ae70fd6749a757c5f9a99cfc7991eba02fc12ae4dc03f1",
+   "bundled": false
   },
   "t209004": {
    "name": "定向行動訓練",
@@ -4043,12 +4043,12 @@
    "explained": 0,
    "people": 0,
    "level": "單一級",
+   "prof": "20900",
    "file": "packs/t209004.sqlite.gz",
-   "bytes": 507904,
-   "gz_bytes": 210168,
-   "sha256": "15a5751ca4e74b0308be39b599d84780b22a6390718c4c9c14303fde2e5b6235",
-   "bundled": false,
-   "prof": "20900"
+   "bytes": 794624,
+   "gz_bytes": 295058,
+   "sha256": "90c973c9c3bf664765a8794a975b0da9c4be878239b3acc839c060c73c334cd0",
+   "bundled": false
   },
   "t223002": {
    "name": "物理性因子作業環境監測 乙級",
@@ -4058,12 +4058,12 @@
    "explained": 0,
    "people": 0,
    "level": "乙級",
+   "prof": "22300",
    "file": "packs/t223002.sqlite.gz",
-   "bytes": 548864,
-   "gz_bytes": 219638,
-   "sha256": "c0eb399cf4db7e972e64b8ad2ea2ee9f69e33378085c1909b908c39dff18afdb",
-   "bundled": false,
-   "prof": "22300"
+   "bytes": 835584,
+   "gz_bytes": 305281,
+   "sha256": "d339067c830c0ac31c27900a624bfc5e440cfa59cd9fa811cd6399a1c663d881",
+   "bundled": false
   },
   "t223001": {
    "name": "物理性因子作業環境監測 甲級",
@@ -4073,15 +4073,15 @@
    "explained": 0,
    "people": 0,
    "level": "甲級",
+   "prof": "22300",
    "file": "packs/t223001.sqlite.gz",
-   "bytes": 536576,
-   "gz_bytes": 213670,
-   "sha256": "e3c6e6536552ff8e24e288a946e3c602ca6461c0ec2b048a0910f5f4c2addf84",
-   "bundled": false,
-   "prof": "22300"
+   "bytes": 823296,
+   "gz_bytes": 298411,
+   "sha256": "e432ef533eda1dd8fe9c0b5b8c3ebbb7a64b2c7abd51e05ea10d81f7f5a4ee3d",
+   "bundled": false
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-03T00:15:48+08:00",
+ "generated": "2026-12-03T01:16:00+08:00",
  "schema": 2
 }
