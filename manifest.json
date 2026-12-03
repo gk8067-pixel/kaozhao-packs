@@ -3,16 +3,16 @@
   "moto": {
    "name": "機車駕照筆試",
    "group": "駕照",
-   "version": "115.1（公路局 115.02.18 公告，808 題）",
-   "questions": 808,
-   "explained": 808,
+   "version": "115.1（公路局 115.02.18 公告，一般題 808 題＋危險感知 246 題）",
+   "questions": 1054,
+   "explained": 1054,
    "people": 290000,
    "level": "",
    "prof": "moto",
    "file": "packs/moto.sqlite.gz",
-   "bytes": 4198400,
-   "gz_bytes": 3286125,
-   "sha256": "c49f0f1f9659afcaa6ab5383a556f9a74caf214d93467011c4e573e2de0b22b4",
+   "bytes": 10862592,
+   "gz_bytes": 9277840,
+   "sha256": "1ac243b698e5db593b363723b194c84e83c820100afbe6830ce6d8300d283d44",
    "bundled": true
   },
   "car": {
@@ -4082,6 +4082,6 @@
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-03T04:10:13+08:00",
+ "generated": "2026-12-03T10:16:46+08:00",
  "schema": 2
 }
