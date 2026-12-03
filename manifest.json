@@ -11,8 +11,8 @@
    "prof": "moto",
    "file": "packs/moto.sqlite.gz",
    "bytes": 10862592,
-   "gz_bytes": 9277840,
-   "sha256": "1ac243b698e5db593b363723b194c84e83c820100afbe6830ce6d8300d283d44",
+   "gz_bytes": 9279079,
+   "sha256": "647859ef7392bd69948ac16d898929d908d3c4b3b0f2eb32a89e6cf77d28aff6",
    "bundled": true
   },
   "car": {
@@ -4082,6 +4082,6 @@
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-03T10:16:46+08:00",
+ "generated": "2026-12-04T00:34:27+08:00",
  "schema": 2
 }
