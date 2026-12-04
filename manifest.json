@@ -70,9 +70,9 @@
    "level": "",
    "prof": "nurse",
    "file": "packs/nurse.sqlite.gz",
-   "bytes": 6529024,
-   "gz_bytes": 2871360,
-   "sha256": "c9a5710aae6ad350751153409df45590327c0aaa78003223fb9b7570c5609b71",
+   "bytes": 5984256,
+   "gz_bytes": 2233141,
+   "sha256": "282e53294d7726771aee6040d3fecce09966e0a091b999e0997071e4350f8b92",
    "bundled": false
   },
   "bakery": {
@@ -255,6 +255,21 @@
    "sha256": "e27e7ec52bde7e025ed31797e7cdc84f44004aada7dcb48606efc6d87f4c2fd4",
    "bundled": false
   },
+  "bar_first": {
+   "name": "律師／司法官第一試歷屆試題",
+   "group": "國家考試",
+   "version": "101年～115年，共 16 次考試（考選部歷屆試題，只收測驗題）",
+   "questions": 4573,
+   "explained": 0,
+   "people": 13393,
+   "level": "",
+   "prof": "bar_first",
+   "file": "packs/bar_first.sqlite.gz",
+   "bytes": 4018176,
+   "gz_bytes": 1079715,
+   "sha256": "74eac5ce80167eaf6e0a1142d17e0d9ee903a8a1d9acd2fdb0f44c5682d8ad67",
+   "bundled": false
+  },
   "wiring": {
    "name": "室內配線─屋內線路裝修 丙級",
    "group": "技術士",
@@ -345,6 +360,21 @@
    "sha256": "2412e4c77a07a5d272e8f4e50f64df930d514aab205a4b50072bc1887692dafa",
    "bundled": false
   },
+  "realestate_agent": {
+   "name": "不動產經紀人歷屆試題",
+   "group": "國家考試",
+   "version": "101年～115年，共 15 次考試（考選部歷屆試題，只收測驗題）",
+   "questions": 1840,
+   "explained": 0,
+   "people": 9496,
+   "level": "",
+   "prof": "realestate_agent",
+   "file": "packs/realestate_agent.sqlite.gz",
+   "bytes": 1138688,
+   "gz_bytes": 310237,
+   "sha256": "36b57a56fd6a05a8b634063b918a2f02a6f7613c1a96020110703514c37137fa",
+   "bundled": false
+  },
   "caregiver": {
    "name": "照顧服務員",
    "group": "技術士",
@@ -405,6 +435,21 @@
    "sha256": "e2fb96ffe1c4b72f5d0ecb7ecd43ca169cee27c892b870b8dfb64618136be272",
    "bundled": false
   },
+  "social_worker": {
+   "name": "社會工作師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 31 次考試（考選部公布試題與答案）",
+   "questions": 7173,
+   "explained": 0,
+   "people": 7682,
+   "level": "",
+   "prof": "social_worker",
+   "file": "packs/social_worker.sqlite.gz",
+   "bytes": 4104192,
+   "gz_bytes": 1272716,
+   "sha256": "25c3000e6e787d7077b1b503eb2a824f3e20e2e4a353f5e2fde16f60c678696a",
+   "bundled": false
+  },
   "t191013": {
    "name": "印前製程─圖文組版項 丙級",
    "group": "技術士",
@@ -418,6 +463,21 @@
    "bytes": 1236992,
    "gz_bytes": 734012,
    "sha256": "07e1c54fdf2324b4c7f0accb367c77d806e7b7de9c63879b0c627c6cefd6b1c3",
+   "bundled": false
+  },
+  "tour_leader": {
+   "name": "領隊人員歷屆試題",
+   "group": "國家考試",
+   "version": "101年～112年，共 12 次考試（考選部歷屆試題，只收測驗題）",
+   "questions": 5277,
+   "explained": 0,
+   "people": 7600,
+   "level": "",
+   "prof": "tour_leader",
+   "file": "packs/tour_leader.sqlite.gz",
+   "bytes": 4259840,
+   "gz_bytes": 2186026,
+   "sha256": "a437b40b7e974c7278508cdfdaaacc0c08cc25c272fa166ca4d1195dee6066d7",
    "bundled": false
   },
   "t195002": {
@@ -480,6 +540,21 @@
    "sha256": "9505040278a44ca9a12992fcfdc21bb2288f80b9c9924ec194f721385cc91628",
    "bundled": false
   },
+  "tour_guide": {
+   "name": "導遊人員歷屆試題",
+   "group": "國家考試",
+   "version": "101年～112年，共 12 次考試（考選部歷屆試題，只收測驗題）",
+   "questions": 4457,
+   "explained": 0,
+   "people": 6500,
+   "level": "",
+   "prof": "tour_guide",
+   "file": "packs/tour_guide.sqlite.gz",
+   "bytes": 2838528,
+   "gz_bytes": 1157939,
+   "sha256": "ac141fb1c779fca42954ced49e39cd11ba41954d20c93779d1f25454e507c512",
+   "bundled": false
+  },
   "store": {
    "name": "門市服務 丙級",
    "group": "技術士",
@@ -523,6 +598,21 @@
    "bytes": 876544,
    "gz_bytes": 387131,
    "sha256": "9feeee3d73bc04ccead58c7d2db45db9e79241219eeb8c47e5753ca2bae583c5",
+   "bundled": false
+  },
+  "bookkeeper": {
+   "name": "記帳士歷屆試題",
+   "group": "國家考試",
+   "version": "101年～115年，共 15 次考試（考選部歷屆試題，只收測驗題）",
+   "questions": 1788,
+   "explained": 0,
+   "people": 6088,
+   "level": "",
+   "prof": "bookkeeper",
+   "file": "packs/bookkeeper.sqlite.gz",
+   "bytes": 1011712,
+   "gz_bytes": 280584,
+   "sha256": "b896edd31182649186fd31f9a19379eaaa6621967cc28bda641a4eb300517cce",
    "bundled": false
   },
   "t020003": {
@@ -643,6 +733,21 @@
    "bytes": 1667072,
    "gz_bytes": 1005970,
    "sha256": "25806dcdecba5f6a65348792c65028a26e09194f83e9ce9e4836a107d21ea565",
+   "bundled": false
+  },
+  "pharmacist": {
+   "name": "藥師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 31 次考試（考選部公布試題與答案）",
+   "questions": 13341,
+   "explained": 0,
+   "people": 5216,
+   "level": "",
+   "prof": "pharmacist",
+   "file": "packs/pharmacist.sqlite.gz",
+   "bytes": 15667200,
+   "gz_bytes": 10249803,
+   "sha256": "fdf5e52c3ac5226186f61eb7ddcbf4cde2cbc206b0e68e242ca68dffc5fd947f",
    "bundled": false
   },
   "t201003": {
@@ -900,6 +1005,36 @@
    "sha256": "2fa3b4517d46448d34879a6a7a945df7cec2cf2d171777dc1a0939be840e4881",
    "bundled": false
   },
+  "physician1": {
+   "name": "醫師第一階段國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 30 次考試（考選部公布試題與答案）",
+   "questions": 5756,
+   "explained": 0,
+   "people": 3526,
+   "level": "第一階段",
+   "prof": "physician",
+   "file": "packs/physician1.sqlite.gz",
+   "bytes": 5083136,
+   "gz_bytes": 3130291,
+   "sha256": "dc8478d35ea7d3056213b18c1590008d3be976fa071f7788f5eea00c284b778a",
+   "bundled": false
+  },
+  "fire_equip_tech": {
+   "name": "消防設備士歷屆試題",
+   "group": "國家考試",
+   "version": "101年～115年，共 15 次考試（考選部歷屆試題，只收測驗題）",
+   "questions": 2385,
+   "explained": 0,
+   "people": 3521,
+   "level": "士",
+   "prof": "fire_equip",
+   "file": "packs/fire_equip_tech.sqlite.gz",
+   "bytes": 1310720,
+   "gz_bytes": 358646,
+   "sha256": "9b3abd58186a5ff0f394f4cbda0ff36e8a1abc6ada7afac7409c2515d165f05b",
+   "bundled": false
+  },
   "drone_renew": {
    "name": "遙控無人機專業操作證屆期換證學科",
    "group": "其他證照",
@@ -913,6 +1048,21 @@
    "bytes": 188416,
    "gz_bytes": 35756,
    "sha256": "989445b75b81ef240b938cb565d2f012619b04ae6bf78d6c5144a2c7c8d12f01",
+   "bundled": false
+  },
+  "pt": {
+   "name": "物理治療師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 30 次考試（考選部公布試題與答案）",
+   "questions": 14244,
+   "explained": 0,
+   "people": 3472,
+   "level": "",
+   "prof": "pt",
+   "file": "packs/pt.sqlite.gz",
+   "bytes": 18558976,
+   "gz_bytes": 12880732,
+   "sha256": "2c4d48e1e6f3fc7f72f0fc0e61a85225744efe3d22cd53b4280ed8115658c83f",
    "bundled": false
   },
   "t030003": {
@@ -1065,6 +1215,21 @@
    "sha256": "6020d2d75ebb6111ed6462c4c9453f0c16d9d752a7bf5430dbe32da0233cf7c6",
    "bundled": false
   },
+  "dietitian": {
+   "name": "營養師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 31 次考試（考選部公布試題與答案）",
+   "questions": 7459,
+   "explained": 0,
+   "people": 2860,
+   "level": "",
+   "prof": "dietitian",
+   "file": "packs/dietitian.sqlite.gz",
+   "bytes": 3448832,
+   "gz_bytes": 1176528,
+   "sha256": "b8868af56340b5520cf03d1000c475a54317313d0bec2862082463eadd88a244",
+   "bundled": false
+  },
   "t140003": {
    "name": "西餐烹調 丙級",
    "group": "技術士",
@@ -1123,6 +1288,21 @@
    "bytes": 3534848,
    "gz_bytes": 2753609,
    "sha256": "a062d05c8468f3aeff51567e1ab13bcb34254983faa655dbec5febcaf3701e6b",
+   "bundled": false
+  },
+  "medtech": {
+   "name": "醫事檢驗師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 30 次考試（考選部公布試題與答案）",
+   "questions": 14265,
+   "explained": 0,
+   "people": 2635,
+   "level": "",
+   "prof": "medtech",
+   "file": "packs/medtech.sqlite.gz",
+   "bytes": 17186816,
+   "gz_bytes": 12126371,
+   "sha256": "58908632f2107fef54d05088ce8257ab3943a346604c61fe1a40a4266d2eb7df",
    "bundled": false
   },
   "t211013": {
@@ -1305,6 +1485,21 @@
    "sha256": "2dfcb5c87985754eab909e84b70abcbd84c7e7e2b41c4e5337e8785bc4366ceb",
    "bundled": false
   },
+  "physician2": {
+   "name": "醫師第二階段國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 30 次考試（考選部公布試題與答案）",
+   "questions": 9289,
+   "explained": 0,
+   "people": 2238,
+   "level": "第二階段",
+   "prof": "physician",
+   "file": "packs/physician2.sqlite.gz",
+   "bytes": 31170560,
+   "gz_bytes": 26336545,
+   "sha256": "43ba80dd1bcc2cde3693a03afa80fa38aefd116907eb219252fd5941fa0272a2",
+   "bundled": false
+  },
   "catering": {
    "name": "餐飲服務",
    "group": "技術士",
@@ -1408,6 +1603,36 @@
    "bytes": 1253376,
    "gz_bytes": 713950,
    "sha256": "4b02fda425ebbf3db15f1f6749e703b0b7c7c553e94b0c7de87385c1e05ab1e9",
+   "bundled": false
+  },
+  "optometrist": {
+   "name": "驗光師國考歷屆試題",
+   "group": "國家考試",
+   "version": "106年（特考）～115年第二次，共 16 次考試（考選部公布試題與答案）",
+   "questions": 3962,
+   "explained": 0,
+   "people": 2025,
+   "level": "",
+   "prof": "optometrist",
+   "file": "packs/optometrist.sqlite.gz",
+   "bytes": 2437120,
+   "gz_bytes": 905519,
+   "sha256": "1849d92a7425e77bb6695d7275a30a8b69033f5f2032350eb828074ab0eb37b1",
+   "bundled": false
+  },
+  "optician": {
+   "name": "驗光生國考歷屆試題",
+   "group": "國家考試",
+   "version": "106年（特考）～115年第二次，共 15 次考試（考選部公布試題與答案）",
+   "questions": 2972,
+   "explained": 0,
+   "people": 2005,
+   "level": "",
+   "prof": "optician",
+   "file": "packs/optician.sqlite.gz",
+   "bytes": 1769472,
+   "gz_bytes": 683533,
+   "sha256": "bbebc35d2d67c06a5f13ecbd73f58287884c67f81833ff6c75b389b9bf422945",
    "bundled": false
   },
   "boat_commercial": {
@@ -1515,6 +1740,21 @@
    "sha256": "2a2b5e8b164f6c31ac8d80d155b8065417c05cb73b04a2ca8b9cb23e73aebfdb",
    "bundled": false
   },
+  "dentist": {
+   "name": "牙醫師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 31 次考試（考選部公布試題與答案）",
+   "questions": 14284,
+   "explained": 0,
+   "people": 1788,
+   "level": "",
+   "prof": "dentist",
+   "file": "packs/dentist.sqlite.gz",
+   "bytes": 37392384,
+   "gz_bytes": 31388346,
+   "sha256": "7848e8300844ac7740ffa37f0794615a0184f900143e5639ec610336266de4c1",
+   "bundled": false
+  },
   "t170003": {
    "name": "機電整合 丙級",
    "group": "技術士",
@@ -1620,6 +1860,21 @@
    "sha256": "abdcd4c855a5301fb224d376eff84dd8b9e00ed2d30fcc3870324cf81f2c8e24",
    "bundled": false
   },
+  "radiology": {
+   "name": "醫事放射師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 30 次考試（考選部公布試題與答案）",
+   "questions": 14276,
+   "explained": 0,
+   "people": 1602,
+   "level": "",
+   "prof": "radiology",
+   "file": "packs/radiology.sqlite.gz",
+   "bytes": 32751616,
+   "gz_bytes": 26528616,
+   "sha256": "4b428e71f5aa212d2b4f04704ed1cd98f85ce955eb92c57cb2dff9406bc984f5",
+   "bundled": false
+  },
   "t040003": {
    "name": "配電線路裝修 丙級",
    "group": "技術士",
@@ -1708,6 +1963,21 @@
    "bytes": 1314816,
    "gz_bytes": 743536,
    "sha256": "a155c163789c97bc71829b7acf9aca7488da9b9149d49cc300ea599c678eb7bd",
+   "bundled": false
+  },
+  "insurance_agent": {
+   "name": "保險代理人／經紀人／公證人歷屆試題",
+   "group": "國家考試",
+   "version": "101年～115年，共 15 次考試（考選部歷屆試題，只收測驗題）",
+   "questions": 8554,
+   "explained": 0,
+   "people": 1542,
+   "level": "",
+   "prof": "insurance_agent",
+   "file": "packs/insurance_agent.sqlite.gz",
+   "bytes": 4571136,
+   "gz_bytes": 1231391,
+   "sha256": "81338404d2af3bb5cea185846d60807276e8f17ebb3cc33cc2873332f8c99153",
    "bundled": false
   },
   "t092003": {
@@ -1890,6 +2160,21 @@
    "sha256": "ced582771a256f41cf71e81ed8db634d8e2d91b40ed86341061b80010fb00941",
    "bundled": false
   },
+  "tcm_doctor": {
+   "name": "中醫師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 35 次考試（考選部公布試題與答案）",
+   "questions": 14783,
+   "explained": 0,
+   "people": 1005,
+   "level": "",
+   "prof": "tcm_doctor",
+   "file": "packs/tcm_doctor.sqlite.gz",
+   "bytes": 15560704,
+   "gz_bytes": 10080375,
+   "sha256": "a3937d704c632cf8cae05fd4be5a466a959867b7213566074e9abc0671315e92",
+   "bundled": false
+  },
   "t166003": {
    "name": "用電設備檢驗 丙級",
    "group": "技術士",
@@ -2055,6 +2340,21 @@
    "sha256": "ef5e4e5870e3d30fb820471441859ac55114570819e8d090d16b141acdc430cd",
    "bundled": false
   },
+  "fire_equip_eng": {
+   "name": "消防設備師歷屆試題（消防法規）",
+   "group": "國家考試",
+   "version": "101年～115年，共 15 次考試（考選部歷屆試題，只收測驗題）",
+   "questions": 598,
+   "explained": 0,
+   "people": 847,
+   "level": "師",
+   "prof": "fire_equip",
+   "file": "packs/fire_equip_eng.sqlite.gz",
+   "bytes": 442368,
+   "gz_bytes": 109762,
+   "sha256": "38b87c5b2828f0665006ba8df16f83fcb0b23fe44b6c66aad6cb4990f5f0d7e4",
+   "bundled": false
+  },
   "t210002": {
    "name": "太陽光電設置 乙級",
    "group": "技術士",
@@ -2175,6 +2475,21 @@
    "sha256": "de6de458b12dde5ae158f8e78cbf68dd01e79e85b64bf5877144884c6c35d644",
    "bundled": false
   },
+  "ot": {
+   "name": "職能治療師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 24 次考試（考選部公布試題與答案）",
+   "questions": 11410,
+   "explained": 0,
+   "people": 761,
+   "level": "",
+   "prof": "ot",
+   "file": "packs/ot.sqlite.gz",
+   "bytes": 8196096,
+   "gz_bytes": 4207252,
+   "sha256": "082b0410d0fc29020bcf0a72e997bb1698a1da9007ef39cc075b3250b49a25ad",
+   "bundled": false
+  },
   "t216003": {
    "name": "旅館客房服務 丙級",
    "group": "技術士",
@@ -2203,6 +2518,21 @@
    "bytes": 794624,
    "gz_bytes": 316963,
    "sha256": "c1f9865b88787cb6289747064c7fc1e440ba2a671d98a10b0bcf177947a44cf1",
+   "bundled": false
+  },
+  "counsel_psych": {
+   "name": "諮商心理師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 25 次考試（考選部公布試題與答案）",
+   "questions": 5793,
+   "explained": 0,
+   "people": 733,
+   "level": "",
+   "prof": "counsel_psych",
+   "file": "packs/counsel_psych.sqlite.gz",
+   "bytes": 3428352,
+   "gz_bytes": 1052885,
+   "sha256": "a6fd52f457abbdee8f17a539008ccc17421c227c9e9199bba1bef26daf9c9d89",
    "bundled": false
   },
   "t115002": {
@@ -2325,6 +2655,21 @@
    "sha256": "5c3d5044f9da8d6dfc1aad868bb53da21a759ca479495f05b167da3b94e07ac4",
    "bundled": false
   },
+  "vet": {
+   "name": "獸醫師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 24 次考試（考選部公布試題與答案）",
+   "questions": 11400,
+   "explained": 0,
+   "people": 641,
+   "level": "",
+   "prof": "vet",
+   "file": "packs/vet.sqlite.gz",
+   "bytes": 21430272,
+   "gz_bytes": 17788010,
+   "sha256": "fc0174de1518d8d488f47aa231effd10a0babfd4e25a1255f7a0c1c37042e72d",
+   "bundled": false
+  },
   "t095003": {
    "name": "中式米食加工 丙級",
    "group": "技術士",
@@ -2368,6 +2713,21 @@
    "bytes": 868352,
    "gz_bytes": 393734,
    "sha256": "f4db6ea4d7015ff2786247fe0af235a2b44127893b39e1862a83d522820a8dcf",
+   "bundled": false
+  },
+  "customs_broker": {
+   "name": "專責報關人員歷屆試題",
+   "group": "國家考試",
+   "version": "101年～115年，共 15 次考試（考選部歷屆試題，只收測驗題）",
+   "questions": 2394,
+   "explained": 0,
+   "people": 566,
+   "level": "",
+   "prof": "customs_broker",
+   "file": "packs/customs_broker.sqlite.gz",
+   "bytes": 1236992,
+   "gz_bytes": 379628,
+   "sha256": "d589260a1dbe0634fcdbecc2e75102bc3257051c7419c171d3103c604345951b",
    "bundled": false
   },
   "t184003": {
@@ -2730,6 +3090,21 @@
    "sha256": "3490ae300b0a5434b3e181edcc967a4d2cc0ac1da1bc01ceb560506d23a94bd2",
    "bundled": false
   },
+  "slp": {
+   "name": "語言治療師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年（特考）～115年第二次，共 18 次考試（考選部公布試題與答案）",
+   "questions": 6825,
+   "explained": 0,
+   "people": 284,
+   "level": "",
+   "prof": "slp",
+   "file": "packs/slp.sqlite.gz",
+   "bytes": 7176192,
+   "gz_bytes": 4258061,
+   "sha256": "cecd28315fd95b93b07fa1fa9846d3e43efc462006ee51cfdb551951adb93b7e",
+   "bundled": false
+  },
   "t174003": {
    "name": "營建防水 丙級",
    "group": "技術士",
@@ -2805,6 +3180,21 @@
    "sha256": "2f3333d50e9b52dcf85861e0320ffa416bb65df079b2e45c35a5c3c2cde4ee42",
    "bundled": false
   },
+  "clin_psych": {
+   "name": "臨床心理師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 25 次考試（考選部公布試題與答案）",
+   "questions": 5810,
+   "explained": 0,
+   "people": 265,
+   "level": "",
+   "prof": "clin_psych",
+   "file": "packs/clin_psych.sqlite.gz",
+   "bytes": 3289088,
+   "gz_bytes": 1037871,
+   "sha256": "2b09c79b7ed00198d4ef1062f75979640348839f284d26e6032f148797f8ed9c",
+   "bundled": false
+  },
   "t169003": {
    "name": "輸電架空線路裝修 丙級",
    "group": "技術士",
@@ -2833,6 +3223,21 @@
    "bytes": 774144,
    "gz_bytes": 287753,
    "sha256": "bdb68709b56448fb95c125f2e52c00ae6eecbce3068ddcf4fef6e624433d97f6",
+   "bundled": false
+  },
+  "rt": {
+   "name": "呼吸治療師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 24 次考試（考選部公布試題與答案）",
+   "questions": 11458,
+   "explained": 0,
+   "people": 251,
+   "level": "",
+   "prof": "rt",
+   "file": "packs/rt.sqlite.gz",
+   "bytes": 15519744,
+   "gz_bytes": 11149658,
+   "sha256": "d4744bd288ff2712860b1935f6e115fbd16908bbaf39296f0caf36cc894af51e",
    "bundled": false
   },
   "t027023": {
@@ -3405,6 +3810,21 @@
    "sha256": "997d69be3453fefab09758f55e6594b216775c3b91f3b76e7f1c5b9b30bc5edb",
    "bundled": false
   },
+  "audiology": {
+   "name": "聽力師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年（特考）～115年第二次，共 17 次考試（考選部公布試題與答案）",
+   "questions": 6986,
+   "explained": 0,
+   "people": 102,
+   "level": "",
+   "prof": "audiology",
+   "file": "packs/audiology.sqlite.gz",
+   "bytes": 8056832,
+   "gz_bytes": 5078473,
+   "sha256": "a16b23c80328102debfb20e8d020ff2ba87df0c636672320ac0df7956999a42a",
+   "bundled": false
+  },
   "ham_1": {
    "name": "一等業餘無線電人員",
    "group": "其他證照",
@@ -3568,6 +3988,21 @@
    "bytes": 1765376,
    "gz_bytes": 1190328,
    "sha256": "f0c3b59ed85dd2d9f5f7018542032bfdaf424646a291d761f7d3fafec3f9ca7e",
+   "bundled": false
+  },
+  "midwife": {
+   "name": "助產師國考歷屆試題",
+   "group": "國家考試",
+   "version": "101年第一次～115年第二次，共 20 次考試（考選部公布試題與答案）",
+   "questions": 6199,
+   "explained": 0,
+   "people": 70,
+   "level": "",
+   "prof": "midwife",
+   "file": "packs/midwife.sqlite.gz",
+   "bytes": 3117056,
+   "gz_bytes": 1262982,
+   "sha256": "c7766e5bf728da5c4d92190358af2d04850d00a93b1afff0be87d175af4d6648",
    "bundled": false
   },
   "t036003": {
@@ -4337,6 +4772,6 @@
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-04T18:24:45+08:00",
+ "generated": "2026-12-04T19:10:23+08:00",
  "schema": 2
 }
