@@ -4772,6 +4772,7 @@
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-04T19:10:23+08:00",
- "schema": 2
+ "generated": "2026-12-04T20:37:32+08:00",
+ "schema": 2,
+ "report_url": "https://kaozhao-report.gkdev.workers.dev/report"
 }
