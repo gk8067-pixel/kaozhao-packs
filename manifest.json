@@ -18,17 +18,32 @@
   "car": {
    "name": "汽車駕照筆試",
    "group": "駕照",
-   "version": "115.5.29（公路局 115.06.09 公告，1090 題）",
-   "questions": 1090,
-   "explained": 1090,
-   "people": 270000,
+   "version": "115.5.29（公路局 115.06.09 公告，1090 題）＋危險感知影片題 10 題（115.06.05 版）",
+   "questions": 1100,
+   "explained": 1100,
+   "people": 243000,
    "level": "",
    "prof": "car",
    "file": "packs/car.sqlite.gz",
-   "bytes": 3313664,
-   "gz_bytes": 2015197,
-   "sha256": "ca4da1b58f3c61770767d9f7a8037f1e5739ab980f57d92b7f56a6d092d5337d",
+   "bytes": 3330048,
+   "gz_bytes": 2020582,
+   "sha256": "4c38d246e82c6e9685356f610593fcf8585c4b38ae0f680405f6dab4e132b9b3",
    "bundled": true
+  },
+  "fire_manager": {
+   "name": "防火管理人講習訓練",
+   "group": "其他證照",
+   "version": "115 年版（防火管理人講習訓練教材(115年)-題庫，檔案日期 115.3.30）",
+   "questions": 147,
+   "explained": 0,
+   "people": 40000,
+   "level": "",
+   "prof": "fire_manager",
+   "file": "packs/fire_manager.sqlite.gz",
+   "bytes": 77824,
+   "gz_bytes": 15409,
+   "sha256": "1314815e08864097e728828d6f3f01e6ed474825796a6adc4ae4392649af694c",
+   "bundled": false
   },
   "forklift": {
    "name": "堆高機操作",
@@ -195,6 +210,21 @@
    "sha256": "5824f2f7f5efba1b2a555e0e8228d1d6a22c410f95e872f2f550ee98664950d7",
    "bundled": false
   },
+  "pro_mech": {
+   "name": "職業駕照機械常識",
+   "group": "駕照",
+   "version": "公路局 111.06.22 更新（職業大型車機械常識 是非 233 題＋選擇 192 題，其中是非 034 已刪除）",
+   "questions": 424,
+   "explained": 0,
+   "people": 16000,
+   "level": "",
+   "prof": "pro_mech",
+   "file": "packs/pro_mech.sqlite.gz",
+   "bytes": 143360,
+   "gz_bytes": 32632,
+   "sha256": "320ac75e0b4d91d04bbc32fbe506ea9a0172563fe853b8302a27945e845dc354",
+   "bundled": false
+  },
   "beauty": {
    "name": "美容 丙級",
    "group": "技術士",
@@ -358,6 +388,21 @@
    "bytes": 983040,
    "gz_bytes": 358619,
    "sha256": "5fd0d26257f888614d73c4bbaf6bdbd636221a7b5a966855dadcea150c595c68",
+   "bundled": false
+  },
+  "hazmat_driver": {
+   "name": "危險物品運送人員專業訓練",
+   "group": "駕照",
+   "version": "115.10.31 版（公路局 115.11.05 公告）",
+   "questions": 947,
+   "explained": 0,
+   "people": 8000,
+   "level": "",
+   "prof": "hazmat_driver",
+   "file": "packs/hazmat_driver.sqlite.gz",
+   "bytes": 1134592,
+   "gz_bytes": 748749,
+   "sha256": "e2fb96ffe1c4b72f5d0ecb7ecd43ca169cee27c892b870b8dfb64618136be272",
    "bundled": false
   },
   "t191013": {
@@ -645,6 +690,21 @@
    "sha256": "4db8ee6386bae87adab480796e39562abbd9c02de35d72da031cb255da4e9ee5",
    "bundled": false
   },
+  "ham_3": {
+   "name": "三等業餘無線電人員",
+   "group": "其他證照",
+   "version": "1150903 修正版（NCC 公告，共 570 題）",
+   "questions": 570,
+   "explained": 0,
+   "people": 5000,
+   "level": "三等",
+   "prof": "ham",
+   "file": "packs/ham_3.sqlite.gz",
+   "bytes": 438272,
+   "gz_bytes": 126507,
+   "sha256": "db6d73696a68da339b420b4454ed6921d40634666e23b8a50b6f18c9d92656ee",
+   "bundled": false
+  },
   "hair": {
    "name": "女子美髮 丙級",
    "group": "技術士",
@@ -765,6 +825,36 @@
    "sha256": "fc038cc714ca4202a2994f8ec6535c1a6169a05186cb66fdd016c8e5097f7c05",
    "bundled": false
   },
+  "drone_basic": {
+   "name": "遙控無人機普通操作證學科",
+   "group": "其他證照",
+   "version": "115.2.2 更新",
+   "questions": 388,
+   "explained": 0,
+   "people": 4000,
+   "level": "普通操作證",
+   "prof": "drone",
+   "file": "packs/drone_basic.sqlite.gz",
+   "bytes": 172032,
+   "gz_bytes": 35827,
+   "sha256": "a97300eee94f929c194b9bf990d9abb8873e98030f1c44e39521a43afa02aa9b",
+   "bundled": false
+  },
+  "drone_pro": {
+   "name": "遙控無人機專業操作證學科",
+   "group": "其他證照",
+   "version": "114.5.28 更新",
+   "questions": 588,
+   "explained": 0,
+   "people": 4000,
+   "level": "專業操作證（基本級／高級）",
+   "prof": "drone",
+   "file": "packs/drone_pro.sqlite.gz",
+   "bytes": 274432,
+   "gz_bytes": 62466,
+   "sha256": "e76657b3320d8178f5bf57ffedad8ba80dbb3e5be947c362dac4892ed37cc35c",
+   "bundled": false
+  },
   "t016003": {
    "name": "自來水管配管 丙級",
    "group": "技術士",
@@ -808,6 +898,21 @@
    "bytes": 888832,
    "gz_bytes": 382626,
    "sha256": "2fa3b4517d46448d34879a6a7a945df7cec2cf2d171777dc1a0939be840e4881",
+   "bundled": false
+  },
+  "drone_renew": {
+   "name": "遙控無人機專業操作證屆期換證學科",
+   "group": "其他證照",
+   "version": "115.4.7 更新",
+   "questions": 324,
+   "explained": 0,
+   "people": 3500,
+   "level": "專業操作證屆期換證",
+   "prof": "drone",
+   "file": "packs/drone_renew.sqlite.gz",
+   "bytes": 188416,
+   "gz_bytes": 35756,
+   "sha256": "989445b75b81ef240b938cb565d2f012619b04ae6bf78d6c5144a2c7c8d12f01",
    "bundled": false
   },
   "t030003": {
@@ -868,6 +973,51 @@
    "bytes": 1015808,
    "gz_bytes": 457004,
    "sha256": "c7163758783e46b71498f2ba734fb441fe608dd13d8c0f3671622461ad5bd3fc",
+   "bundled": false
+  },
+  "disaster_center": {
+   "name": "防災中心服勤人員訓練",
+   "group": "其他證照",
+   "version": "113.9.12 版（防災中心服勤人員訓練題庫）",
+   "questions": 192,
+   "explained": 0,
+   "people": 3000,
+   "level": "",
+   "prof": "disaster_center",
+   "file": "packs/disaster_center.sqlite.gz",
+   "bytes": 106496,
+   "gz_bytes": 18827,
+   "sha256": "89668edf346aba1faa8d4331f712b125a15e942c94ef4dd726d70f8104041048",
+   "bundled": false
+  },
+  "hazmat_supervisor": {
+   "name": "公共危險物品保安監督人訓練",
+   "group": "其他證照",
+   "version": "115.11.26 更新（保安監督人訓練題庫）",
+   "questions": 306,
+   "explained": 0,
+   "people": 3000,
+   "level": "",
+   "prof": "hazmat_supervisor",
+   "file": "packs/hazmat_supervisor.sqlite.gz",
+   "bytes": 151552,
+   "gz_bytes": 30648,
+   "sha256": "58cf866a8062347b13c66a98642f811d26252257b4a74cd0a7a37be5e3490404",
+   "bundled": false
+  },
+  "lpg_tech": {
+   "name": "液化石油氣零售業安全技術人員訓練",
+   "group": "其他證照",
+   "version": "113.8.15 版（液化石油氣零售業安全技術人員訓練題庫，檔案修改日期）",
+   "questions": 280,
+   "explained": 0,
+   "people": 3000,
+   "level": "",
+   "prof": "lpg_tech",
+   "file": "packs/lpg_tech.sqlite.gz",
+   "bytes": 131072,
+   "gz_bytes": 28873,
+   "sha256": "04f7bb3f957241e87dbf741792e9a004ecdcfefc5df824ed76589fc9cb4c1be2",
    "bundled": false
   },
   "t117002": {
@@ -1080,6 +1230,21 @@
    "sha256": "961c4036cf1ff5ede992c50935123d709fad3077cd85ae66d9e9014910913aa9",
    "bundled": false
   },
+  "drone_renew_easy": {
+   "name": "遙控無人機專業操作證屆期換證學科（簡易）",
+   "group": "其他證照",
+   "version": "115.4.7 更新",
+   "questions": 120,
+   "explained": 0,
+   "people": 2300,
+   "level": "專業操作證屆期換證（簡易）",
+   "prof": "drone",
+   "file": "packs/drone_renew_easy.sqlite.gz",
+   "bytes": 81920,
+   "gz_bytes": 14182,
+   "sha256": "a708d1dbf076527cc8736b15f5f968775c69baf4905e81d1a69cd9a993f14f88",
+   "bundled": false
+  },
   "t070044": {
    "name": "重機械操作─鏟裝機",
    "group": "技術士",
@@ -1170,6 +1335,21 @@
    "sha256": "979eb649551f39e0607106e857ae439fcffdc519b29f66d8a33df87dfa0cb47b",
    "bundled": false
   },
+  "yacht": {
+   "name": "二等遊艇駕駛執照",
+   "group": "其他證照",
+   "version": "115.03.16 增修二版（已核對 115.01.02、115.01.20 勘誤表）",
+   "questions": 830,
+   "explained": 0,
+   "people": 2200,
+   "level": "二等",
+   "prof": "yacht",
+   "file": "packs/yacht.sqlite.gz",
+   "bytes": 1548288,
+   "gz_bytes": 1269981,
+   "sha256": "acf76d7fe576fa3129415281d9c5be4bc37e91e01fd525207211eec6c59e2ccd",
+   "bundled": false
+  },
   "t176003": {
    "name": "飛機修護 丙級",
    "group": "技術士",
@@ -1228,6 +1408,36 @@
    "bytes": 1253376,
    "gz_bytes": 713950,
    "sha256": "4b02fda425ebbf3db15f1f6749e703b0b7c7c553e94b0c7de87385c1e05ab1e9",
+   "bundled": false
+  },
+  "boat_commercial": {
+   "name": "營業用動力小船駕駛執照",
+   "group": "其他證照",
+   "version": "115.03.16 增修二版（已核對 115.01.02、115.01.20 勘誤表）",
+   "questions": 830,
+   "explained": 0,
+   "people": 2000,
+   "level": "營業用",
+   "prof": "boat",
+   "file": "packs/boat_commercial.sqlite.gz",
+   "bytes": 1654784,
+   "gz_bytes": 1366462,
+   "sha256": "334934edcbed90eaaf026c73c2430ab0f39e6b1e5f6597a3077872ca4d668192",
+   "bundled": false
+  },
+  "hazmat_inspector": {
+   "name": "公共危險物品保安檢查員訓練",
+   "group": "其他證照",
+   "version": "115.11.26 更新（保安檢查員訓練題庫）",
+   "questions": 245,
+   "explained": 0,
+   "people": 2000,
+   "level": "",
+   "prof": "hazmat_inspector",
+   "file": "packs/hazmat_inspector.sqlite.gz",
+   "bytes": 126976,
+   "gz_bytes": 23843,
+   "sha256": "63150d86bf875a56c5b6679aafaaae1e34b95ee1aade17975da06d7d98f73684",
    "bundled": false
   },
   "t182012": {
@@ -1920,6 +2130,21 @@
    "sha256": "b96d7a63d6e59be1e25ca4af3ca71bcfc90c8213d45ed9644b756f1049b6f971",
    "bundled": false
   },
+  "ham_2": {
+   "name": "二等業餘無線電人員",
+   "group": "其他證照",
+   "version": "1150828 修正版（NCC 公告，共 606 題）",
+   "questions": 606,
+   "explained": 0,
+   "people": 800,
+   "level": "二等",
+   "prof": "ham",
+   "file": "packs/ham_2.sqlite.gz",
+   "bytes": 380928,
+   "gz_bytes": 85891,
+   "sha256": "b66ee81d91b8e05bdd67ba08716d3df2a0ca26fc112beba4a7caa00a1758aa58",
+   "bundled": false
+  },
   "t122003": {
    "name": "氣體燃料導管配管 丙級",
    "group": "技術士",
@@ -2353,6 +2578,21 @@
    "bytes": 741376,
    "gz_bytes": 296688,
    "sha256": "7c0189354623ee03b1661496b4cbeb5f979aff4f2db55084b5fbcef107b5e369",
+   "bundled": false
+  },
+  "boat_private": {
+   "name": "自用動力小船駕駛執照",
+   "group": "其他證照",
+   "version": "115.03.16 增修二版（已核對 115.01.02、115.01.20 勘誤表）",
+   "questions": 830,
+   "explained": 0,
+   "people": 400,
+   "level": "自用",
+   "prof": "boat",
+   "file": "packs/boat_private.sqlite.gz",
+   "bytes": 1544192,
+   "gz_bytes": 1242945,
+   "sha256": "a1d1f65180a6d82db938cb42fa15b061ea6ba784b128cd0e685cbca273ed9001",
    "bundled": false
   },
   "t052003": {
@@ -3163,6 +3403,21 @@
    "bytes": 1032192,
    "gz_bytes": 367407,
    "sha256": "997d69be3453fefab09758f55e6594b216775c3b91f3b76e7f1c5b9b30bc5edb",
+   "bundled": false
+  },
+  "ham_1": {
+   "name": "一等業餘無線電人員",
+   "group": "其他證照",
+   "version": "1150828 修正版（NCC 公告，共 874 題）",
+   "questions": 874,
+   "explained": 0,
+   "people": 100,
+   "level": "一等",
+   "prof": "ham",
+   "file": "packs/ham_1.sqlite.gz",
+   "bytes": 811008,
+   "gz_bytes": 224314,
+   "sha256": "f6c6e6c0baef3e3b6fab765a8b2df78aaa36f358a6f1d3a8e431b46a9aa0323c",
    "bundled": false
   },
   "t205003": {
@@ -4082,6 +4337,6 @@
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-04T00:34:27+08:00",
+ "generated": "2026-12-04T18:24:45+08:00",
  "schema": 2
 }
