@@ -8321,8 +8321,8 @@
    "prof": "ai_jlpt_n3",
    "file": "packs/ai_jlpt_n3.sqlite.gz",
    "bytes": 53248,
-   "gz_bytes": 7705,
-   "sha256": "669c10f92ba2b122c3463fb7ed5f6abe66bbe4528353497c2edf8bbee4380145",
+   "gz_bytes": 7709,
+   "sha256": "53d9ac5aae5c55f778554f3840007808dc85864735b17581c097bbefedeed3c7",
    "bundled": false,
    "ai": true
   },
@@ -8337,8 +8337,8 @@
    "prof": "ai_life_insurance",
    "file": "packs/ai_life_insurance.sqlite.gz",
    "bytes": 61440,
-   "gz_bytes": 9087,
-   "sha256": "444b2458bfd42e1fe289bcf529bd9f6058449fe91ca65789299a1ad3ea571e15",
+   "gz_bytes": 9089,
+   "sha256": "9ad9c2579ccef1e56aaa4acb4168ec7cc245e5fe7679ed57780a6a7af2529fa6",
    "bundled": false,
    "ai": true
   },
@@ -8353,8 +8353,8 @@
    "prof": "ai_sec_broker",
    "file": "packs/ai_sec_broker.sqlite.gz",
    "bytes": 61440,
-   "gz_bytes": 9856,
-   "sha256": "005ead9ed0e7d44c40a618a47996daacd619ca689cdb4598c735593dc7455766",
+   "gz_bytes": 9867,
+   "sha256": "94eddc331dabb211f75a540e9930ee591c6047628caff77b2bf92fd65dd3326d",
    "bundled": false,
    "ai": true
   },
@@ -8369,8 +8369,8 @@
    "prof": "ai_toeic_p5",
    "file": "packs/ai_toeic_p5.sqlite.gz",
    "bytes": 53248,
-   "gz_bytes": 8792,
-   "sha256": "089e20323ac4a01cf2aba66533a1c68a36ed5af107cff68c9401e84d8ff4f054",
+   "gz_bytes": 8793,
+   "sha256": "690085d8fa518e2093ff9e08f74d6922cffc1b49dd1bf12eab42ad9d0db832de",
    "bundled": false,
    "ai": true
   },
@@ -8391,7 +8391,7 @@
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-05T23:10:08+08:00",
+ "generated": "2026-12-05T23:15:15+08:00",
  "schema": 2,
  "report_url": "https://kaozhao-report.gkdev.workers.dev/report",
  "api_url": "https://kaozhao-report.gkdev.workers.dev"
