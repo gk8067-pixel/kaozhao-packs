@@ -48,16 +48,16 @@
   "gov_6f0ba476": {
    "name": "財稅行政（公職考試歷屆試題）",
    "group": "公職考試",
-   "version": "101年～115年，共 164 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 17514,
+   "version": "101年～115年，共 165 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 17542,
    "explained": 0,
-   "people": 38160,
+   "people": 38280,
    "level": "",
    "prof": "gov_6f0ba476",
    "file": "packs/gov_6f0ba476.sqlite.gz",
-   "bytes": 10125312,
-   "gz_bytes": 3287792,
-   "sha256": "005e0da4ccc5b5fdb1baf07b1d91f9635fd752786e8e9f006753a25366625b58",
+   "bytes": 10162176,
+   "gz_bytes": 3295794,
+   "sha256": "50cfe04eb8b154a766b5594e695ba823612365d5169631f5f7eb0dc3e5b45263",
    "bundled": false
   },
   "forklift": {
@@ -79,30 +79,30 @@
    "name": "一般行政（公職考試歷屆試題）",
    "group": "公職考試",
    "version": "101年～115年，共 209 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 20684,
+   "questions": 20709,
    "explained": 0,
-   "people": 32940,
+   "people": 33000,
    "level": "",
    "prof": "gov_7fec267e",
    "file": "packs/gov_7fec267e.sqlite.gz",
-   "bytes": 10088448,
-   "gz_bytes": 3011897,
-   "sha256": "e4a765f2b7ec240fd9aab3ca94b44f89c830f2cd5c820b14db65cb78e74676e2",
+   "bytes": 10100736,
+   "gz_bytes": 3018149,
+   "sha256": "04f6cb3720fd7db29bf4ca7f1874e2d917db7464195d27865336d29c75ed4400",
    "bundled": false
   },
   "gov_law_en": {
    "name": "法學知識與英文（公職考試共同科目）",
    "group": "公職考試",
    "version": "101年～115年，共 372 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 24110,
+   "questions": 24135,
    "explained": 0,
    "people": 30300,
    "level": "",
    "prof": "gov_law_en",
    "file": "packs/gov_law_en.sqlite.gz",
-   "bytes": 20627456,
-   "gz_bytes": 4166900,
-   "sha256": "7c38ad07f3f0e245f88c7f2759ae4b90f59cc14bbab4a03c722e1b5aa12d5ad0",
+   "bytes": 20844544,
+   "gz_bytes": 4185666,
+   "sha256": "bc3bef4ebbaa27a5d602cc42efce23b6657bc0fe953785d6ac781137e08aa3a9",
    "bundled": false
   },
   "gov_d0d1b9a2": {
@@ -184,15 +184,15 @@
    "name": "一般民政（公職考試歷屆試題）",
    "group": "公職考試",
    "version": "101年～115年，共 141 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 14684,
+   "questions": 14709,
    "explained": 0,
-   "people": 23760,
+   "people": 23820,
    "level": "",
    "prof": "gov_e3452428",
    "file": "packs/gov_e3452428.sqlite.gz",
-   "bytes": 7229440,
-   "gz_bytes": 2055312,
-   "sha256": "cf5a7a2e8a3d6be7db26b4b45814e80d7d2d58114f18215048358b7e505c282c",
+   "bytes": 7241728,
+   "gz_bytes": 2059914,
+   "sha256": "85fb1b7cec69d2760574949530ea6f41b0c070c5f26562716689c77380722543",
    "bundled": false
   },
   "computer": {
@@ -255,19 +255,34 @@
    "sha256": "f732c872968470314a50b85e66b6955b256518cbda9d8e6f953704f1b209fa5b",
    "bundled": false
   },
+  "gov_chinese": {
+   "name": "國文（公職考試共同科目・測驗題）",
+   "group": "公職考試",
+   "version": "101年～115年，共 364 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 8097,
+   "explained": 0,
+   "people": 21840,
+   "level": "",
+   "prof": "gov_chinese",
+   "file": "packs/gov_chinese.sqlite.gz",
+   "bytes": 6610944,
+   "gz_bytes": 2325156,
+   "sha256": "e045135eecb80a7495378c4c4207c29b3a9c692fc57baed7e1eeb2719c846dcb",
+   "bundled": false
+  },
   "gov_10ced7e2": {
    "name": "人事行政（公職考試歷屆試題）",
    "group": "公職考試",
    "version": "101年～115年，共 148 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 11663,
+   "questions": 11688,
    "explained": 0,
-   "people": 17820,
+   "people": 17880,
    "level": "",
    "prof": "gov_10ced7e2",
    "file": "packs/gov_10ced7e2.sqlite.gz",
-   "bytes": 5574656,
-   "gz_bytes": 1631610,
-   "sha256": "6b0aeb7b273beafc5297653631beca14dc86a8d8aadd16d8c87110ecbd111c3c",
+   "bytes": 5586944,
+   "gz_bytes": 1636261,
+   "sha256": "31753bdc257c689053fed62296d5fff145c476cd9b5f81c99a0744949b55571d",
    "bundled": false
   },
   "accounting": {
@@ -313,21 +328,6 @@
    "bytes": 143360,
    "gz_bytes": 32632,
    "sha256": "320ac75e0b4d91d04bbc32fbe506ea9a0172563fe853b8302a27945e845dc354",
-   "bundled": false
-  },
-  "gov_chinese": {
-   "name": "國文（公職考試共同科目・測驗題）",
-   "group": "公職考試",
-   "version": "101年～115年，共 251 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 6979,
-   "explained": 0,
-   "people": 15060,
-   "level": "",
-   "prof": "gov_chinese",
-   "file": "packs/gov_chinese.sqlite.gz",
-   "bytes": 5492736,
-   "gz_bytes": 1957854,
-   "sha256": "eb8a9608ea69604c778b5768102d48b2496f73692ccc5bb3adf3b2eebd2949a7",
    "bundled": false
   },
   "gov_64311456": {
@@ -610,9 +610,9 @@
    "level": "",
    "prof": "teacher",
    "file": "packs/teacher_kinder.sqlite.gz",
-   "bytes": 2191360,
-   "gz_bytes": 1328827,
-   "sha256": "5e51aca5adfc94f53db64d03be3c308ad400531df2a9176bb01d5ece27c8f08c",
+   "bytes": 2158592,
+   "gz_bytes": 1279849,
+   "sha256": "d0fe2ce6e2fa735c3315d5a84b2eecca228687a94c6bdfb5aaa834b5a408f4d3",
    "bundled": false
   },
   "teacher_elem": {
@@ -625,9 +625,9 @@
    "level": "",
    "prof": "teacher",
    "file": "packs/teacher_elem.sqlite.gz",
-   "bytes": 1937408,
-   "gz_bytes": 1071585,
-   "sha256": "ed13c79c99b7d604ecd4746af2e30c9aaccdea3b29b06d91b7c9aac799ddda63",
+   "bytes": 1904640,
+   "gz_bytes": 1033462,
+   "sha256": "a611f70665c531485eeb702652730971153471fe815019a5d2c9d2293c9812ef",
    "bundled": false
   },
   "teacher_second": {
@@ -640,9 +640,9 @@
    "level": "",
    "prof": "teacher",
    "file": "packs/teacher_second.sqlite.gz",
-   "bytes": 1773568,
-   "gz_bytes": 925266,
-   "sha256": "efada3c3087eef71e646bd796a8232a0b477a6346e412bbe7312bace03b5e245",
+   "bytes": 1736704,
+   "gz_bytes": 898721,
+   "sha256": "b9721171d73025c8defe6195ef5ad7e6348bca388fbd775ba5fd220fb0fff857",
    "bundled": false
   },
   "teacher_sped_dis": {
@@ -655,9 +655,9 @@
    "level": "",
    "prof": "teacher",
    "file": "packs/teacher_sped_dis.sqlite.gz",
-   "bytes": 2887680,
-   "gz_bytes": 1937280,
-   "sha256": "5fc2a7d56085d72c13c78699c25f2420e08dd339da7d6441c7a491878176fdd6",
+   "bytes": 2859008,
+   "gz_bytes": 1904647,
+   "sha256": "884129bd5d889f9eaaf5d3ad3a3756e8358b129350d90456d190cb27b3bf7ac9",
    "bundled": false
   },
   "teacher_sped_gift": {
@@ -670,9 +670,9 @@
    "level": "",
    "prof": "teacher",
    "file": "packs/teacher_sped_gift.sqlite.gz",
-   "bytes": 2904064,
-   "gz_bytes": 1948846,
-   "sha256": "de17c7e16adc082492501f7914a8e28c72d91335d116e9e5661bc0b1aaeada09",
+   "bytes": 2863104,
+   "gz_bytes": 1905542,
+   "sha256": "f2667e02667da9231137f7d7f7e621f79dcb44b656095d70100b68d47c39124e",
    "bundled": false
   },
   "caregiver": {
@@ -784,15 +784,15 @@
    "name": "財經廉政（公職考試歷屆試題）",
    "group": "公職考試",
    "version": "101年～115年，共 54 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 4189,
+   "questions": 4214,
    "explained": 0,
-   "people": 7860,
+   "people": 7920,
    "level": "",
    "prof": "gov_1fb53453",
    "file": "packs/gov_1fb53453.sqlite.gz",
-   "bytes": 2265088,
-   "gz_bytes": 738894,
-   "sha256": "d134e719614d458a2352ae89854b7fc0933415b48396af18b036376849118b15",
+   "bytes": 2273280,
+   "gz_bytes": 744189,
+   "sha256": "d7cf9f138e796a376efac7fc952f111e309f810b26b5ca707d3f636a6556f278",
    "bundled": false
   },
   "social_worker": {
@@ -979,15 +979,15 @@
    "name": "法律廉政（公職考試歷屆試題）",
    "group": "公職考試",
    "version": "101年～115年，共 67 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 3257,
+   "questions": 3282,
    "explained": 0,
-   "people": 6120,
+   "people": 6180,
    "level": "",
    "prof": "gov_7ec62a85",
    "file": "packs/gov_7ec62a85.sqlite.gz",
-   "bytes": 1658880,
-   "gz_bytes": 476344,
-   "sha256": "daa6018006e3e52964bee3891b005baebda5ec3d29fb25f5b394dd3816bcee4c",
+   "bytes": 1675264,
+   "gz_bytes": 480049,
+   "sha256": "5f0a65caa1bb8b97714e7bc26095d000682c5ddf8eb1b1d1a3c776e30823bc90",
    "bundled": false
   },
   "bookkeeper": {
@@ -1054,15 +1054,15 @@
    "name": "金融保險（公職考試歷屆試題）",
    "group": "公職考試",
    "version": "101年～115年，共 49 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 3182,
+   "questions": 3185,
    "explained": 0,
-   "people": 5760,
+   "people": 5820,
    "level": "",
    "prof": "gov_7c4986e7",
    "file": "packs/gov_7c4986e7.sqlite.gz",
    "bytes": 1798144,
-   "gz_bytes": 608715,
-   "sha256": "db33691b70eca4bd83ee9d228e083779330f154cbb6b4852a108f6c3ac857462",
+   "gz_bytes": 609438,
+   "sha256": "4baf6ec09e9901d5169e0c904b3d5314506505643d40946a6ef9269f18f6733f",
    "bundled": false
   },
   "gov_0c700c30": {
@@ -1384,15 +1384,15 @@
    "name": "客家事務行政（公職考試歷屆試題）",
    "group": "公職考試",
    "version": "101年～115年，共 39 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 2934,
+   "questions": 2959,
    "explained": 0,
-   "people": 4620,
+   "people": 4680,
    "level": "",
    "prof": "gov_e9ff7ca9",
    "file": "packs/gov_e9ff7ca9.sqlite.gz",
-   "bytes": 1421312,
-   "gz_bytes": 421506,
-   "sha256": "95aaa2f28e1e45e6639135492a922f64a55c1db86aafde39f10859800556f8f7",
+   "bytes": 1433600,
+   "gz_bytes": 425930,
+   "sha256": "f25de59d573c39fd7884b684347fc86c0fc9c76198f572bde781ad590bc39fa3",
    "bundled": false
   },
   "t001003": {
@@ -1725,6 +1725,21 @@
    "sha256": "2c4d48e1e6f3fc7f72f0fc0e61a85225744efe3d22cd53b4280ed8115658c83f",
    "bundled": false
   },
+  "gov_39f5e973": {
+   "name": "資訊處理（公職考試歷屆試題）",
+   "group": "公職考試",
+   "version": "101年～115年，共 54 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 2197,
+   "explained": 0,
+   "people": 3360,
+   "level": "",
+   "prof": "gov_39f5e973",
+   "file": "packs/gov_39f5e973.sqlite.gz",
+   "bytes": 1486848,
+   "gz_bytes": 631433,
+   "sha256": "013c283bfd7903ba5a20bf9a2cee66f4654d6d3993aeb5efbaef31dc6ebd570b",
+   "bundled": false
+  },
   "gov_civics_en": {
    "name": "公民與英文（初等考試、五等特考共同科目）",
    "group": "公職考試",
@@ -1740,34 +1755,19 @@
    "sha256": "23eed118bb977eb067dba80d2405a37a22c762c8e9b3d0dd6968a8cc34f8b421",
    "bundled": false
   },
-  "gov_39f5e973": {
-   "name": "資訊處理（公職考試歷屆試題）",
-   "group": "公職考試",
-   "version": "101年～115年，共 53 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 2172,
-   "explained": 0,
-   "people": 3300,
-   "level": "",
-   "prof": "gov_39f5e973",
-   "file": "packs/gov_39f5e973.sqlite.gz",
-   "bytes": 1454080,
-   "gz_bytes": 627427,
-   "sha256": "9beb611f373bf9ae38c55f0ab045c8f75efa5286d251c46ee5ffd09a44c97eed",
-   "bundled": false
-  },
   "gov_df995c51": {
    "name": "外交領事人員西班牙文組（公職考試歷屆試題）",
    "group": "公職考試",
    "version": "101年～113年，共 13 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 1038,
+   "questions": 1058,
    "explained": 0,
-   "people": 3300,
+   "people": 3360,
    "level": "",
    "prof": "gov_df995c51",
    "file": "packs/gov_df995c51.sqlite.gz",
-   "bytes": 782336,
-   "gz_bytes": 218663,
-   "sha256": "f0c629bef33807307c1ac946031a33bcfe90c1daac66345c2ac6f0686e7469fc",
+   "bytes": 802816,
+   "gz_bytes": 223665,
+   "sha256": "03f58aca4e02928b9e1256a6c19e3217b6fa4a05fc11f076901c49a49367db50",
    "bundled": false
   },
   "t030003": {
@@ -2490,6 +2490,21 @@
    "sha256": "979eb649551f39e0607106e857ae439fcffdc519b29f66d8a33df87dfa0cb47b",
    "bundled": false
   },
+  "gov_29ed2ca6": {
+   "name": "外交領事人員英文組（公職考試歷屆試題）",
+   "group": "公職考試",
+   "version": "101年～109年，共 9 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 740,
+   "explained": 0,
+   "people": 2220,
+   "level": "",
+   "prof": "gov_29ed2ca6",
+   "file": "packs/gov_29ed2ca6.sqlite.gz",
+   "bytes": 733184,
+   "gz_bytes": 166649,
+   "sha256": "abace9a4aaf438b6e1d15b9dc83d853c33e8da279dd6c57bd42bbb41683fc01c",
+   "bundled": false
+  },
   "gov_3218f787": {
    "name": "犯罪防治人員預防組（公職考試歷屆試題）",
    "group": "公職考試",
@@ -2503,6 +2518,21 @@
    "bytes": 598016,
    "gz_bytes": 197908,
    "sha256": "1f9b29ff6a02c52113ab1bfb38dff7a86d6b86a1827ffe163d7001ef978c8f7f",
+   "bundled": false
+  },
+  "gov_3dd1cb0a": {
+   "name": "外交領事人員阿拉伯文組（公職考試歷屆試題）",
+   "group": "公職考試",
+   "version": "101年～113年，共 11 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 731,
+   "explained": 0,
+   "people": 2220,
+   "level": "",
+   "prof": "gov_3dd1cb0a",
+   "file": "packs/gov_3dd1cb0a.sqlite.gz",
+   "bytes": 479232,
+   "gz_bytes": 139063,
+   "sha256": "8d6b4f9b4d6d497b7bbf751d1721cf53bb7ca89f896a5e559b5299ff2ad7f68e",
    "bundled": false
   },
   "gov_410e2224": {
@@ -2565,34 +2595,19 @@
    "sha256": "acf76d7fe576fa3129415281d9c5be4bc37e91e01fd525207211eec6c59e2ccd",
    "bundled": false
   },
-  "gov_29ed2ca6": {
-   "name": "外交領事人員英文組（公職考試歷屆試題）",
+  "gov_b0f95c3f": {
+   "name": "機械工程（公職考試歷屆試題）",
    "group": "公職考試",
-   "version": "102年～109年，共 8 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 700,
+   "version": "101年～115年，共 20 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 1410,
    "explained": 0,
    "people": 2160,
    "level": "",
-   "prof": "gov_29ed2ca6",
-   "file": "packs/gov_29ed2ca6.sqlite.gz",
-   "bytes": 692224,
-   "gz_bytes": 159076,
-   "sha256": "22df70948fe5736e003398ebde6ae107fbced7a517fce6daaf5c5ae32451f1a4",
-   "bundled": false
-  },
-  "gov_3dd1cb0a": {
-   "name": "外交領事人員阿拉伯文組（公職考試歷屆試題）",
-   "group": "公職考試",
-   "version": "101年～113年，共 10 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 711,
-   "explained": 0,
-   "people": 2160,
-   "level": "",
-   "prof": "gov_3dd1cb0a",
-   "file": "packs/gov_3dd1cb0a.sqlite.gz",
-   "bytes": 450560,
-   "gz_bytes": 135278,
-   "sha256": "490e1bc0ff5c27b7803190c712cf9bb2eba7d38b4d94eb602fddce9919412711",
+   "prof": "gov_b0f95c3f",
+   "file": "packs/gov_b0f95c3f.sqlite.gz",
+   "bytes": 2940928,
+   "gz_bytes": 2080024,
+   "sha256": "8da57b9855ecb1abe54cf506ab8f24ddbb030fb92c2b4cccce6cc545cae0f4de",
    "bundled": false
   },
   "gov_7c9828ae": {
@@ -2638,21 +2653,6 @@
    "bytes": 466944,
    "gz_bytes": 140380,
    "sha256": "c7e1c09c1c7c8b58724b64f89614acbdd26da44dffa8757cda90ce4a2e98d884",
-   "bundled": false
-  },
-  "gov_b0f95c3f": {
-   "name": "機械工程（公職考試歷屆試題）",
-   "group": "公職考試",
-   "version": "101年～115年，共 19 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 1385,
-   "explained": 0,
-   "people": 2100,
-   "level": "",
-   "prof": "gov_b0f95c3f",
-   "file": "packs/gov_b0f95c3f.sqlite.gz",
-   "bytes": 2899968,
-   "gz_bytes": 2074420,
-   "sha256": "b624a9298bf91b621cd7bd9524a0d6a786bbbdfe329468608a7f1a42d2ecf076",
    "bundled": false
   },
   "gov_ca2d2d9a": {
@@ -3360,6 +3360,21 @@
    "sha256": "fb1bc633847213294645ab4ac0a696546e33d1eb26e3c06c9a09ebb22fc36a29",
    "bundled": false
   },
+  "gov_4e7bb67a": {
+   "name": "化學工程（公職考試歷屆試題）",
+   "group": "公職考試",
+   "version": "101年～115年，共 24 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 508,
+   "explained": 0,
+   "people": 1500,
+   "level": "",
+   "prof": "gov_4e7bb67a",
+   "file": "packs/gov_4e7bb67a.sqlite.gz",
+   "bytes": 1282048,
+   "gz_bytes": 879414,
+   "sha256": "edbca956df5d812e9af141b2c3662e4eae469bf3d29621a8b5f1f1014ccac848",
+   "bundled": false
+  },
   "gov_80e65768": {
    "name": "外事警察人員（公職考試歷屆試題）",
    "group": "公職考試",
@@ -3463,21 +3478,6 @@
    "bytes": 1503232,
    "gz_bytes": 980028,
    "sha256": "71b87659cf9f8ee9f4191269236aef09c9d626e98e5f1766dfcdbdbac8358c1e",
-   "bundled": false
-  },
-  "gov_4e7bb67a": {
-   "name": "化學工程（公職考試歷屆試題）",
-   "group": "公職考試",
-   "version": "101年～115年，共 23 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 483,
-   "explained": 0,
-   "people": 1440,
-   "level": "",
-   "prof": "gov_4e7bb67a",
-   "file": "packs/gov_4e7bb67a.sqlite.gz",
-   "bytes": 1241088,
-   "gz_bytes": 873857,
-   "sha256": "52f11b321988519d70aafe329b003f2fe33ffbac6394bb89c38b27efc91d168f",
    "bundled": false
   },
   "gov_4ece01bd": {
@@ -4260,6 +4260,21 @@
    "sha256": "7b71c8088fc20ba11016b667b646158fb95a4111b04c29f5d5f7680dac71e437",
    "bundled": false
   },
+  "gov_basic": {
+   "name": "基礎能力測驗（高考一二級等）",
+   "group": "公職考試",
+   "version": "113年～115年，共 14 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 420,
+   "explained": 0,
+   "people": 840,
+   "level": "",
+   "prof": "gov_basic",
+   "file": "packs/gov_basic.sqlite.gz",
+   "bytes": 499712,
+   "gz_bytes": 85790,
+   "sha256": "0a21bfa70b83ab7fdb4e90598f88737ed17b64edacbc2f293bb7458626d9e8be",
+   "bundled": false
+  },
   "t210002": {
    "name": "太陽光電設置 乙級",
    "group": "技術士",
@@ -4710,21 +4725,6 @@
    "sha256": "0fa0676650281271c0e95a7c2596244b9d9ffb3adbf06391acdf3d8ca76eeec1",
    "bundled": false
   },
-  "gov_basic": {
-   "name": "基礎能力測驗（高考一二級等）",
-   "group": "公職考試",
-   "version": "113年～115年，共 10 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 300,
-   "explained": 0,
-   "people": 600,
-   "level": "",
-   "prof": "gov_basic",
-   "file": "packs/gov_basic.sqlite.gz",
-   "bytes": 364544,
-   "gz_bytes": 63064,
-   "sha256": "346dde33e44b5be778598b3e5d81d98fef5b23c2ef13ff9e4d981c4787be12d3",
-   "bundled": false
-  },
   "t171003": {
    "name": "裝潢木工 丙級",
    "group": "技術士",
@@ -4948,6 +4948,21 @@
    "bytes": 184320,
    "gz_bytes": 52999,
    "sha256": "49cdb6725572fead3e9cc3ab75ef198f8fd9474821370851c66594ac179d1623",
+   "bundled": false
+  },
+  "gov_18b9f0c9": {
+   "name": "國際經濟商務人員英文組（公職考試歷屆試題）",
+   "group": "公職考試",
+   "version": "101年～113年，共 8 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 258,
+   "explained": 0,
+   "people": 480,
+   "level": "",
+   "prof": "gov_18b9f0c9",
+   "file": "packs/gov_18b9f0c9.sqlite.gz",
+   "bytes": 434176,
+   "gz_bytes": 53403,
+   "sha256": "28f51c361c51d7ff2c26598cffdf5f9958b15b90f48a81c2dafa4c84f2c952ad",
    "bundled": false
   },
   "gov_5d3dfe99": {
@@ -5188,21 +5203,6 @@
    "bytes": 749568,
    "gz_bytes": 289036,
    "sha256": "b11e14968867f3b685c9c1d4abdd26278a7d78d5ee337244b264abeb042c527f",
-   "bundled": false
-  },
-  "gov_18b9f0c9": {
-   "name": "國際經濟商務人員英文組（公職考試歷屆試題）",
-   "group": "公職考試",
-   "version": "103年～113年，共 7 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 218,
-   "explained": 0,
-   "people": 420,
-   "level": "",
-   "prof": "gov_18b9f0c9",
-   "file": "packs/gov_18b9f0c9.sqlite.gz",
-   "bytes": 393216,
-   "gz_bytes": 46616,
-   "sha256": "a91cecb2b0722ea45406aace538783bf60d56c55e23f774da535a92ef60df46a",
    "bundled": false
   },
   "gov_2791ab31": {
@@ -5760,6 +5760,21 @@
    "sha256": "4b760618290d0a3e7ce453bc4d271a798114aad184f1db61ee6af1b7cac5ba4b",
    "bundled": false
   },
+  "gov_d7421644": {
+   "name": "電機工程（公職考試歷屆試題）",
+   "group": "公職考試",
+   "version": "113年～115年，共 4 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 199,
+   "explained": 0,
+   "people": 300,
+   "level": "",
+   "prof": "gov_d7421644",
+   "file": "packs/gov_d7421644.sqlite.gz",
+   "bytes": 245760,
+   "gz_bytes": 33079,
+   "sha256": "203e7a007184c02f0a9bb8576770e5b2eb68cf29d302387ea7d2799d3cfbd9b8",
+   "bundled": false
+  },
   "gov_e7a3091c": {
    "name": "國際經濟商務人員德文組（公職考試歷屆試題）",
    "group": "公職考試",
@@ -6045,6 +6060,21 @@
    "sha256": "0d024fed685ee62312acdbdb9f0edee0b243dce1ebdb85572853844ca432c129",
    "bundled": false
   },
+  "gov_198ab453": {
+   "name": "紡織工程（公職考試歷屆試題）",
+   "group": "公職考試",
+   "version": "113年～115年，共 4 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 149,
+   "explained": 0,
+   "people": 240,
+   "level": "",
+   "prof": "gov_198ab453",
+   "file": "packs/gov_198ab453.sqlite.gz",
+   "bytes": 188416,
+   "gz_bytes": 24835,
+   "sha256": "029b004d6b8192f2df92d209d66c722bbfd434ebea3a1f9c0fcd6b682f2f89e6",
+   "bundled": false
+  },
   "gov_1bc02a8e": {
    "name": "水上警察人員類別（公職考試歷屆試題）",
    "group": "公職考試",
@@ -6135,6 +6165,21 @@
    "sha256": "f784ae37364f569d2de30b542e834821b146d3e6eb7783bcf034b708cc7dc961",
    "bundled": false
   },
+  "gov_41d95f20": {
+   "name": "關稅法務（公職考試歷屆試題）",
+   "group": "公職考試",
+   "version": "113年～115年，共 2 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 80,
+   "explained": 0,
+   "people": 240,
+   "level": "",
+   "prof": "gov_41d95f20",
+   "file": "packs/gov_41d95f20.sqlite.gz",
+   "bytes": 159744,
+   "gz_bytes": 17666,
+   "sha256": "757ec8ccd17a1498d1a070cbe542d7fdb1e3f5127151984e3da7c2470e906072",
+   "bundled": false
+  },
   "gov_4904a759": {
    "name": "技術類-公路總局（公職考試歷屆試題）",
    "group": "公職考試",
@@ -6208,21 +6253,6 @@
    "bytes": 81920,
    "gz_bytes": 17676,
    "sha256": "9d84ffffb46f6021e1fc52cb1360eb11fe7cb7554dd9d763717e5e828c0298f1",
-   "bundled": false
-  },
-  "gov_d7421644": {
-   "name": "電機工程（公職考試歷屆試題）",
-   "group": "公職考試",
-   "version": "113年～115年，共 3 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 174,
-   "explained": 0,
-   "people": 240,
-   "level": "",
-   "prof": "gov_d7421644",
-   "file": "packs/gov_d7421644.sqlite.gz",
-   "bytes": 208896,
-   "gz_bytes": 27398,
-   "sha256": "fa6ba975fb7ab65fa53b1c658eb9423e2ae4336703f72179ced8c45f06c0063d",
    "bundled": false
   },
   "gov_e3c5fdc6": {
@@ -6525,21 +6555,6 @@
    "sha256": "267a30ca5c6aa0bcb3d46227bc9c6b652fa07060f8dae5f8397e13fbceb20fba",
    "bundled": false
   },
-  "gov_198ab453": {
-   "name": "紡織工程（公職考試歷屆試題）",
-   "group": "公職考試",
-   "version": "113年～115年，共 3 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 124,
-   "explained": 0,
-   "people": 180,
-   "level": "",
-   "prof": "gov_198ab453",
-   "file": "packs/gov_198ab453.sqlite.gz",
-   "bytes": 155648,
-   "gz_bytes": 19632,
-   "sha256": "d6d5e99d02fe94f202a2974f6ac179dceb0af7547c3dafa0f1bcdf268ee5b03c",
-   "bundled": false
-  },
   "gov_2bce26ad": {
    "name": "林業技術（公職考試歷屆試題）",
    "group": "公職考試",
@@ -6568,21 +6583,6 @@
    "bytes": 98304,
    "gz_bytes": 12886,
    "sha256": "4daefbe4149f3ad2732ece94e59f29d0093177e0eb8980c3a81e598c4bde8e78",
-   "bundled": false
-  },
-  "gov_41d95f20": {
-   "name": "關稅法務（公職考試歷屆試題）",
-   "group": "公職考試",
-   "version": "113年～115年，共 2 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 55,
-   "explained": 0,
-   "people": 180,
-   "level": "",
-   "prof": "gov_41d95f20",
-   "file": "packs/gov_41d95f20.sqlite.gz",
-   "bytes": 114688,
-   "gz_bytes": 12441,
-   "sha256": "042ed692711933e1a35ccd6115379f9dc0c40e37abd2b71e904ddf65de1581da",
    "bundled": false
   },
   "gov_5619c988": {
@@ -7185,6 +7185,21 @@
    "sha256": "8165c0b69af340c84d1aa51a4621e359df2a60c4c4c0bb67e72e636b8a40cee8",
    "bundled": false
   },
+  "gov_da825096": {
+   "name": "國際經貿法律組（公職考試歷屆試題）",
+   "group": "公職考試",
+   "version": "101年～103年，共 2 個場次（考選部歷屆試題，只收測驗題）",
+   "questions": 80,
+   "explained": 0,
+   "people": 120,
+   "level": "",
+   "prof": "gov_da825096",
+   "file": "packs/gov_da825096.sqlite.gz",
+   "bytes": 147456,
+   "gz_bytes": 17734,
+   "sha256": "11556f2228ea5bc70dfc5c0bc202905898c472bd242a5aa8956d1c04f49970ff",
+   "bundled": false
+  },
   "gov_dfeadd2e": {
    "name": "財稅行政科別（公職考試歷屆試題）",
    "group": "公職考試",
@@ -7543,21 +7558,6 @@
    "bytes": 49152,
    "gz_bytes": 7124,
    "sha256": "22b2fe2f74e500f57145a95c838779575fffb4f7c69aee01b5f12fbc87073c94",
-   "bundled": false
-  },
-  "gov_da825096": {
-   "name": "國際經貿法律組（公職考試歷屆試題）",
-   "group": "公職考試",
-   "version": "103年～103年，共 1 個場次（考選部歷屆試題，只收測驗題）",
-   "questions": 40,
-   "explained": 0,
-   "people": 60,
-   "level": "",
-   "prof": "gov_da825096",
-   "file": "packs/gov_da825096.sqlite.gz",
-   "bytes": 102400,
-   "gz_bytes": 10803,
-   "sha256": "22b893aefe9f52514294cd3069693a3561172a4037c55ad8a1a468bd8e387c3b",
    "bundled": false
   },
   "gov_e7b0146b": {
@@ -8377,21 +8377,36 @@
   "teacher_chinese": {
    "name": "教師資格考：國語文能力測驗（各類科共同）",
    "group": "其他證照",
-   "version": "95年～115年，共 18 次考試（教育部歷屆試題，只收選擇題）",
-   "questions": 949,
+   "version": "95年～115年，共 20 次考試（教育部歷屆試題，只收選擇題）",
+   "questions": 998,
    "explained": 0,
    "people": 0,
    "level": "",
    "prof": "teacher",
    "file": "packs/teacher_chinese.sqlite.gz",
-   "bytes": 1191936,
-   "gz_bytes": 350686,
-   "sha256": "3075f73e305fb04eb4b51db9d439964205367a2a55bfc1c6653328491e95b975",
+   "bytes": 1376256,
+   "gz_bytes": 368100,
+   "sha256": "678a705929a1ec9101422d1dfb5170103dbf3bd6c0d98f5df02816b5418bebce",
+   "bundled": false
+  },
+  "teacher_math": {
+   "name": "教師資格考：數學能力測驗（國民小學）",
+   "group": "其他證照",
+   "version": "103年～115年，共 13 次考試（教育部歷屆試題，只收選擇題）",
+   "questions": 362,
+   "explained": 0,
+   "people": 0,
+   "level": "",
+   "prof": "teacher",
+   "file": "packs/teacher_math.sqlite.gz",
+   "bytes": 7540736,
+   "gz_bytes": 7067055,
+   "sha256": "20d6bac366a8ecd0b5ea3046ced1440067fe7156453fefedbeb37a723da54c98",
    "bundled": false
   }
  },
  "base_url": "https://gk8067-pixel.github.io/kaozhao-packs/",
- "generated": "2026-12-05T23:15:15+08:00",
+ "generated": "2026-12-06T02:56:24+08:00",
  "schema": 2,
  "report_url": "https://kaozhao-report.gkdev.workers.dev/report",
  "api_url": "https://kaozhao-report.gkdev.workers.dev"
